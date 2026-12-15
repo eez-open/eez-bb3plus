@@ -10,7 +10,13 @@
     "tme",
     "lcsc"
   ],
-  "customColumns": [],
+  "customColumns": [
+    {
+      "id": "7059aa0d-74f2-435f-a1cb-898e7930e051",
+      "name": "Alternative",
+      "type": "text"
+    }
+  ],
   "manualSuppliers": [
     {
       "id": "908e377a-a05d-46cc-adbf-581466367e5b",
@@ -100,7 +106,9 @@
         "tme": "MF92251V1-G99-A",
         "lcsc": "-"
       },
-      "custom": {},
+      "custom": {
+        "7059aa0d-74f2-435f-a1cb-898e7930e051": "PF92251V1-1000U-G99"
+      },
       "manual": {
         "908e377a-a05d-46cc-adbf-581466367e5b": {
           "partNumber": "-"
@@ -124,7 +132,8 @@
         "908e377a-a05d-46cc-adbf-581466367e5b": {
           "partNumber": "-"
         }
-      }
+      },
+      "buyToBreak": true
     },
     {
       "id": "c587c0b0-6874-464e-bb02-a7f09086d983",
@@ -197,7 +206,8 @@
         "digikey": "-",
         "mouser": "-"
       },
-      "custom": {}
+      "custom": {},
+      "buyToBreak": true
     },
     {
       "id": "31337198-8f90-46a9-9c0d-fca9e63a8c08",
@@ -229,6 +239,28 @@
       "footprint": "Nut; hexagonal; M3; steel; zinc; H: 2.4 mm; 5.5 mm; DIN 934",
       "partNumbers": {
         "tme": "B3/BN117"
+      },
+      "custom": {}
+    },
+    {
+      "id": "1f94b496-859b-40e8-922c-477a1d6e784b",
+      "reference": "CBL3",
+      "value": "SAVKABELCL-01",
+      "qty": 1,
+      "footprint": "HDMI cable 1.5m",
+      "partNumbers": {
+        "tme": "SAVKABELCL-01"
+      },
+      "custom": {}
+    },
+    {
+      "id": "767be4f2-bd51-4a04-a3e7-ddfa6e3212e7",
+      "reference": "CLB4",
+      "value": "GOOBAY-74726",
+      "qty": 1,
+      "footprint": "USBC cable 1m",
+      "partNumbers": {
+        "tme": "GOOBAY-74726"
       },
       "custom": {}
     }

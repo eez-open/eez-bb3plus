@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-12-07")
+		(date "2026-12-15")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -16565,7 +16565,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "043345ce-a162-4556-95c9-4c9a79f4d404")
-		(property "Reference" "#SUPPLY084"
+		(property "Reference" "#SUPPLY083"
 			(at 200.66 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -16626,7 +16626,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "#SUPPLY084")
+					(reference "#SUPPLY083")
 					(unit 1)
 				)
 			)
@@ -16643,7 +16643,7 @@
 		(in_pos_files no)
 		(dnp yes)
 		(uuid "04b39d47-a88f-4664-9983-ceb28c79969a")
-		(property "Reference" "R90"
+		(property "Reference" "R89"
 			(at 31.75 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16806,7 +16806,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "R90")
+					(reference "R89")
 					(unit 1)
 				)
 			)
@@ -17014,7 +17014,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b0670ba-e00a-4cce-89a3-0d86a01c3dc2")
-		(property "Reference" "#SUPPLY083"
+		(property "Reference" "#SUPPLY082"
 			(at 190.5 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -17075,7 +17075,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "#SUPPLY083")
+					(reference "#SUPPLY082")
 					(unit 1)
 				)
 			)
@@ -17093,7 +17093,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c0c78e1-551a-4d2d-908a-068221c79972")
-		(property "Reference" "#+3V042"
+		(property "Reference" "#+3V041"
 			(at 226.06 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -17154,7 +17154,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "#+3V042")
+					(reference "#+3V041")
 					(unit 1)
 				)
 			)
@@ -17750,7 +17750,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "237fdce4-3740-49cf-a009-9f6d05933961")
-		(property "Reference" "D10"
+		(property "Reference" "D9"
 			(at 86.36 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17935,7 +17935,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "D10")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -17953,7 +17953,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "25a9dbee-cd62-4fff-8a8c-6b3132228826")
-		(property "Reference" "#FLG013"
+		(property "Reference" "#FLG014"
 			(at 226.06 142.875 0)
 			(hide yes)
 			(show_name no)
@@ -18014,7 +18014,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "#FLG013")
+					(reference "#FLG014")
 					(unit 1)
 				)
 			)
@@ -18444,7 +18444,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ea6e0c8-c455-4f4f-afd3-b32cb5f6b937")
-		(property "Reference" "C137"
+		(property "Reference" "C136"
 			(at 231.14 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18618,7 +18618,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "C137")
+					(reference "C136")
 					(unit 1)
 				)
 			)
@@ -18714,7 +18714,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "323b59cf-f755-4e9d-a285-f3fec59ee3ee")
-		(property "Reference" "C128"
+		(property "Reference" "C127"
 			(at 45.72 75.565 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18899,7 +18899,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "C128")
+					(reference "C127")
 					(unit 1)
 				)
 			)
@@ -18917,7 +18917,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3541f04a-e87e-4529-b83c-169860b73d44")
-		(property "Reference" "R95"
+		(property "Reference" "R94"
 			(at 142.24 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18939,7 +18939,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "PCM_EEZ_passives:R_0805_2012Metric"
+		(property "Footprint" "PCM_EEZ_passives:R_1206_3216Metric"
 			(at 142.24 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -18972,7 +18972,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "A126370CT-ND"
+		(property "DigiKey" "118-CR1206-JW-474ELFCT-ND"
 			(at 142.24 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -18983,7 +18983,7 @@
 				)
 			)
 		)
-		(property "Mouser" "71-CRCW0805470KFKEA"
+		(property "Mouser" "652-CR1206JW-474ELF"
 			(at 142.24 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -18994,7 +18994,7 @@
 				)
 			)
 		)
-		(property "TME" "SMD0805-470K"
+		(property "TME" "RC1206JR-07470K"
 			(at 142.24 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -19005,7 +19005,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17709"
+		(property "LCSC" "C137139"
 			(at 142.24 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -19060,7 +19060,7 @@
 				)
 			)
 		)
-		(property "Arrow (EUROPE)" "CRCW0805470KFKEA"
+		(property "Arrow (EUROPE)" ""
 			(at 142.24 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -19071,7 +19071,7 @@
 				)
 			)
 		)
-		(property "Arrow (ACNA)" "CRCW0805470KFKEA"
+		(property "Arrow (ACNA)" ""
 			(at 142.24 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -19091,7 +19091,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "R95")
+					(reference "R94")
 					(unit 1)
 				)
 			)
@@ -19109,7 +19109,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "36846b68-2cef-448c-9f12-236e5cb1c385")
-		(property "Reference" "C135"
+		(property "Reference" "C134"
 			(at 160.02 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19283,7 +19283,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "C135")
+					(reference "C134")
 					(unit 1)
 				)
 			)
@@ -19609,7 +19609,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4516524e-8768-4d28-96fd-317c801f7b96")
-		(property "Reference" "R92"
+		(property "Reference" "R91"
 			(at 75.565 175.26 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19783,7 +19783,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "R92")
+					(reference "R91")
 					(unit 1)
 				)
 			)
@@ -19801,7 +19801,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "476123a0-cb11-4163-ade3-c90d4887da78")
-		(property "Reference" "C136"
+		(property "Reference" "C135"
 			(at 226.06 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19975,7 +19975,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "C136")
+					(reference "C135")
 					(unit 1)
 				)
 			)
@@ -20151,7 +20151,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4dc1c8f1-f0d8-434d-b23f-e3ac1577229b")
-		(property "Reference" "C131"
+		(property "Reference" "C130"
 			(at 98.552 91.5924 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20325,7 +20325,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "C131")
+					(reference "C130")
 					(unit 1)
 				)
 			)
@@ -20421,7 +20421,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f7116dd-b8c3-4c12-af0e-36fd7419257d")
-		(property "Reference" "#SUPPLY085"
+		(property "Reference" "#SUPPLY084"
 			(at 226.06 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -20482,7 +20482,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "#SUPPLY085")
+					(reference "#SUPPLY084")
 					(unit 1)
 				)
 			)
@@ -20822,7 +20822,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56726fcd-58ba-4705-ba4d-c981da658829")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR037"
 			(at 102.87 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -20882,7 +20882,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "#PWR035")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -21126,7 +21126,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e187aa9-f11b-427a-8ee3-1f8fe99c5a50")
-		(property "Reference" "D9"
+		(property "Reference" "D8"
 			(at 86.36 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21311,7 +21311,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "D9")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -21329,7 +21329,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "60c06e3d-0f5a-422e-8d76-4e9d395fb2d7")
-		(property "Reference" "#SUPPLY086"
+		(property "Reference" "#SUPPLY085"
 			(at 236.22 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -21390,7 +21390,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "#SUPPLY086")
+					(reference "#SUPPLY085")
 					(unit 1)
 				)
 			)
@@ -21408,7 +21408,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65748367-8ee2-40c8-84b2-db3e7a77ea44")
-		(property "Reference" "R96"
+		(property "Reference" "R95"
 			(at 199.39 133.985 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21582,7 +21582,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "R96")
+					(reference "R95")
 					(unit 1)
 				)
 			)
@@ -21757,7 +21757,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d9e4cb7-f4ab-4ebf-acf3-7c6a3b92fa40")
-		(property "Reference" "C138"
+		(property "Reference" "C137"
 			(at 236.22 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21931,7 +21931,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "C138")
+					(reference "C137")
 					(unit 1)
 				)
 			)
@@ -21949,7 +21949,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "72ce39be-2bac-4fe2-a7c5-ee064f9ad245")
-		(property "Reference" "C132"
+		(property "Reference" "C131"
 			(at 104.14 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22134,7 +22134,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "C132")
+					(reference "C131")
 					(unit 1)
 				)
 			)
@@ -22307,7 +22307,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c829628-9068-4cf3-a3d6-d1366f911583")
-		(property "Reference" "#+3V044"
+		(property "Reference" "#+3V043"
 			(at 269.24 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -22368,7 +22368,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "#+3V044")
+					(reference "#+3V043")
 					(unit 1)
 				)
 			)
@@ -22385,7 +22385,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "861f6e66-903f-458e-84b4-446c68b671e2")
-		(property "Reference" "C130"
+		(property "Reference" "C129"
 			(at 86.36 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22570,7 +22570,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "C130")
+					(reference "C129")
 					(unit 1)
 				)
 			)
@@ -22588,7 +22588,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88a22602-4592-4c56-a3db-c850554753be")
-		(property "Reference" "R94"
+		(property "Reference" "R93"
 			(at 132.08 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22610,7 +22610,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "PCM_EEZ_passives:R_0805_2012Metric"
+		(property "Footprint" "PCM_EEZ_passives:R_1206_3216Metric"
 			(at 132.08 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -22643,7 +22643,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "A126370CT-ND"
+		(property "DigiKey" "118-CR1206-JW-474ELFCT-ND"
 			(at 132.08 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -22654,7 +22654,7 @@
 				)
 			)
 		)
-		(property "Mouser" "71-CRCW0805470KFKEA"
+		(property "Mouser" "652-CR1206JW-474ELF"
 			(at 132.08 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -22665,7 +22665,7 @@
 				)
 			)
 		)
-		(property "TME" "SMD0805-470K"
+		(property "TME" "RC1206JR-07470K"
 			(at 132.08 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -22676,7 +22676,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17709"
+		(property "LCSC" "C137139"
 			(at 132.08 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -22731,7 +22731,7 @@
 				)
 			)
 		)
-		(property "Arrow (EUROPE)" "CRCW0805470KFKEA"
+		(property "Arrow (EUROPE)" ""
 			(at 132.08 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -22742,7 +22742,7 @@
 				)
 			)
 		)
-		(property "Arrow (ACNA)" "CRCW0805470KFKEA"
+		(property "Arrow (ACNA)" ""
 			(at 132.08 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -22762,7 +22762,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "R94")
+					(reference "R93")
 					(unit 1)
 				)
 			)
@@ -23084,7 +23084,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "973afb88-b809-4101-bea1-70401c6d12a6")
-		(property "Reference" "#SUPPLY087"
+		(property "Reference" "#SUPPLY086"
 			(at 266.7 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -23145,7 +23145,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "#SUPPLY087")
+					(reference "#SUPPLY086")
 					(unit 1)
 				)
 			)
@@ -23467,7 +23467,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a28cdfdf-8c0c-4baf-83ac-b9515b4e7783")
-		(property "Reference" "R91"
+		(property "Reference" "R90"
 			(at 31.75 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23652,7 +23652,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "R91")
+					(reference "R90")
 					(unit 1)
 				)
 			)
@@ -24607,7 +24607,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae0070fc-fdae-4bfe-af3c-ffdaf680fc98")
-		(property "Reference" "#+3V043"
+		(property "Reference" "#+3V042"
 			(at 228.6 127 0)
 			(hide yes)
 			(show_name no)
@@ -24668,7 +24668,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "#+3V043")
+					(reference "#+3V042")
 					(unit 1)
 				)
 			)
@@ -24762,7 +24762,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4f5bd2f-ec0b-4902-ae82-6c57d6a02b17")
-		(property "Reference" "C129"
+		(property "Reference" "C128"
 			(at 78.74 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24947,7 +24947,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "C129")
+					(reference "C128")
 					(unit 1)
 				)
 			)
@@ -25231,7 +25231,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1042c0d-3e37-44ec-9794-b12d076f8300")
-		(property "Reference" "R93"
+		(property "Reference" "R92"
 			(at 85.725 172.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25405,7 +25405,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "R93")
+					(reference "R92")
 					(unit 1)
 				)
 			)
@@ -25738,7 +25738,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cfab7b1c-fbd9-4a52-ac5a-83b0301a507d")
-		(property "Reference" "#FLG014"
+		(property "Reference" "#FLG015"
 			(at 243.84 85.725 0)
 			(hide yes)
 			(show_name no)
@@ -25798,7 +25798,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "#FLG014")
+					(reference "#FLG015")
 					(unit 1)
 				)
 			)
@@ -25815,7 +25815,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4c3c152-37cb-4794-b432-bbd7ff4ea30f")
-		(property "Reference" "C134"
+		(property "Reference" "C133"
 			(at 144.78 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25989,7 +25989,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "C134")
+					(reference "C133")
 					(unit 1)
 				)
 			)
@@ -26007,7 +26007,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e8ec1167-f46b-4ed5-907c-7ea310c28d5f")
-		(property "Reference" "C133"
+		(property "Reference" "C132"
 			(at 137.16 95.885 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26018,7 +26018,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "10n/200V"
+		(property "Value" "4n7/250V"
 			(at 137.16 98.425 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26029,7 +26029,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "PCM_EEZ_passives:C_1206_3216Metric"
+		(property "Footprint" "PCM_EEZ_passives:C_1812_4532Metric"
 			(at 139.7 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -26062,7 +26062,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-4491-1-ND"
+		(property "DigiKey" "490-3493-1-ND"
 			(at 137.16 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -26073,7 +26073,7 @@
 				)
 			)
 		)
-		(property "Mouser" "603-C1206KRX7RABB103"
+		(property "Mouser" "81-GA343DR7GD472KL"
 			(at 137.16 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -26084,7 +26084,7 @@
 				)
 			)
 		)
-		(property "TME" "VJ1206Y103KXCTW1BC"
+		(property "TME" "GA343DR7GD472KW01L"
 			(at 137.16 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -26095,7 +26095,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C161101"
 			(at 137.16 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -26106,51 +26106,7 @@
 				)
 			)
 		)
-		(property "MF" ""
-			(at 137.16 96.52 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 137.16 96.52 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Name" ""
-			(at 137.16 96.52 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "PN" ""
-			(at 137.16 96.52 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Arrow (EUROPE)" "CC1206KRX7RABB103"
+		(property "Arrow (EUROPE)" ""
 			(at 139.7 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -26161,7 +26117,7 @@
 				)
 			)
 		)
-		(property "Arrow (ACNA)" "CC1206KRX7RABB103"
+		(property "Arrow (ACNA)" ""
 			(at 139.7 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -26181,7 +26137,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "C133")
+					(reference "C132")
 					(unit 1)
 				)
 			)
@@ -26514,7 +26470,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fc9b57d2-93c6-469a-ae5b-a7ab262113e2")
-		(property "Reference" "JP20"
+		(property "Reference" "JP19"
 			(at 232.41 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26669,7 +26625,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/9978f247-8f50-4e1a-a431-ff0e786a0608"
-					(reference "JP20")
+					(reference "JP19")
 					(unit 1)
 				)
 			)

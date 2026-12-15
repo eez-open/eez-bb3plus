@@ -117,7 +117,7 @@
         "pn:arrow-acna": "MCAST21GBB5106KTNA01",
         "pn:arrow-europe": "MCAST21GBB5106KTNA01"
       },
-      "C131": {
+      "C130": {
         "value": "10u",
         "footprint": "PCM_EEZ_passives:C_0805_2012Metric",
         "pn:digikey": "490-GRM21BR61E106MA73KCT-ND",
@@ -128,7 +128,18 @@
         "pn:arrow-acna": "MCAST21GBB5106KTNA01",
         "pn:arrow-europe": "MCAST21GBB5106KTNA01"
       },
-      "C134": {
+      "C133": {
+        "value": "10u",
+        "footprint": "PCM_EEZ_passives:C_0805_2012Metric",
+        "pn:digikey": "490-GRM21BR61E106MA73KCT-ND",
+        "pn:mouser": "81-GRM21BR61C106KE5K",
+        "pn:tme": "CL21A106KAYNNNE",
+        "pn:lcsc": "C15850",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "MCAST21GBB5106KTNA01",
+        "pn:arrow-europe": "MCAST21GBB5106KTNA01"
+      },
+      "C139": {
         "value": "10u",
         "footprint": "PCM_EEZ_passives:C_0805_2012Metric",
         "pn:digikey": "490-GRM21BR61E106MA73KCT-ND",
@@ -140,17 +151,6 @@
         "pn:arrow-europe": "MCAST21GBB5106KTNA01"
       },
       "C140": {
-        "value": "10u",
-        "footprint": "PCM_EEZ_passives:C_0805_2012Metric",
-        "pn:digikey": "490-GRM21BR61E106MA73KCT-ND",
-        "pn:mouser": "81-GRM21BR61C106KE5K",
-        "pn:tme": "CL21A106KAYNNNE",
-        "pn:lcsc": "C15850",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "MCAST21GBB5106KTNA01",
-        "pn:arrow-europe": "MCAST21GBB5106KTNA01"
-      },
-      "C141": {
         "value": "10u",
         "footprint": "PCM_EEZ_passives:C_0805_2012Metric",
         "pn:digikey": "490-GRM21BR61E106MA73KCT-ND",
@@ -568,7 +568,18 @@
         "pn:arrow-acna": "CL10B104KA8NNNC",
         "pn:arrow-europe": "CL10B104KA8NNNC"
       },
-      "C122": {
+      "C121": {
+        "value": "100n",
+        "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
+        "pn:digikey": "1276-6717-1-ND",
+        "pn:mouser": "80-C0603C104M4R",
+        "pn:tme": "CL10B104KA8NNNC",
+        "pn:lcsc": "C14663",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "CL10B104KA8NNNC",
+        "pn:arrow-europe": "CL10B104KA8NNNC"
+      },
+      "C127": {
         "value": "100n",
         "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
         "pn:digikey": "1276-6717-1-ND",
@@ -601,7 +612,7 @@
         "pn:arrow-acna": "CL10B104KA8NNNC",
         "pn:arrow-europe": "CL10B104KA8NNNC"
       },
-      "C130": {
+      "C131": {
         "value": "100n",
         "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
         "pn:digikey": "1276-6717-1-ND",
@@ -612,7 +623,7 @@
         "pn:arrow-acna": "CL10B104KA8NNNC",
         "pn:arrow-europe": "CL10B104KA8NNNC"
       },
-      "C132": {
+      "C138": {
         "value": "100n",
         "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
         "pn:digikey": "1276-6717-1-ND",
@@ -623,7 +634,7 @@
         "pn:arrow-acna": "CL10B104KA8NNNC",
         "pn:arrow-europe": "CL10B104KA8NNNC"
       },
-      "C139": {
+      "C141": {
         "value": "100n",
         "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
         "pn:digikey": "1276-6717-1-ND",
@@ -635,17 +646,6 @@
         "pn:arrow-europe": "CL10B104KA8NNNC"
       },
       "C142": {
-        "value": "100n",
-        "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
-        "pn:digikey": "1276-6717-1-ND",
-        "pn:mouser": "80-C0603C104M4R",
-        "pn:tme": "CL10B104KA8NNNC",
-        "pn:lcsc": "C14663",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "CL10B104KA8NNNC",
-        "pn:arrow-europe": "CL10B104KA8NNNC"
-      },
-      "C143": {
         "value": "100n",
         "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
         "pn:digikey": "1276-6717-1-ND",
@@ -909,7 +909,7 @@
         "pn:arrow-acna": "CL10A105KB8NNNC",
         "pn:arrow-europe": "CL10A105KB8NNNC"
       },
-      "C135": {
+      "C134": {
         "value": "1u",
         "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
         "pn:digikey": "1276-CL10A105KA8NFNCCT-ND",
@@ -1393,6 +1393,17 @@
         "pn:arrow-acna": "GRM155R60J104KA01D",
         "pn:arrow-europe": "GRM155R60J104KA01D"
       },
+      "C122": {
+        "value": "100n",
+        "footprint": "PCM_EEZ_passives:C_0402_1005Metric",
+        "pn:digikey": "490-6287-1-ND",
+        "pn:mouser": "81-GRM155R60J104KA1D",
+        "pn:tme": "GRM155R60J104KA01D",
+        "pn:lcsc": "C1525",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "GRM155R60J104KA01D",
+        "pn:arrow-europe": "GRM155R60J104KA01D"
+      },
       "C123": {
         "value": "100n",
         "footprint": "PCM_EEZ_passives:C_0402_1005Metric",
@@ -1437,7 +1448,7 @@
         "pn:arrow-acna": "GRM155R60J104KA01D",
         "pn:arrow-europe": "GRM155R60J104KA01D"
       },
-      "C127": {
+      "C135": {
         "value": "100n",
         "footprint": "PCM_EEZ_passives:C_0402_1005Metric",
         "pn:digikey": "490-6287-1-ND",
@@ -1460,17 +1471,6 @@
         "pn:arrow-europe": "GRM155R60J104KA01D"
       },
       "C137": {
-        "value": "100n",
-        "footprint": "PCM_EEZ_passives:C_0402_1005Metric",
-        "pn:digikey": "490-6287-1-ND",
-        "pn:mouser": "81-GRM155R60J104KA1D",
-        "pn:tme": "GRM155R60J104KA01D",
-        "pn:lcsc": "C1525",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "GRM155R60J104KA01D",
-        "pn:arrow-europe": "GRM155R60J104KA01D"
-      },
-      "C138": {
         "value": "100n",
         "footprint": "PCM_EEZ_passives:C_0402_1005Metric",
         "pn:digikey": "490-6287-1-ND",
@@ -1536,18 +1536,18 @@
         "pn:arrow-acna": "CL10C331JB8NNNC",
         "pn:arrow-europe": "CL10C331JB8NNNC"
       },
-      "C121": {
-        "value": "10n/200V",
-        "footprint": "PCM_EEZ_passives:C_1206_3216Metric",
-        "pn:digikey": "311-4491-1-ND",
-        "pn:mouser": "603-C1206KRX7RABB103",
-        "pn:tme": "VJ1206Y103KXCTW1BC",
-        "pn:lcsc": "",
+      "C132": {
+        "value": "4n7/250V",
+        "footprint": "PCM_EEZ_passives:C_1812_4532Metric",
+        "pn:digikey": "490-3493-1-ND",
+        "pn:mouser": "81-GA343DR7GD472KL",
+        "pn:tme": "GA343DR7GD472KW01L",
+        "pn:lcsc": "C161101",
         "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "CC1206KRX7RABB103",
-        "pn:arrow-europe": "CC1206KRX7RABB103"
+        "pn:arrow-acna": "",
+        "pn:arrow-europe": ""
       },
-      "C133": {
+      "C143": {
         "value": "10n/200V",
         "footprint": "PCM_EEZ_passives:C_1206_3216Metric",
         "pn:digikey": "311-4491-1-ND",
@@ -1559,17 +1559,6 @@
         "pn:arrow-europe": "CC1206KRX7RABB103"
       },
       "C144": {
-        "value": "10n/200V",
-        "footprint": "PCM_EEZ_passives:C_1206_3216Metric",
-        "pn:digikey": "311-4491-1-ND",
-        "pn:mouser": "603-C1206KRX7RABB103",
-        "pn:tme": "VJ1206Y103KXCTW1BC",
-        "pn:lcsc": "",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "CC1206KRX7RABB103",
-        "pn:arrow-europe": "CC1206KRX7RABB103"
-      },
-      "C145": {
         "value": "10n/200V",
         "footprint": "PCM_EEZ_passives:C_1206_3216Metric",
         "pn:digikey": "311-4491-1-ND",
@@ -1646,7 +1635,7 @@
         "pn:arrow-acna": "BAS316",
         "pn:arrow-europe": "BAS316"
       },
-      "D7": {
+      "D8": {
         "value": "BAS316",
         "footprint": "PCM_EEZ_SMD:SOD-323_1P8X1P35_ONS-M",
         "pn:digikey": "5399-BAS316CT-ND",
@@ -1668,18 +1657,7 @@
         "pn:arrow-acna": "BAS316",
         "pn:arrow-europe": "BAS316"
       },
-      "D10": {
-        "value": "BAS316",
-        "footprint": "PCM_EEZ_SMD:SOD-323_1P8X1P35_ONS-M",
-        "pn:digikey": "5399-BAS316CT-ND",
-        "pn:mouser": "637-BAS316WS-AQ",
-        "pn:tme": "BAS316-QX",
-        "pn:lcsc": "C2128",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "BAS316",
-        "pn:arrow-europe": "BAS316"
-      },
-      "D8": {
+      "D7": {
         "value": "SKL16",
         "footprint": "PCM_EEZ_SMD:SOD123",
         "pn:digikey": "RB160MM-60CT-ND",
@@ -2141,17 +2119,6 @@
         "pn:arrow-acna": "-",
         "pn:arrow-europe": ""
       },
-      "JP19": {
-        "value": "10129378-902001BLF",
-        "footprint": "PCM_EEZ_connectors:PinHeader_1x02_P2.54mm_Vertical",
-        "pn:digikey": "10129378-902001BLF-ND",
-        "pn:mouser": "649-1012937890201BLF",
-        "pn:tme": "ZL201-02G",
-        "pn:lcsc": "C3324910",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "10129378-902001BLF",
-        "pn:arrow-europe": "10129378-902001BLF"
-      },
       "K1": {
         "value": "AZ943-1CH-12DE",
         "footprint": "PCM_EEZ_THT:AZ943-1CH-12DE",
@@ -2537,7 +2504,7 @@
         "pn:arrow-acna": "2N7002",
         "pn:arrow-europe": "2N7002"
       },
-      "Q7": {
+      "Q5": {
         "value": "2N7002",
         "footprint": "PCM_EEZ_SMD:SOT103P240X110-3N",
         "pn:digikey": "T2N7002AKLMCT-ND",
@@ -2559,7 +2526,18 @@
         "pn:arrow-acna": "2N7002",
         "pn:arrow-europe": "2N7002"
       },
-      "Q5": {
+      "Q9": {
+        "value": "2N7002",
+        "footprint": "PCM_EEZ_SMD:SOT103P240X110-3N",
+        "pn:digikey": "T2N7002AKLMCT-ND",
+        "pn:mouser": "757-T2N7002AKLM",
+        "pn:tme": "2N7002LT1G",
+        "pn:lcsc": "C8545",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "2N7002",
+        "pn:arrow-europe": "2N7002"
+      },
+      "Q6": {
         "value": "MMBT5401",
         "footprint": "PCM_EEZ_SMD:SOT23-BEC",
         "pn:digikey": "MMBT5401-FDICT-ND",
@@ -2570,7 +2548,7 @@
         "pn:arrow-acna": "MMBT5401LT1G",
         "pn:arrow-europe": "MMBT5401LT1G"
       },
-      "Q6": {
+      "Q7": {
         "value": "DMP3013SFV-7",
         "footprint": "PCM_EEZ_SMD:TRANS_FDMC8010",
         "pn:digikey": "31-DMP3018SFV-13CT-ND",
@@ -2582,6 +2560,138 @@
         "pn:arrow-europe": ""
       },
       "R3": {
+        "value": "47K",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "13-RC0603FR-1347KLCT-ND",
+        "pn:mouser": "603-RC0603FR-0747KL",
+        "pn:tme": "SMD0603-47K-1%",
+        "pn:lcsc": "C25819",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "RC0603FR-0747KL",
+        "pn:arrow-europe": "RC0603FR-0747KL"
+      },
+      "R18": {
+        "value": "47K",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "13-RC0603FR-1347KLCT-ND",
+        "pn:mouser": "603-RC0603FR-0747KL",
+        "pn:tme": "SMD0603-47K-1%",
+        "pn:lcsc": "C25819",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "RC0603FR-0747KL",
+        "pn:arrow-europe": "RC0603FR-0747KL"
+      },
+      "R38": {
+        "value": "47K",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "13-RC0603FR-1347KLCT-ND",
+        "pn:mouser": "603-RC0603FR-0747KL",
+        "pn:tme": "SMD0603-47K-1%",
+        "pn:lcsc": "C25819",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "RC0603FR-0747KL",
+        "pn:arrow-europe": "RC0603FR-0747KL"
+      },
+      "R86": {
+        "value": "47K",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "13-RC0603FR-1347KLCT-ND",
+        "pn:mouser": "603-RC0603FR-0747KL",
+        "pn:tme": "SMD0603-47K-1%",
+        "pn:lcsc": "C25819",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "RC0603FR-0747KL",
+        "pn:arrow-europe": "RC0603FR-0747KL"
+      },
+      "R95": {
+        "value": "47K",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "13-RC0603FR-1347KLCT-ND",
+        "pn:mouser": "603-RC0603FR-0747KL",
+        "pn:tme": "SMD0603-47K-1%",
+        "pn:lcsc": "C25819",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "RC0603FR-0747KL",
+        "pn:arrow-europe": "RC0603FR-0747KL"
+      },
+      "R4": {
+        "value": "1K8",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "13-RC0603FR-131K8LCT-ND",
+        "pn:mouser": "603-RC0603FR-131K8L",
+        "pn:tme": "SMD0603-1K8-1%",
+        "pn:lcsc": "C4177",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "RC0603FR-131K8L",
+        "pn:arrow-europe": "RC0603FR-131K8L"
+      },
+      "R20": {
+        "value": "1K8",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "13-RC0603FR-131K8LCT-ND",
+        "pn:mouser": "603-RC0603FR-131K8L",
+        "pn:tme": "SMD0603-1K8-1%",
+        "pn:lcsc": "C4177",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "RC0603FR-131K8L",
+        "pn:arrow-europe": "RC0603FR-131K8L"
+      },
+      "R22": {
+        "value": "1K8",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "13-RC0603FR-131K8LCT-ND",
+        "pn:mouser": "603-RC0603FR-131K8L",
+        "pn:tme": "SMD0603-1K8-1%",
+        "pn:lcsc": "C4177",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "RC0603FR-131K8L",
+        "pn:arrow-europe": "RC0603FR-131K8L"
+      },
+      "R28": {
+        "value": "1K8",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "13-RC0603FR-131K8LCT-ND",
+        "pn:mouser": "603-RC0603FR-131K8L",
+        "pn:tme": "SMD0603-1K8-1%",
+        "pn:lcsc": "C4177",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "RC0603FR-131K8L",
+        "pn:arrow-europe": "RC0603FR-131K8L"
+      },
+      "R83": {
+        "value": "1K8",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "13-RC0603FR-131K8LCT-ND",
+        "pn:mouser": "603-RC0603FR-131K8L",
+        "pn:tme": "SMD0603-1K8-1%",
+        "pn:lcsc": "C4177",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "RC0603FR-131K8L",
+        "pn:arrow-europe": "RC0603FR-131K8L"
+      },
+      "R84": {
+        "value": "1K8",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "13-RC0603FR-131K8LCT-ND",
+        "pn:mouser": "603-RC0603FR-131K8L",
+        "pn:tme": "SMD0603-1K8-1%",
+        "pn:lcsc": "C4177",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "RC0603FR-131K8L",
+        "pn:arrow-europe": "RC0603FR-131K8L"
+      },
+      "R85": {
+        "value": "1K8",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "13-RC0603FR-131K8LCT-ND",
+        "pn:mouser": "603-RC0603FR-131K8L",
+        "pn:tme": "SMD0603-1K8-1%",
+        "pn:lcsc": "C4177",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "RC0603FR-131K8L",
+        "pn:arrow-europe": "RC0603FR-131K8L"
+      },
+      "R5": {
         "value": "330R",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "311-330LMCT-ND",
@@ -2592,7 +2702,18 @@
         "pn:arrow-acna": "RC0603FR-07330RL",
         "pn:arrow-europe": "RC0603FR-07330RL"
       },
-      "R4": {
+      "R6": {
+        "value": "330R",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "311-330LMCT-ND",
+        "pn:mouser": "603-RC0603FR-07330RL",
+        "pn:tme": "SMD0603-330R-1%",
+        "pn:lcsc": "C23138",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "RC0603FR-07330RL",
+        "pn:arrow-europe": "RC0603FR-07330RL"
+      },
+      "R9": {
         "value": "330R",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "311-330LMCT-ND",
@@ -2604,28 +2725,6 @@
         "pn:arrow-europe": "RC0603FR-07330RL"
       },
       "R7": {
-        "value": "330R",
-        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "311-330LMCT-ND",
-        "pn:mouser": "603-RC0603FR-07330RL",
-        "pn:tme": "SMD0603-330R-1%",
-        "pn:lcsc": "C23138",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-07330RL",
-        "pn:arrow-europe": "RC0603FR-07330RL"
-      },
-      "R5": {
-        "value": "10K",
-        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-1310KLCT-ND",
-        "pn:mouser": "603-RC0603FR-1310KL",
-        "pn:tme": "RC0603FR-0710K",
-        "pn:lcsc": "C25804",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-1310KL",
-        "pn:arrow-europe": "RC0603FR-1310KL"
-      },
-      "R6": {
         "value": "10K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1310KLCT-ND",
@@ -2647,7 +2746,7 @@
         "pn:arrow-acna": "RC0603FR-1310KL",
         "pn:arrow-europe": "RC0603FR-1310KL"
       },
-      "R9": {
+      "R10": {
         "value": "10K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1310KLCT-ND",
@@ -2658,7 +2757,7 @@
         "pn:arrow-acna": "RC0603FR-1310KL",
         "pn:arrow-europe": "RC0603FR-1310KL"
       },
-      "R13": {
+      "R11": {
         "value": "10K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1310KLCT-ND",
@@ -2669,7 +2768,7 @@
         "pn:arrow-acna": "RC0603FR-1310KL",
         "pn:arrow-europe": "RC0603FR-1310KL"
       },
-      "R14": {
+      "R15": {
         "value": "10K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1310KLCT-ND",
@@ -2680,7 +2779,7 @@
         "pn:arrow-acna": "RC0603FR-1310KL",
         "pn:arrow-europe": "RC0603FR-1310KL"
       },
-      "R18": {
+      "R16": {
         "value": "10K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1310KLCT-ND",
@@ -2691,7 +2790,7 @@
         "pn:arrow-acna": "RC0603FR-1310KL",
         "pn:arrow-europe": "RC0603FR-1310KL"
       },
-      "R39": {
+      "R19": {
         "value": "10K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1310KLCT-ND",
@@ -2713,7 +2812,7 @@
         "pn:arrow-acna": "RC0603FR-1310KL",
         "pn:arrow-europe": "RC0603FR-1310KL"
       },
-      "R55": {
+      "R41": {
         "value": "10K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1310KLCT-ND",
@@ -2768,7 +2867,7 @@
         "pn:arrow-acna": "RC0603FR-1310KL",
         "pn:arrow-europe": "RC0603FR-1310KL"
       },
-      "R63": {
+      "R60": {
         "value": "10K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1310KLCT-ND",
@@ -2801,7 +2900,7 @@
         "pn:arrow-acna": "RC0603FR-1310KL",
         "pn:arrow-europe": "RC0603FR-1310KL"
       },
-      "R67": {
+      "R66": {
         "value": "10K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1310KLCT-ND",
@@ -2823,7 +2922,7 @@
         "pn:arrow-acna": "RC0603FR-1310KL",
         "pn:arrow-europe": "RC0603FR-1310KL"
       },
-      "R73": {
+      "R69": {
         "value": "10K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1310KLCT-ND",
@@ -2834,7 +2933,7 @@
         "pn:arrow-acna": "RC0603FR-1310KL",
         "pn:arrow-europe": "RC0603FR-1310KL"
       },
-      "R75": {
+      "R74": {
         "value": "10K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1310KLCT-ND",
@@ -2845,7 +2944,7 @@
         "pn:arrow-acna": "RC0603FR-1310KL",
         "pn:arrow-europe": "RC0603FR-1310KL"
       },
-      "R77": {
+      "R76": {
         "value": "10K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1310KLCT-ND",
@@ -2900,7 +2999,7 @@
         "pn:arrow-acna": "RC0603FR-1310KL",
         "pn:arrow-europe": "RC0603FR-1310KL"
       },
-      "R88": {
+      "R82": {
         "value": "10K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1310KLCT-ND",
@@ -2911,7 +3010,7 @@
         "pn:arrow-acna": "RC0603FR-1310KL",
         "pn:arrow-europe": "RC0603FR-1310KL"
       },
-      "R91": {
+      "R87": {
         "value": "10K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1310KLCT-ND",
@@ -2922,18 +3021,18 @@
         "pn:arrow-acna": "RC0603FR-1310KL",
         "pn:arrow-europe": "RC0603FR-1310KL"
       },
-      "R11": {
-        "value": "100K",
+      "R90": {
+        "value": "10K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "311-100KHRCT-ND",
-        "pn:mouser": "603-RC0603FR-07100KL",
-        "pn:tme": "RC0603FR-07100K",
-        "pn:lcsc": "C25803",
+        "pn:digikey": "13-RC0603FR-1310KLCT-ND",
+        "pn:mouser": "603-RC0603FR-1310KL",
+        "pn:tme": "RC0603FR-0710K",
+        "pn:lcsc": "C25804",
         "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-07100KL",
-        "pn:arrow-europe": "RC0603FR-07100KL"
+        "pn:arrow-acna": "RC0603FR-1310KL",
+        "pn:arrow-europe": "RC0603FR-1310KL"
       },
-      "R35": {
+      "R13": {
         "value": "100K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "311-100KHRCT-ND",
@@ -2955,7 +3054,7 @@
         "pn:arrow-acna": "RC0603FR-07100KL",
         "pn:arrow-europe": "RC0603FR-07100KL"
       },
-      "R41": {
+      "R37": {
         "value": "100K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "311-100KHRCT-ND",
@@ -2977,7 +3076,7 @@
         "pn:arrow-acna": "RC0603FR-07100KL",
         "pn:arrow-europe": "RC0603FR-07100KL"
       },
-      "R61": {
+      "R43": {
         "value": "100K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "311-100KHRCT-ND",
@@ -2988,7 +3087,7 @@
         "pn:arrow-acna": "RC0603FR-07100KL",
         "pn:arrow-europe": "RC0603FR-07100KL"
       },
-      "R69": {
+      "R62": {
         "value": "100K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "311-100KHRCT-ND",
@@ -2999,7 +3098,7 @@
         "pn:arrow-acna": "RC0603FR-07100KL",
         "pn:arrow-europe": "RC0603FR-07100KL"
       },
-      "R74": {
+      "R70": {
         "value": "100K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "311-100KHRCT-ND",
@@ -3010,7 +3109,18 @@
         "pn:arrow-acna": "RC0603FR-07100KL",
         "pn:arrow-europe": "RC0603FR-07100KL"
       },
-      "R12": {
+      "R75": {
+        "value": "100K",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "311-100KHRCT-ND",
+        "pn:mouser": "603-RC0603FR-07100KL",
+        "pn:tme": "RC0603FR-07100K",
+        "pn:lcsc": "C25803",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "RC0603FR-07100KL",
+        "pn:arrow-europe": "RC0603FR-07100KL"
+      },
+      "R14": {
         "value": "100R",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-10100RLCT-ND",
@@ -3020,173 +3130,63 @@
         "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
         "pn:arrow-acna": "RC0603FR-100RL",
         "pn:arrow-europe": "RC0603FR-100RL"
-      },
-      "R16": {
-        "value": "100R",
-        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-10100RLCT-ND",
-        "pn:mouser": "603-RC0603FR-100RL",
-        "pn:tme": "CRCW0603100RFKTABC",
-        "pn:lcsc": "C22775",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-100RL",
-        "pn:arrow-europe": "RC0603FR-100RL"
-      },
-      "R20": {
-        "value": "100R",
-        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-10100RLCT-ND",
-        "pn:mouser": "603-RC0603FR-100RL",
-        "pn:tme": "CRCW0603100RFKTABC",
-        "pn:lcsc": "C22775",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-100RL",
-        "pn:arrow-europe": "RC0603FR-100RL"
-      },
-      "R25": {
-        "value": "100R",
-        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-10100RLCT-ND",
-        "pn:mouser": "603-RC0603FR-100RL",
-        "pn:tme": "CRCW0603100RFKTABC",
-        "pn:lcsc": "C22775",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-100RL",
-        "pn:arrow-europe": "RC0603FR-100RL"
-      },
-      "R32": {
-        "value": "100R",
-        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-10100RLCT-ND",
-        "pn:mouser": "603-RC0603FR-100RL",
-        "pn:tme": "CRCW0603100RFKTABC",
-        "pn:lcsc": "C22775",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-100RL",
-        "pn:arrow-europe": "RC0603FR-100RL"
-      },
-      "R54": {
-        "value": "100R",
-        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-10100RLCT-ND",
-        "pn:mouser": "603-RC0603FR-100RL",
-        "pn:tme": "CRCW0603100RFKTABC",
-        "pn:lcsc": "C22775",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-100RL",
-        "pn:arrow-europe": "RC0603FR-100RL"
-      },
-      "R17": {
-        "value": "47K",
-        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-1347KLCT-ND",
-        "pn:mouser": "603-RC0603FR-0747KL",
-        "pn:tme": "SMD0603-47K-1%",
-        "pn:lcsc": "C25819",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-0747KL",
-        "pn:arrow-europe": "RC0603FR-0747KL"
-      },
-      "R37": {
-        "value": "47K",
-        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-1347KLCT-ND",
-        "pn:mouser": "603-RC0603FR-0747KL",
-        "pn:tme": "SMD0603-47K-1%",
-        "pn:lcsc": "C25819",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-0747KL",
-        "pn:arrow-europe": "RC0603FR-0747KL"
-      },
-      "R87": {
-        "value": "47K",
-        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-1347KLCT-ND",
-        "pn:mouser": "603-RC0603FR-0747KL",
-        "pn:tme": "SMD0603-47K-1%",
-        "pn:lcsc": "C25819",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-0747KL",
-        "pn:arrow-europe": "RC0603FR-0747KL"
-      },
-      "R96": {
-        "value": "47K",
-        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-1347KLCT-ND",
-        "pn:mouser": "603-RC0603FR-0747KL",
-        "pn:tme": "SMD0603-47K-1%",
-        "pn:lcsc": "C25819",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-0747KL",
-        "pn:arrow-europe": "RC0603FR-0747KL"
-      },
-      "R19": {
-        "value": "1K8",
-        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-131K8LCT-ND",
-        "pn:mouser": "603-RC0603FR-131K8L",
-        "pn:tme": "SMD0603-1K8-1%",
-        "pn:lcsc": "C4177",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-131K8L",
-        "pn:arrow-europe": "RC0603FR-131K8L"
       },
       "R21": {
-        "value": "1K8",
+        "value": "100R",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-131K8LCT-ND",
-        "pn:mouser": "603-RC0603FR-131K8L",
-        "pn:tme": "SMD0603-1K8-1%",
-        "pn:lcsc": "C4177",
+        "pn:digikey": "13-RC0603FR-10100RLCT-ND",
+        "pn:mouser": "603-RC0603FR-100RL",
+        "pn:tme": "CRCW0603100RFKTABC",
+        "pn:lcsc": "C22775",
         "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-131K8L",
-        "pn:arrow-europe": "RC0603FR-131K8L"
+        "pn:arrow-acna": "RC0603FR-100RL",
+        "pn:arrow-europe": "RC0603FR-100RL"
       },
-      "R27": {
-        "value": "1K8",
+      "R26": {
+        "value": "100R",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-131K8LCT-ND",
-        "pn:mouser": "603-RC0603FR-131K8L",
-        "pn:tme": "SMD0603-1K8-1%",
-        "pn:lcsc": "C4177",
+        "pn:digikey": "13-RC0603FR-10100RLCT-ND",
+        "pn:mouser": "603-RC0603FR-100RL",
+        "pn:tme": "CRCW0603100RFKTABC",
+        "pn:lcsc": "C22775",
         "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-131K8L",
-        "pn:arrow-europe": "RC0603FR-131K8L"
+        "pn:arrow-acna": "RC0603FR-100RL",
+        "pn:arrow-europe": "RC0603FR-100RL"
       },
-      "R82": {
-        "value": "1K8",
+      "R33": {
+        "value": "100R",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-131K8LCT-ND",
-        "pn:mouser": "603-RC0603FR-131K8L",
-        "pn:tme": "SMD0603-1K8-1%",
-        "pn:lcsc": "C4177",
+        "pn:digikey": "13-RC0603FR-10100RLCT-ND",
+        "pn:mouser": "603-RC0603FR-100RL",
+        "pn:tme": "CRCW0603100RFKTABC",
+        "pn:lcsc": "C22775",
         "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-131K8L",
-        "pn:arrow-europe": "RC0603FR-131K8L"
+        "pn:arrow-acna": "RC0603FR-100RL",
+        "pn:arrow-europe": "RC0603FR-100RL"
       },
-      "R83": {
-        "value": "1K8",
+      "R55": {
+        "value": "100R",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-131K8LCT-ND",
-        "pn:mouser": "603-RC0603FR-131K8L",
-        "pn:tme": "SMD0603-1K8-1%",
-        "pn:lcsc": "C4177",
+        "pn:digikey": "13-RC0603FR-10100RLCT-ND",
+        "pn:mouser": "603-RC0603FR-100RL",
+        "pn:tme": "CRCW0603100RFKTABC",
+        "pn:lcsc": "C22775",
         "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-131K8L",
-        "pn:arrow-europe": "RC0603FR-131K8L"
+        "pn:arrow-acna": "RC0603FR-100RL",
+        "pn:arrow-europe": "RC0603FR-100RL"
       },
-      "R86": {
-        "value": "1K8",
+      "R23": {
+        "value": "68R",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-131K8LCT-ND",
-        "pn:mouser": "603-RC0603FR-131K8L",
-        "pn:tme": "SMD0603-1K8-1%",
-        "pn:lcsc": "C4177",
+        "pn:digikey": "13-RC0603FR-1368RLCT-ND",
+        "pn:mouser": "603-RC0603FR-1368RL",
+        "pn:tme": "SMD0603-68R-1%",
+        "pn:lcsc": "C4112406",
         "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-131K8L",
-        "pn:arrow-europe": "RC0603FR-131K8L"
+        "pn:arrow-acna": "RC0603FR-1368RL",
+        "pn:arrow-europe": "RC0603FR-1368RL"
       },
-      "R22": {
+      "R91": {
         "value": "68R",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1368RLCT-ND",
@@ -3208,29 +3208,7 @@
         "pn:arrow-acna": "RC0603FR-1368RL",
         "pn:arrow-europe": "RC0603FR-1368RL"
       },
-      "R93": {
-        "value": "68R",
-        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "13-RC0603FR-1368RLCT-ND",
-        "pn:mouser": "603-RC0603FR-1368RL",
-        "pn:tme": "SMD0603-68R-1%",
-        "pn:lcsc": "C4112406",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-1368RL",
-        "pn:arrow-europe": "RC0603FR-1368RL"
-      },
-      "R23": {
-        "value": "18K",
-        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "311-18.0KHRCT-ND",
-        "pn:mouser": "603-RC0603FR-0718KL",
-        "pn:tme": "SMD0603-18K-1%",
-        "pn:lcsc": "C25810",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-0718KL",
-        "pn:arrow-europe": "RC0603FR-0718KL"
-      },
-      "R51": {
+      "R24": {
         "value": "18K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "311-18.0KHRCT-ND",
@@ -3252,7 +3230,18 @@
         "pn:arrow-acna": "RC0603FR-0718KL",
         "pn:arrow-europe": "RC0603FR-0718KL"
       },
-      "R24": {
+      "R53": {
+        "value": "18K",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "311-18.0KHRCT-ND",
+        "pn:mouser": "603-RC0603FR-0718KL",
+        "pn:tme": "SMD0603-18K-1%",
+        "pn:lcsc": "C25810",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "RC0603FR-0718KL",
+        "pn:arrow-europe": "RC0603FR-0718KL"
+      },
+      "R25": {
         "value": "12K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "311-12.0KHRCT-ND",
@@ -3263,7 +3252,7 @@
         "pn:arrow-acna": "RC0603FR-0712KL",
         "pn:arrow-europe": "RC0603FR-0712KL"
       },
-      "R71": {
+      "R72": {
         "value": "12K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "311-12.0KHRCT-ND",
@@ -3274,7 +3263,7 @@
         "pn:arrow-acna": "RC0603FR-0712KL",
         "pn:arrow-europe": "RC0603FR-0712KL"
       },
-      "R26": {
+      "R27": {
         "value": "4K7",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "311-4.70KHRCT-ND",
@@ -3285,7 +3274,7 @@
         "pn:arrow-acna": "RC0603FR-134K7L",
         "pn:arrow-europe": "RC0603FR-134K7L"
       },
-      "R29": {
+      "R30": {
         "value": "4K7",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "311-4.70KHRCT-ND",
@@ -3296,18 +3285,7 @@
         "pn:arrow-acna": "RC0603FR-134K7L",
         "pn:arrow-europe": "RC0603FR-134K7L"
       },
-      "R38": {
-        "value": "4K7",
-        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "311-4.70KHRCT-ND",
-        "pn:mouser": "603-RC0603FR-134K7L",
-        "pn:tme": "SMD0603-4K7-1%",
-        "pn:lcsc": "C23162",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-134K7L",
-        "pn:arrow-europe": "RC0603FR-134K7L"
-      },
-      "R45": {
+      "R39": {
         "value": "4K7",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "311-4.70KHRCT-ND",
@@ -3329,18 +3307,18 @@
         "pn:arrow-acna": "RC0603FR-134K7L",
         "pn:arrow-europe": "RC0603FR-134K7L"
       },
-      "R28": {
-        "value": "3K3",
+      "R47": {
+        "value": "4K7",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-        "pn:digikey": "YAG1300CT-ND",
-        "pn:mouser": "603-RC0603FR-073K3P",
-        "pn:tme": "SMD0603-3K3-1%",
-        "pn:lcsc": "C22978",
+        "pn:digikey": "311-4.70KHRCT-ND",
+        "pn:mouser": "603-RC0603FR-134K7L",
+        "pn:tme": "SMD0603-4K7-1%",
+        "pn:lcsc": "C23162",
         "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RC0603FR-073K3P",
-        "pn:arrow-europe": "RC0603FR-073K3P"
+        "pn:arrow-acna": "RC0603FR-134K7L",
+        "pn:arrow-europe": "RC0603FR-134K7L"
       },
-      "R48": {
+      "R29": {
         "value": "3K3",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "YAG1300CT-ND",
@@ -3362,16 +3340,16 @@
         "pn:arrow-acna": "RC0603FR-073K3P",
         "pn:arrow-europe": "RC0603FR-073K3P"
       },
-      "R30": {
-        "value": "110K/0.5W",
-        "footprint": "PCM_EEZ_passives:R_2010_5025Metric",
-        "pn:digikey": "738-RMCF2010JT110KCT-ND",
-        "pn:mouser": "603-RC2010JK-07110KL",
-        "pn:tme": "-",
-        "pn:lcsc": "C4049644",
+      "R50": {
+        "value": "3K3",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "YAG1300CT-ND",
+        "pn:mouser": "603-RC0603FR-073K3P",
+        "pn:tme": "SMD0603-3K3-1%",
+        "pn:lcsc": "C22978",
         "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "RMCF2010JT110K",
-        "pn:arrow-europe": "RMCF2010JT110K"
+        "pn:arrow-acna": "RC0603FR-073K3P",
+        "pn:arrow-europe": "RC0603FR-073K3P"
       },
       "R31": {
         "value": "110K/0.5W",
@@ -3384,16 +3362,16 @@
         "pn:arrow-acna": "RMCF2010JT110K",
         "pn:arrow-europe": "RMCF2010JT110K"
       },
-      "R33": {
-        "value": "470K",
-        "footprint": "PCM_EEZ_passives:R_0805_2012Metric",
-        "pn:digikey": "A126370CT-ND",
-        "pn:mouser": "71-CRCW0805470KFKEA",
-        "pn:tme": "SMD0805-470K",
-        "pn:lcsc": "C17709",
+      "R32": {
+        "value": "110K/0.5W",
+        "footprint": "PCM_EEZ_passives:R_2010_5025Metric",
+        "pn:digikey": "738-RMCF2010JT110KCT-ND",
+        "pn:mouser": "603-RC2010JK-07110KL",
+        "pn:tme": "-",
+        "pn:lcsc": "C4049644",
         "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "CRCW0805470KFKEA",
-        "pn:arrow-europe": "CRCW0805470KFKEA"
+        "pn:arrow-acna": "RMCF2010JT110K",
+        "pn:arrow-europe": "RMCF2010JT110K"
       },
       "R34": {
         "value": "470K",
@@ -3406,7 +3384,7 @@
         "pn:arrow-acna": "CRCW0805470KFKEA",
         "pn:arrow-europe": "CRCW0805470KFKEA"
       },
-      "R84": {
+      "R35": {
         "value": "470K",
         "footprint": "PCM_EEZ_passives:R_0805_2012Metric",
         "pn:digikey": "A126370CT-ND",
@@ -3417,40 +3395,7 @@
         "pn:arrow-acna": "CRCW0805470KFKEA",
         "pn:arrow-europe": "CRCW0805470KFKEA"
       },
-      "R85": {
-        "value": "470K",
-        "footprint": "PCM_EEZ_passives:R_0805_2012Metric",
-        "pn:digikey": "A126370CT-ND",
-        "pn:mouser": "71-CRCW0805470KFKEA",
-        "pn:tme": "SMD0805-470K",
-        "pn:lcsc": "C17709",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "CRCW0805470KFKEA",
-        "pn:arrow-europe": "CRCW0805470KFKEA"
-      },
-      "R94": {
-        "value": "470K",
-        "footprint": "PCM_EEZ_passives:R_0805_2012Metric",
-        "pn:digikey": "A126370CT-ND",
-        "pn:mouser": "71-CRCW0805470KFKEA",
-        "pn:tme": "SMD0805-470K",
-        "pn:lcsc": "C17709",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "CRCW0805470KFKEA",
-        "pn:arrow-europe": "CRCW0805470KFKEA"
-      },
-      "R95": {
-        "value": "470K",
-        "footprint": "PCM_EEZ_passives:R_0805_2012Metric",
-        "pn:digikey": "A126370CT-ND",
-        "pn:mouser": "71-CRCW0805470KFKEA",
-        "pn:tme": "SMD0805-470K",
-        "pn:lcsc": "C17709",
-        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
-        "pn:arrow-acna": "CRCW0805470KFKEA",
-        "pn:arrow-europe": "CRCW0805470KFKEA"
-      },
-      "R43": {
+      "R44": {
         "value": "36K5",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1336K5LCT-ND",
@@ -3461,7 +3406,7 @@
         "pn:arrow-acna": "RC0603FR-1336K5L",
         "pn:arrow-europe": "RC0603FR-1336K5L"
       },
-      "R44": {
+      "R45": {
         "value": "11K8",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-AC0603FR-0711K8LCT-ND",
@@ -3472,7 +3417,7 @@
         "pn:arrow-acna": "AC0603FR-0711K8L",
         "pn:arrow-europe": "AC0603FR-0711K8L"
       },
-      "R47": {
+      "R48": {
         "value": "39K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-1339KLCT-ND",
@@ -3483,7 +3428,7 @@
         "pn:arrow-acna": "RC0603FR-1339KL",
         "pn:arrow-europe": "RC0603FR-1339KL"
       },
-      "R50": {
+      "R51": {
         "value": "1K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-131KLCT-ND",
@@ -3494,7 +3439,7 @@
         "pn:arrow-acna": "RC0603FR-131KL",
         "pn:arrow-europe": "RC0603FR-131KL"
       },
-      "R62": {
+      "R63": {
         "value": "200K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-13200KLCT-ND",
@@ -3505,7 +3450,7 @@
         "pn:arrow-acna": "RC0603FR-13200KL",
         "pn:arrow-europe": "RC0603FR-13200KL"
       },
-      "R66": {
+      "R67": {
         "value": "200K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-13200KLCT-ND",
@@ -3516,7 +3461,7 @@
         "pn:arrow-acna": "RC0603FR-13200KL",
         "pn:arrow-europe": "RC0603FR-13200KL"
       },
-      "R72": {
+      "R73": {
         "value": "200K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-13200KLCT-ND",
@@ -3527,7 +3472,7 @@
         "pn:arrow-acna": "RC0603FR-13200KL",
         "pn:arrow-europe": "RC0603FR-13200KL"
       },
-      "R76": {
+      "R77": {
         "value": "20K",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "311-20.0KHRCT-ND",
@@ -3538,7 +3483,7 @@
         "pn:arrow-acna": "AC0603FR-1320KL",
         "pn:arrow-europe": "AC0603FR-1320KL"
       },
-      "R89": {
+      "R88": {
         "value": "7K5",
         "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
         "pn:digikey": "13-RC0603FR-137K5LCT-ND",
@@ -3548,6 +3493,28 @@
         "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
         "pn:arrow-acna": "RC0603FR-137K5L",
         "pn:arrow-europe": "RC0603FR-137K5L"
+      },
+      "R93": {
+        "value": "470K",
+        "footprint": "PCM_EEZ_passives:R_1206_3216Metric",
+        "pn:digikey": "118-CR1206-JW-474ELFCT-ND",
+        "pn:mouser": "652-CR1206JW-474ELF",
+        "pn:tme": "RC1206JR-07470K",
+        "pn:lcsc": "C137139",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "",
+        "pn:arrow-europe": ""
+      },
+      "R94": {
+        "value": "470K",
+        "footprint": "PCM_EEZ_passives:R_1206_3216Metric",
+        "pn:digikey": "118-CR1206-JW-474ELFCT-ND",
+        "pn:mouser": "652-CR1206JW-474ELF",
+        "pn:tme": "RC1206JR-07470K",
+        "pn:lcsc": "C137139",
+        "custom:14697ba9-a090-4404-99d4-80580c020b44": "",
+        "pn:arrow-acna": "",
+        "pn:arrow-europe": ""
       },
       "SAR1": {
         "value": "2051-47-SM-RPLF",
@@ -3976,8 +3943,8 @@
   "manualSuppliers": [],
   "rows": [
     {
-      "id": "c43e73c4-1fbd-4986-91f6-baaf266f4153",
-      "reference": "C1,C3,C25,C29,C35,C47,C49,C55,C86,C113,C131,C134,C140,C141",
+      "id": "ee0dbbe0-f5d0-4645-a395-e79b7ecdf23d",
+      "reference": "C1,C3,C25,C29,C35,C47,C49,C55,C86,C113,C130,C133,C139,C140",
       "value": "10u",
       "qty": 14,
       "footprint": "PCM_EEZ_passives:C_0805_2012Metric",
@@ -3989,12 +3956,11 @@
         "arrow-acna": "MCAST21GBB5106KTNA01",
         "arrow-europe": "MCAST21GBB5106KTNA01"
       },
-      "custom": {},
-      "buyToBreak": true
+      "custom": {}
     },
     {
-      "id": "dece3d9a-c0b8-4075-8707-fa82799380bf",
-      "reference": "C2,C4,C5,C10,C11,C15,C26,C27,C32,C34,C48,C50,C54,C58,C65,C87,C88,C89,C90,C91,C93,C94,C95,C96,C97,C98,C99,C100,C101,C102,C103,C104,C106,C107,C109,C110,C114,C122,C128,C129,C130,C132,C139,C142,C143",
+      "id": "c6b64448-2345-4d6a-8583-31d932e86d4e",
+      "reference": "C2,C4,C5,C10,C11,C15,C26,C27,C32,C34,C48,C50,C54,C58,C65,C87,C88,C89,C90,C91,C93,C94,C95,C96,C97,C98,C99,C100,C101,C102,C103,C104,C106,C107,C109,C110,C114,C121,C127,C128,C129,C131,C138,C141,C142",
       "value": "100n",
       "qty": 45,
       "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
@@ -4010,7 +3976,7 @@
       "buyToBreak": true
     },
     {
-      "id": "205b9a6b-6ae6-42ce-a8b3-3357ca1947b5",
+      "id": "f87d5af1-edbc-48da-af3f-266caa82a9b2",
       "reference": "C6,C7,C72,C73",
       "value": "10p",
       "qty": 4,
@@ -4027,7 +3993,7 @@
       "buyToBreak": true
     },
     {
-      "id": "78fff7bf-4968-44c2-8a22-f030bfc4ae00",
+      "id": "9ef643a3-1672-4a85-932a-1be820486f04",
       "reference": "C8,C13,C18,C21,C31,C33,C64,C66,C67",
       "value": "10n",
       "qty": 9,
@@ -4036,7 +4002,7 @@
         "digikey": "1276-1009-1-ND",
         "mouser": "187-CL10B103KB8NNNC",
         "tme": "CL10B103KB8NNNC",
-        "lcsc": "C1588",
+        "lcsc": "C57112",
         "arrow-acna": "GRM033R61E103KA12D",
         "arrow-europe": "CL10B103KB8NNNC"
       },
@@ -4044,7 +4010,7 @@
       "buyToBreak": true
     },
     {
-      "id": "c0cd0ffc-e48d-42d3-b5e5-82e62d966e1e",
+      "id": "7834ab07-0aee-4bc1-b923-2763df638065",
       "reference": "C9,C120",
       "value": "4u7",
       "qty": 2,
@@ -4060,15 +4026,15 @@
       "custom": {}
     },
     {
-      "id": "17cacb1c-9bb7-4c25-b696-ca71ecc26123",
-      "reference": "C12,C17,C30,C38,C52,C57,C59,C60,C135",
+      "id": "97f62740-bfa4-4d3b-b8cc-b614e920e8a6",
+      "reference": "C12,C17,C30,C38,C52,C57,C59,C60,C134",
       "value": "1u",
       "qty": 9,
       "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
       "partNumbers": {
         "digikey": "1276-CL10A105KA8NFNCCT-ND",
         "mouser": "187-CL10A105KL8NNNC",
-        "tme": "CL10A105KB8NNNC",
+        "tme": "CL10B105KB8NQNC",
         "lcsc": "C15849",
         "arrow-acna": "CL10A105KB8NNNC",
         "arrow-europe": "CL10A105KB8NNNC"
@@ -4077,7 +4043,7 @@
       "buyToBreak": true
     },
     {
-      "id": "04c67abc-05c7-444e-9a72-877f14ba3243",
+      "id": "29bd3a91-e0f7-4880-b5cb-a5341a4f0f46",
       "reference": "C14",
       "value": "CE5R5105HF-ZJ",
       "qty": 1,
@@ -4095,7 +4061,7 @@
       }
     },
     {
-      "id": "224dd873-ab88-45d7-abf1-ed13039a0a75",
+      "id": "c4375efc-a4d8-47d7-9b63-dbb4975309d9",
       "reference": "C16",
       "value": "33n/Y2",
       "qty": 1,
@@ -4111,7 +4077,7 @@
       "custom": {}
     },
     {
-      "id": "9dd90525-e68e-407f-ba51-654e58dd6b3d",
+      "id": "63bd6718-9578-449c-9e70-ef802958f98b",
       "reference": "C19,C56",
       "value": "EEEFK1V470P",
       "qty": 2,
@@ -4121,13 +4087,13 @@
         "mouser": "667-EEE-FK1V470P",
         "tme": "EEEFK1V470P",
         "lcsc": "C178565",
-        "arrow-europe": "EEE-FK1V470P",
-        "arrow-acna": "EEE-FK1V470P"
+        "arrow-acna": "EEE-FK1V470P",
+        "arrow-europe": "EEE-FK1V470P"
       },
       "custom": {}
     },
     {
-      "id": "19603f7c-a982-484f-bdb4-703a5f4edf64",
+      "id": "dcdb8a0d-bea6-4948-95e1-9f790197d660",
       "reference": "C20,C22,C28",
       "value": "100n/X2",
       "qty": 3,
@@ -4140,11 +4106,10 @@
         "arrow-acna": "-",
         "arrow-europe": "R46KI310000M1M"
       },
-      "custom": {},
-      "buyToBreak": true
+      "custom": {}
     },
     {
-      "id": "00f4136a-652c-46a6-b9ec-056b5829deee",
+      "id": "6bac243d-2de4-45ef-ae44-b6fc86083e87",
       "reference": "C23,C24",
       "value": "2n2/Y2",
       "qty": 2,
@@ -4157,11 +4122,10 @@
         "arrow-acna": "-",
         "arrow-europe": "B32620A0222K000"
       },
-      "custom": {},
-      "buyToBreak": true
+      "custom": {}
     },
     {
-      "id": "ba3025e6-9d5d-4dce-b4ea-7da0f1c99b1e",
+      "id": "c40420d2-6441-44c8-af49-72f9e31f55b5",
       "reference": "C36,C92",
       "value": "47p",
       "qty": 2,
@@ -4177,7 +4141,7 @@
       "custom": {}
     },
     {
-      "id": "4aa2611d-6bd8-43ae-98e7-89421943489a",
+      "id": "b73f6ad2-46bf-4bfa-898b-c81f560c132f",
       "reference": "C37,C39,C40",
       "value": "47u",
       "qty": 3,
@@ -4190,11 +4154,10 @@
         "arrow-acna": "GRM31CE70J476ME15L",
         "arrow-europe": "GRM31CE70J476ME15L"
       },
-      "custom": {},
-      "buyToBreak": true
+      "custom": {}
     },
     {
-      "id": "5a8ccaa3-c15c-4ee3-95c1-cc76f06e203b",
+      "id": "b2845a6d-da69-44ba-a6b7-25c39f81907a",
       "reference": "C41,C42,C43,C44,C45,C46,C105,C108,C111",
       "value": "22u",
       "qty": 9,
@@ -4211,7 +4174,7 @@
       "buyToBreak": true
     },
     {
-      "id": "4f5932db-b53a-446e-8745-d72d57576550",
+      "id": "d19e8c3e-cd84-4ad0-beac-8654741b8a2e",
       "reference": "C61",
       "value": "1n",
       "qty": 1,
@@ -4221,13 +4184,12 @@
         "mouser": "187-CL10B102KB8NNNC",
         "tme": "CL10B102KB8NNNC",
         "lcsc": "C1588",
-        "arrow-acna": "C0805C102J5GAC",
-        "arrow-europe": "C0805C102J5GAC"
+        "arrow-acna": "C0805C102J5GAC"
       },
       "custom": {}
     },
     {
-      "id": "06d678a4-a8a5-4216-ac14-66cfeabe4054",
+      "id": "841c3041-9d35-4eb2-aaf8-b7f5b892fea1",
       "reference": "C62,C63",
       "value": "33p/1kV",
       "qty": 2,
@@ -4242,8 +4204,8 @@
       "custom": {}
     },
     {
-      "id": "9e3ea557-bc61-491d-b490-91bd19b4d4da",
-      "reference": "C68,C69,C70,C71,C74,C75,C76,C77,C78,C79,C80,C81,C82,C83,C84,C85,C117,C123,C124,C125,C126,C127,C136,C137,C138",
+      "id": "b0edc2a1-5938-49ff-8a96-0b848d12c338",
+      "reference": "C68,C69,C70,C71,C74,C75,C76,C77,C78,C79,C80,C81,C82,C83,C84,C85,C117,C122,C123,C124,C125,C126,C135,C136,C137",
       "value": "100n",
       "qty": 25,
       "footprint": "PCM_EEZ_passives:C_0402_1005Metric",
@@ -4258,7 +4220,7 @@
       "custom": {}
     },
     {
-      "id": "7e16e686-6163-4436-a057-83c044b40a8f",
+      "id": "e0be8192-2617-4283-95bd-8dd4c106203b",
       "reference": "C112,C115,C116",
       "value": "100u",
       "qty": 3,
@@ -4274,7 +4236,7 @@
       "custom": {}
     },
     {
-      "id": "1f3048f7-c181-4ae9-95d1-7e659d467d13",
+      "id": "c56c38d6-e61e-4898-bb4d-5a62a4ee3966",
       "reference": "C118,C119",
       "value": "330p",
       "qty": 2,
@@ -4287,14 +4249,27 @@
         "arrow-acna": "CL10C331JB8NNNC",
         "arrow-europe": "CL10C331JB8NNNC"
       },
-      "custom": {},
-      "buyToBreak": true
+      "custom": {}
     },
     {
-      "id": "50bf67b0-3cdb-4b60-9bc7-df8d2484a5b9",
-      "reference": "C121,C133,C144,C145",
+      "id": "7ddbf4d6-3a04-452e-8db5-15c03dd5db3f",
+      "reference": "C132",
+      "value": "4n7/250V",
+      "qty": 1,
+      "footprint": "PCM_EEZ_passives:C_1812_4532Metric",
+      "partNumbers": {
+        "digikey": "490-3493-1-ND",
+        "mouser": "81-GA343DR7GD472KL",
+        "tme": "GA343DR7GD472KW01L",
+        "lcsc": "C161101"
+      },
+      "custom": {}
+    },
+    {
+      "id": "03d2652c-b55d-40b3-87a7-5e55fccd8f5b",
+      "reference": "C143,C144",
       "value": "10n/200V",
-      "qty": 4,
+      "qty": 2,
       "footprint": "PCM_EEZ_passives:C_1206_3216Metric",
       "partNumbers": {
         "digikey": "311-4491-1-ND",
@@ -4303,14 +4278,13 @@
         "arrow-acna": "CC1206KRX7RABB103",
         "arrow-europe": "CC1206KRX7RABB103"
       },
-      "custom": {},
-      "buyToBreak": true
+      "custom": {}
     },
     {
-      "id": "494f6ea9-8ed1-40c4-b293-5237938a425d",
-      "reference": "D1,D2,D3,D4,D5,D6,D7,D9,D10",
+      "id": "d5417af8-ca26-43a2-b6b1-baff0368f5c7",
+      "reference": "D1,D2,D3,D4,D5,D6,D8,D9",
       "value": "BAS316",
-      "qty": 9,
+      "qty": 8,
       "footprint": "PCM_EEZ_SMD:SOD-323_1P8X1P35_ONS-M",
       "partNumbers": {
         "digikey": "5399-BAS316CT-ND",
@@ -4324,8 +4298,8 @@
       "buyToBreak": true
     },
     {
-      "id": "96cce2a4-20af-4fb0-8fac-0795d9b6b429",
-      "reference": "D8",
+      "id": "700a8a3d-c85d-4f7c-8b8f-9835e53aacee",
+      "reference": "D7",
       "value": "SKL16",
       "qty": 1,
       "footprint": "PCM_EEZ_SMD:SOD123",
@@ -4337,11 +4311,10 @@
         "arrow-acna": "SKL16",
         "arrow-europe": "SKL16"
       },
-      "custom": {},
-      "buyToBreak": true
+      "custom": {}
     },
     {
-      "id": "92608916-a6f0-40cb-a540-39cb8786cae5",
+      "id": "a32ff644-e5a1-44d5-a873-94cf1fad0dcd",
       "reference": "F1,F2",
       "value": "ZKT-4A",
       "qty": 2,
@@ -4359,7 +4332,7 @@
       }
     },
     {
-      "id": "90af1516-f394-4a2a-87d4-3829a8ed72a2",
+      "id": "0e657a88-2d68-4097-8e5f-e9be2d1ba4bc",
       "reference": "FB1,FB5,FB6",
       "value": "BLM18AG102SH1D",
       "qty": 3,
@@ -4375,7 +4348,7 @@
       "custom": {}
     },
     {
-      "id": "8aa80176-896c-4eed-b6f9-34a1660585b0",
+      "id": "e93a12dd-f14b-4d2d-8501-b0aff091e73f",
       "reference": "FB2",
       "value": "LSMCA160808T180NGR",
       "qty": 1,
@@ -4391,7 +4364,7 @@
       "custom": {}
     },
     {
-      "id": "475e8e89-8528-46de-bf96-40c374978403",
+      "id": "808aeaa7-a307-40e0-993d-0e64a564355e",
       "reference": "FB3,FB4",
       "value": "BLE18PS080SN1D",
       "qty": 2,
@@ -4401,13 +4374,13 @@
         "mouser": "81-BLE18PS080SN1D",
         "tme": "BLE18PS080SN1D",
         "lcsc": "C3764407",
-        "arrow-europe": "BLE18PS080SN1D",
-        "arrow-acna": "BLE18PS080SN1D"
+        "arrow-acna": "BLE18PS080SN1D",
+        "arrow-europe": "BLE18PS080SN1D"
       },
       "custom": {}
     },
     {
-      "id": "a2a08fb3-b129-4bcf-b9eb-245ff14324db",
+      "id": "865b9fcb-c763-4148-952e-69b898e13813",
       "reference": "FH1,FH2,FH3,FH4",
       "value": "3561KTR",
       "qty": 4,
@@ -4417,13 +4390,13 @@
         "mouser": "534-3561KTR",
         "tme": "-",
         "lcsc": "C3205939",
-        "arrow-europe": "3561KTR",
-        "arrow-acna": "-"
+        "arrow-acna": "-",
+        "arrow-europe": "3561KTR"
       },
       "custom": {}
     },
     {
-      "id": "836a3da1-90d0-46ef-a2fd-c62be25af4ba",
+      "id": "4889df26-8b37-458b-8252-e8d14710dd43",
       "reference": "IC1",
       "value": "PI3USB102ZLEX",
       "qty": 1,
@@ -4433,13 +4406,13 @@
         "mouser": "729-PI3USB102GZLEX",
         "tme": "-",
         "lcsc": "C155356",
-        "arrow-europe": "PI3USB102ZLEX",
-        "arrow-acna": "PI3USB102ZLEX"
+        "arrow-acna": "PI3USB102ZLEX",
+        "arrow-europe": "PI3USB102ZLEX"
       },
       "custom": {}
     },
     {
-      "id": "47ba5831-8b7a-45fd-a8db-0babb82ffff0",
+      "id": "b91bf59c-9ce6-4a68-b3ee-61784c55837a",
       "reference": "IC2",
       "value": "M24C32-DFDW6TP",
       "qty": 1,
@@ -4455,7 +4428,7 @@
       "custom": {}
     },
     {
-      "id": "f3676603-a39a-4229-be28-8ed7c753a667",
+      "id": "69d3fdf2-e61c-4c3b-a4d7-90cfae5343bb",
       "reference": "IC3",
       "value": "TPS3851H18EDRBR",
       "qty": 1,
@@ -4465,13 +4438,13 @@
         "mouser": "595-TPS3851H18EDRBR",
         "tme": "TPS3851H18EDRBT",
         "lcsc": "C702216",
-        "arrow-europe": "TPS3851H18EDRBR",
-        "arrow-acna": "TPS3851H18EDRBR"
+        "arrow-acna": "TPS3851H18EDRBR",
+        "arrow-europe": "TPS3851H18EDRBR"
       },
       "custom": {}
     },
     {
-      "id": "a1c1fb20-fa42-49d9-87b9-74e85567c922",
+      "id": "e5cec9f7-f4d7-422d-a3f5-5b23645275dc",
       "reference": "IC4",
       "value": "STM32G071RBT6",
       "qty": 1,
@@ -4487,7 +4460,7 @@
       "custom": {}
     },
     {
-      "id": "9d8ff43d-f59c-4a7d-9a88-de44c140b598",
+      "id": "461c8fe3-43be-4b57-904a-53b79b841176",
       "reference": "IC5",
       "value": "SN74HCS02PWR",
       "qty": 1,
@@ -4503,7 +4476,7 @@
       "custom": {}
     },
     {
-      "id": "ec2f0a81-dfb8-4521-8191-d18ef550ae1a",
+      "id": "d4cf0787-6347-42aa-a8c3-f6dddb1107fc",
       "reference": "IC6,IC16",
       "value": "TPS62933ODRLR",
       "qty": 2,
@@ -4519,7 +4492,7 @@
       "custom": {}
     },
     {
-      "id": "10c14ef1-cd59-4916-8031-16e83e88a3c3",
+      "id": "1976a9e6-981f-4a2b-aa62-d3de67a3f124",
       "reference": "IC7",
       "value": "LM64460CPPQRYFRQ1",
       "qty": 1,
@@ -4535,7 +4508,7 @@
       "custom": {}
     },
     {
-      "id": "cb5268ff-6a78-408b-a345-ca8ce31d9dd9",
+      "id": "c2cdf36b-6097-49de-9412-399aa137afbf",
       "reference": "IC8",
       "value": "EMC2301-1-ACZL-TR",
       "qty": 1,
@@ -4551,7 +4524,7 @@
       "custom": {}
     },
     {
-      "id": "dc2e0b87-b4be-4ace-8390-02c96cd73252",
+      "id": "2c34c97f-768a-4f4e-8968-6cc12fb98cb6",
       "reference": "IC9",
       "value": "ISO6763FDWR",
       "qty": 1,
@@ -4567,7 +4540,7 @@
       "custom": {}
     },
     {
-      "id": "49e3a748-868f-4554-b84b-8397bf776057",
+      "id": "a34bb509-d3a5-49e1-8ad4-e2734ae1d610",
       "reference": "IC10",
       "value": "BD00FC0W",
       "qty": 1,
@@ -4583,7 +4556,7 @@
       "custom": {}
     },
     {
-      "id": "30b3c918-dc02-442e-b15f-9831145b61e3",
+      "id": "74c51a89-5d7a-4820-89bc-9aa9d69b258b",
       "reference": "IC11",
       "value": "SP485EN-L/TR",
       "qty": 1,
@@ -4598,7 +4571,7 @@
       "custom": {}
     },
     {
-      "id": "5a5d2fc6-33a2-4db2-bf80-a2334a50ca4d",
+      "id": "8a594fd1-ec0c-4b5e-903c-61c11ea8bf57",
       "reference": "IC12",
       "value": "TLV77333PDBVR",
       "qty": 1,
@@ -4614,7 +4587,7 @@
       "custom": {}
     },
     {
-      "id": "7ae16b74-cc1e-443b-a788-043afeebc52f",
+      "id": "b5fcd766-3970-46d7-be55-2cc91130db4e",
       "reference": "IC13,IC14",
       "value": "TPD4E001DRLR",
       "qty": 2,
@@ -4627,11 +4600,10 @@
         "arrow-acna": "TPD4E001DRLR",
         "arrow-europe": "TPD4E001DRLR"
       },
-      "custom": {},
-      "buyToBreak": true
+      "custom": {}
     },
     {
-      "id": "706f85a1-8262-45c2-8ccd-06571efd1bc9",
+      "id": "e7996ac9-a9eb-4fdb-bc3e-8797096caf03",
       "reference": "IC15",
       "value": "USB5807C/KD",
       "qty": 1,
@@ -4647,7 +4619,7 @@
       "custom": {}
     },
     {
-      "id": "4a19fc28-dfeb-41e2-aa5f-849430da3e8f",
+      "id": "3319c727-1bfc-4e5c-93d7-b8937a4e74cb",
       "reference": "IC17",
       "value": "MIC2026A-1YM-TR",
       "qty": 1,
@@ -4657,13 +4629,13 @@
         "mouser": "998-MIC2026A-1YMTR",
         "tme": "MIC2026A-1YM",
         "lcsc": "C627741",
-        "arrow-europe": "MIC2026A-1YM-TR",
-        "arrow-acna": "MIC2026A-1YM-TR"
+        "arrow-acna": "MIC2026A-1YM-TR",
+        "arrow-europe": "MIC2026A-1YM-TR"
       },
       "custom": {}
     },
     {
-      "id": "c0bd46a3-b18f-42c8-98e2-adc0bef1bbd2",
+      "id": "52d04da3-9118-4342-aeac-5fc06de968b7",
       "reference": "IC18",
       "value": "PTN5150AHXMP",
       "qty": 1,
@@ -4681,7 +4653,7 @@
       }
     },
     {
-      "id": "f765437c-22f7-4671-a9a6-0cbb4262732a",
+      "id": "f21fdf3f-6b46-40f2-b40e-65a18f5d758b",
       "reference": "IC19",
       "value": "TPS2068EDBVR",
       "qty": 1,
@@ -4697,7 +4669,7 @@
       "custom": {}
     },
     {
-      "id": "355d375a-b8eb-4fc3-8772-26eb61ef23ef",
+      "id": "1ef2640d-c882-45b4-a0d7-fdebdd8c66e7",
       "reference": "IC20,IC21",
       "value": "TPD2E001DRLR",
       "qty": 2,
@@ -4713,7 +4685,7 @@
       "custom": {}
     },
     {
-      "id": "3b156c6a-ed8b-4ae8-a3ab-d082ef4c0f35",
+      "id": "7c060fa1-86c7-4520-879b-c3eccd476bf6",
       "reference": "IC22",
       "value": "FUSB340TMX",
       "qty": 1,
@@ -4729,7 +4701,7 @@
       "custom": {}
     },
     {
-      "id": "4c2dd39b-9506-40c9-ad0c-56863a5c9388",
+      "id": "259dbdb8-737d-46a1-bad5-d9bacab486f3",
       "reference": "IC23",
       "value": "TPS22948DCKR",
       "qty": 1,
@@ -4745,7 +4717,7 @@
       "custom": {}
     },
     {
-      "id": "248ef447-eceb-4f8c-b025-b20ecf8f20ac",
+      "id": "98a7e5bd-55d3-407f-8809-f056a93497de",
       "reference": "IC24,IC26",
       "value": "SN74LVC1G3157DCK",
       "qty": 2,
@@ -4761,7 +4733,7 @@
       "custom": {}
     },
     {
-      "id": "0f0830ed-6584-42e0-b826-5c0699cdab52",
+      "id": "a5fa1893-f1e5-4f1d-94f4-5eb80af3a9c6",
       "reference": "IC25",
       "value": "5PB1106PGGK",
       "qty": 1,
@@ -4778,7 +4750,7 @@
       }
     },
     {
-      "id": "44720530-ddc1-419c-9170-d9629ccd645c",
+      "id": "76e69b17-8334-49b4-a310-a4c0e61b5176",
       "reference": "IC27",
       "value": "FXL6408UMX",
       "qty": 1,
@@ -4796,7 +4768,7 @@
       }
     },
     {
-      "id": "15ef1b6b-6d93-4cc8-903b-bde9e3a767ca",
+      "id": "6366635a-90ff-4d8e-8452-5d0e39efd3d6",
       "reference": "IC28",
       "value": "ULN2003D",
       "qty": 1,
@@ -4812,7 +4784,7 @@
       "custom": {}
     },
     {
-      "id": "b573b75e-2b50-4e89-a29b-3caf21897e4d",
+      "id": "88aa90ea-b44b-4a90-a7ae-a2ac412b0e5c",
       "reference": "IC29",
       "value": "ADG2188Y",
       "qty": 1,
@@ -4827,23 +4799,7 @@
       "custom": {}
     },
     {
-      "id": "8e855314-8a26-434d-bb40-dec22d99c151",
-      "reference": "JP19",
-      "value": "10129378-902001BLF",
-      "qty": 1,
-      "footprint": "PCM_EEZ_connectors:PinHeader_1x02_P2.54mm_Vertical",
-      "partNumbers": {
-        "digikey": "10129378-902001BLF-ND",
-        "mouser": "649-1012937890201BLF",
-        "tme": "ZL201-02G",
-        "lcsc": "C3324910",
-        "arrow-europe": "10129378-902001BLF",
-        "arrow-acna": "10129378-902001BLF"
-      },
-      "custom": {}
-    },
-    {
-      "id": "3ec65e75-1c83-48b5-9d23-870647c76ce4",
+      "id": "f45ce277-0f36-445d-9462-2f92d5ec56f6",
       "reference": "K1,K2",
       "value": "AZ943-1CH-12DE",
       "qty": 2,
@@ -4858,7 +4814,7 @@
       "custom": {}
     },
     {
-      "id": "d6a5aee7-2429-49a8-ba5f-2755da3abda3",
+      "id": "6e779c04-869e-4ccf-8025-51427f9c8cac",
       "reference": "K3,K4,K5,K6,K7",
       "value": "RT424012",
       "qty": 5,
@@ -4868,13 +4824,13 @@
         "mouser": "655-RT424012",
         "tme": "RT424012",
         "lcsc": "C1524591",
-        "arrow-europe": "RT424012",
-        "arrow-acna": "RT424012"
+        "arrow-acna": "RT424012",
+        "arrow-europe": "RT424012"
       },
       "custom": {}
     },
     {
-      "id": "ffd83916-37ba-4334-a9d5-f52157090284",
+      "id": "90d96096-83ed-446b-bb46-4dbfac77e743",
       "reference": "L1",
       "value": "6u8",
       "qty": 1,
@@ -4889,7 +4845,7 @@
       "custom": {}
     },
     {
-      "id": "efb101c0-2630-4b9e-bfd3-2173c4b0a7a9",
+      "id": "08c2e1a5-6a01-4386-9f0c-9bb0122ab2d1",
       "reference": "L2",
       "value": "2200HT-221-V-RC",
       "qty": 1,
@@ -4905,7 +4861,7 @@
       "custom": {}
     },
     {
-      "id": "35306473-8c1a-4fc6-95f7-ad8dee0f81fa",
+      "id": "cac5abcf-33c4-41ad-97cb-f9412617951a",
       "reference": "L3",
       "value": "RN222-4-02-3M3",
       "qty": 1,
@@ -4921,7 +4877,7 @@
       "custom": {}
     },
     {
-      "id": "4c62978c-13e5-41f1-a776-9be6634f4e71",
+      "id": "417071d1-a37d-4c4e-b9c4-d71edfc3f77f",
       "reference": "L4",
       "value": "2u2",
       "qty": 1,
@@ -4936,7 +4892,7 @@
       "custom": {}
     },
     {
-      "id": "73145367-6bd2-412f-9699-de61c545fd80",
+      "id": "fc7797dd-369f-4c5e-936a-e2632f5e627f",
       "reference": "L5,L8",
       "value": "1u",
       "qty": 2,
@@ -4952,7 +4908,7 @@
       "custom": {}
     },
     {
-      "id": "94d48941-d849-40ce-9da7-2689a2ff79fa",
+      "id": "a3051593-256f-4ecc-a31b-19270ebcb89a",
       "reference": "L6",
       "value": "MLZ2012N6R8LT000",
       "qty": 1,
@@ -4962,13 +4918,13 @@
         "mouser": "810-MLZ2012N6R8LT000",
         "tme": "MLZ2012N6R8LT000",
         "lcsc": "C82157",
-        "arrow-europe": "MLZ2012N6R8LT000",
-        "arrow-acna": "MLZ2012N6R8LT000"
+        "arrow-acna": "MLZ2012N6R8LT000",
+        "arrow-europe": "MLZ2012N6R8LT000"
       },
       "custom": {}
     },
     {
-      "id": "f6befdd4-f28a-4a92-a3af-0ca09e7e7736",
+      "id": "c056d5c0-a8e8-4cd9-8cb8-1509bd981ccf",
       "reference": "L7",
       "value": "DLW21SN900SQ2L",
       "qty": 1,
@@ -4978,22 +4934,22 @@
         "mouser": "81-DLW21SN900SQ2L",
         "tme": "DLW21SN900SQ2L",
         "lcsc": "C97856",
-        "arrow-europe": "DLW21SN900SQ2L",
-        "arrow-acna": "DLW21SN900SQ2L"
+        "arrow-acna": "DLW21SN900SQ2L",
+        "arrow-europe": "DLW21SN900SQ2L"
       },
       "custom": {}
     },
     {
-      "id": "2159fe7c-ab30-4c4e-8dba-7f3293371c52",
+      "id": "e66c4f70-ab33-4eb8-854f-ce029a84705c",
       "reference": "L9,L10,L11,L12,L13,L14,L15,L16",
       "value": "EMI8142MUTAG",
       "qty": 8,
       "footprint": "PCM_EEZ_passives:ECMF42450A60N10",
       "partNumbers": {
-        "lcsc": "C2662314",
         "digikey": "EMI8142MUTAGOSCT-ND",
         "mouser": "863-EMI8142MUTAG",
         "tme": "EMI8142MUTAG",
+        "lcsc": "C2662314",
         "arrow-acna": "EMI8142MUTAG",
         "arrow-europe": "EMI8142MUTAG"
       },
@@ -5002,7 +4958,7 @@
       }
     },
     {
-      "id": "70ce18d3-859e-47ac-859a-eb63be4da3fd",
+      "id": "a1c4bddb-8857-4a92-b043-820b6528b914",
       "reference": "LED1",
       "value": "LTST-C170KGKT",
       "qty": 1,
@@ -5012,13 +4968,13 @@
         "mouser": "859-LTST-C170KGKT",
         "tme": "LTST-C170KGKT",
         "lcsc": "C98221",
-        "arrow-europe": "LTST-C170KGKT",
-        "arrow-acna": "LTST-C170KGKT"
+        "arrow-acna": "LTST-C170KGKT",
+        "arrow-europe": "LTST-C170KGKT"
       },
       "custom": {}
     },
     {
-      "id": "32b61ddd-3fe0-437f-b3ba-d6836ff2e513",
+      "id": "ebec2d42-9252-4dd4-ad7a-8a3849767314",
       "reference": "LED2,LED3,LED5,LED6,LED7",
       "value": "LTST-C170KRKT",
       "qty": 5,
@@ -5028,13 +4984,13 @@
         "mouser": "859-LTST-C170KRKT",
         "tme": "LTST-C170KRKT",
         "lcsc": "C94868",
-        "arrow-europe": "LTST-C170KRKT",
-        "arrow-acna": "LTST-C170KRKT"
+        "arrow-acna": "LTST-C170KRKT",
+        "arrow-europe": "LTST-C170KRKT"
       },
       "custom": {}
     },
     {
-      "id": "1da53460-c982-4e9c-b233-50f64157fdc4",
+      "id": "f8d758c3-8048-4fa5-aa7a-2c22d6d26d48",
       "reference": "NTC1",
       "value": "B57236S0200M000",
       "qty": 1,
@@ -5044,14 +5000,13 @@
         "mouser": "871-B57236S0200M000",
         "tme": "B57236S0200M",
         "lcsc": "C3762401",
-        "arrow-europe": "B57236S0200M000",
-        "arrow-acna": "-"
+        "arrow-acna": "-",
+        "arrow-europe": "B57236S0200M000"
       },
-      "custom": {},
-      "buyToBreak": true
+      "custom": {}
     },
     {
-      "id": "0a5d0bde-e270-4102-a0b1-a99b43274425",
+      "id": "32c9d28b-787f-4551-af40-d9c7332162cd",
       "reference": "OK1",
       "value": "TLP291(GB.SE(T",
       "qty": 1,
@@ -5061,31 +5016,31 @@
         "mouser": "757-TLP291GBSE",
         "tme": "TLP291-GB.SE-T",
         "lcsc": "C2942904",
-        "arrow-europe": "TLP291(GB,SE(T",
-        "arrow-acna": "TLP291(GB,SE(T"
+        "arrow-acna": "TLP291(GB,SE(T",
+        "arrow-europe": "TLP291(GB,SE(T"
       },
       "custom": {}
     },
     {
-      "id": "60103752-d587-478d-b9f4-b16585f3eb7a",
-      "reference": "Q1,Q2,Q3,Q4,Q7,Q8",
+      "id": "bb6efad1-e95f-4cff-98b8-111eedd76ede",
+      "reference": "Q1,Q2,Q3,Q4,Q5,Q8,Q9",
       "value": "2N7002",
-      "qty": 6,
+      "qty": 7,
       "footprint": "PCM_EEZ_SMD:SOT103P240X110-3N",
       "partNumbers": {
         "digikey": "T2N7002AKLMCT-ND",
         "mouser": "757-T2N7002AKLM",
         "tme": "2N7002LT1G",
         "lcsc": "C8545",
-        "arrow-europe": "2N7002",
-        "arrow-acna": "2N7002"
+        "arrow-acna": "2N7002",
+        "arrow-europe": "2N7002"
       },
       "custom": {},
       "buyToBreak": true
     },
     {
-      "id": "602abcce-bc52-4f1b-9cb6-68e87efba0ea",
-      "reference": "Q5",
+      "id": "62a3ec60-9344-43c1-963c-310cd8759caa",
+      "reference": "Q6",
       "value": "MMBT5401",
       "qty": 1,
       "footprint": "PCM_EEZ_SMD:SOT23-BEC",
@@ -5094,15 +5049,14 @@
         "mouser": "621-MMBT5401-F",
         "tme": "MMBT5401-DIO",
         "lcsc": "C21488",
-        "arrow-europe": "MMBT5401LT1G",
-        "arrow-acna": "MMBT5401LT1G"
+        "arrow-acna": "MMBT5401LT1G",
+        "arrow-europe": "MMBT5401LT1G"
       },
-      "custom": {},
-      "buyToBreak": true
+      "custom": {}
     },
     {
-      "id": "a02ea9d0-4d8d-49b4-8a4a-bf2acd4c8e24",
-      "reference": "Q6",
+      "id": "278c3ea2-f5d6-4373-a88a-56520421ea82",
+      "reference": "Q7",
       "value": "DMP3013SFV-7",
       "qty": 1,
       "footprint": "PCM_EEZ_SMD:TRANS_FDMC8010",
@@ -5116,8 +5070,42 @@
       "custom": {}
     },
     {
-      "id": "bebd7ea8-e829-49f8-9ac9-da96299155bb",
-      "reference": "R3,R4,R7",
+      "id": "c4f8dc39-1f11-4dc7-ba3b-0ddb78b22093",
+      "reference": "R3,R18,R38,R86,R95",
+      "value": "47K",
+      "qty": 5,
+      "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+      "partNumbers": {
+        "digikey": "13-RC0603FR-1347KLCT-ND",
+        "mouser": "603-RC0603FR-0747KL",
+        "tme": "SMD0603-47K-1%",
+        "lcsc": "C25819",
+        "arrow-acna": "RC0603FR-0747KL",
+        "arrow-europe": "RC0603FR-0747KL"
+      },
+      "custom": {},
+      "buyToBreak": true
+    },
+    {
+      "id": "4b5dc754-9baf-4b79-8ddf-fe9f3d303cf3",
+      "reference": "R4,R20,R22,R28,R83,R84,R85",
+      "value": "1K8",
+      "qty": 7,
+      "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+      "partNumbers": {
+        "digikey": "13-RC0603FR-131K8LCT-ND",
+        "mouser": "603-RC0603FR-131K8L",
+        "tme": "SMD0603-1K8-1%",
+        "lcsc": "C4177",
+        "arrow-acna": "RC0603FR-131K8L",
+        "arrow-europe": "RC0603FR-131K8L"
+      },
+      "custom": {},
+      "buyToBreak": true
+    },
+    {
+      "id": "1dd2c897-73aa-449f-8221-a6b652ae89fb",
+      "reference": "R5,R6,R9",
       "value": "330R",
       "qty": 3,
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
@@ -5133,25 +5121,24 @@
       "buyToBreak": true
     },
     {
-      "id": "c2edeb49-cd20-4333-8ed3-893083cfe5d5",
-      "reference": "R5,R6,R8,R9,R13,R14,R18,R39,R40,R55,R56,R57,R58,R59,R63,R64,R65,R67,R68,R73,R75,R77,R78,R79,R80,R81,R88,R91",
+      "id": "fd9f1f4e-0353-4ffb-a792-66f1188885a4",
+      "reference": "R7,R8,R10,R11,R15,R16,R19,R40,R41,R56,R57,R58,R59,R60,R64,R65,R66,R68,R69,R74,R76,R78,R79,R80,R81,R82,R87,R90",
       "value": "10K",
       "qty": 28,
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
       "partNumbers": {
         "digikey": "13-RC0603FR-1310KLCT-ND",
-        "mouser": "603-RC0603FR-0710KL",
-        "tme": "RC0603FR-1310KL",
+        "mouser": "603-RC0603FR-1310KL",
+        "tme": "RC0603FR-0710K",
         "lcsc": "C25804",
         "arrow-acna": "RC0603FR-1310KL",
         "arrow-europe": "RC0603FR-1310KL"
       },
-      "custom": {},
-      "buyToBreak": true
+      "custom": {}
     },
     {
-      "id": "5e0f028a-ba63-4e61-99a2-5594189dc2d5",
-      "reference": "R11,R35,R36,R41,R42,R61,R69,R74",
+      "id": "59dfe00e-a0fa-4bec-97af-3ad55fe33e16",
+      "reference": "R13,R36,R37,R42,R43,R62,R70,R75",
       "value": "100K",
       "qty": 8,
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
@@ -5167,10 +5154,10 @@
       "buyToBreak": true
     },
     {
-      "id": "fedf5312-2a9f-4432-8e1f-fca6c5e796f9",
-      "reference": "R12,R16,R20,R25,R32,R54",
+      "id": "2cf2eac4-ca92-4d14-8b06-55479179acc5",
+      "reference": "R14,R21,R26,R33,R55",
       "value": "100R",
-      "qty": 6,
+      "qty": 5,
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
       "partNumbers": {
         "digikey": "13-RC0603FR-10100RLCT-ND",
@@ -5184,42 +5171,8 @@
       "buyToBreak": true
     },
     {
-      "id": "ccbde177-a4fd-455a-91da-a8fb70f64b9c",
-      "reference": "R17,R37,R87,R96",
-      "value": "47K",
-      "qty": 4,
-      "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-      "partNumbers": {
-        "digikey": "311-47.0KHRCT-ND",
-        "mouser": "603-RC0603FR-0747KL",
-        "tme": "RC0603FR-0747K",
-        "lcsc": "C25819",
-        "arrow-acna": "RC0603FR-0747KL",
-        "arrow-europe": "RC0603FR-0747KL"
-      },
-      "custom": {},
-      "buyToBreak": true
-    },
-    {
-      "id": "2dc77264-48ad-42d2-90d2-a6db53845a57",
-      "reference": "R19,R21,R27,R82,R83,R86",
-      "value": "1K8",
-      "qty": 6,
-      "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
-      "partNumbers": {
-        "digikey": "13-RC0603FR-131K8LCT-ND",
-        "mouser": "603-RC0603FR-131K8L",
-        "tme": "SMD0603-1K8-1%",
-        "lcsc": "C4177",
-        "arrow-acna": "RC0603FR-131K8L",
-        "arrow-europe": "RC0603FR-131K8L"
-      },
-      "custom": {},
-      "buyToBreak": true
-    },
-    {
-      "id": "284457a9-d0a3-4e59-8293-a53c2f1e9ac2",
-      "reference": "R22,R92,R93",
+      "id": "64361f21-41c7-4058-acb1-3e863dfb4634",
+      "reference": "R23,R91,R92",
       "value": "68R",
       "qty": 3,
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
@@ -5235,8 +5188,8 @@
       "buyToBreak": true
     },
     {
-      "id": "3beff297-0f5d-4f7e-a5a8-c2fb5d24fdce",
-      "reference": "R23,R51,R52",
+      "id": "ed446580-8ed0-4693-ab00-d572f159fa6d",
+      "reference": "R24,R52,R53",
       "value": "18K",
       "qty": 3,
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
@@ -5252,8 +5205,8 @@
       "buyToBreak": true
     },
     {
-      "id": "8620fc8a-34ee-4889-8c73-d6d230af1adf",
-      "reference": "R24,R71",
+      "id": "fdb4fac0-700c-4525-994c-6bce2fec4cd8",
+      "reference": "R25,R72",
       "value": "12K",
       "qty": 2,
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
@@ -5269,8 +5222,8 @@
       "buyToBreak": true
     },
     {
-      "id": "044f388a-121e-44d5-b89e-eeaa842c3f0c",
-      "reference": "R26,R29,R38,R45,R46",
+      "id": "e1439323-bb3b-4164-9261-8d0c6d165707",
+      "reference": "R27,R30,R39,R46,R47",
       "value": "4K7",
       "qty": 5,
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
@@ -5286,8 +5239,8 @@
       "buyToBreak": true
     },
     {
-      "id": "8f48d352-81e0-48ff-b343-e0608e699fe2",
-      "reference": "R28,R48,R49",
+      "id": "496a8a4a-03be-4780-9753-efc1027840e8",
+      "reference": "R29,R49,R50",
       "value": "3K3",
       "qty": 3,
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
@@ -5299,12 +5252,11 @@
         "arrow-acna": "RC0603FR-073K3P",
         "arrow-europe": "RC0603FR-073K3P"
       },
-      "custom": {},
-      "buyToBreak": true
+      "custom": {}
     },
     {
-      "id": "6b42380f-0e78-47d5-a35a-f089125c039a",
-      "reference": "R30,R31",
+      "id": "f4f638cf-aef6-433d-92e4-3562d52aaaf3",
+      "reference": "R31,R32",
       "value": "110K/0.5W",
       "qty": 2,
       "footprint": "PCM_EEZ_passives:R_2010_5025Metric",
@@ -5319,10 +5271,10 @@
       "custom": {}
     },
     {
-      "id": "9d650b7e-446b-4e2c-96dc-bb693c2b8f05",
-      "reference": "R33,R34,R84,R85,R94,R95",
+      "id": "bb210185-0ca4-4c50-8b5f-fd745a30e0f6",
+      "reference": "R34,R35",
       "value": "470K",
-      "qty": 6,
+      "qty": 2,
       "footprint": "PCM_EEZ_passives:R_0805_2012Metric",
       "partNumbers": {
         "digikey": "A126370CT-ND",
@@ -5332,12 +5284,11 @@
         "arrow-acna": "CRCW0805470KFKEA",
         "arrow-europe": "CRCW0805470KFKEA"
       },
-      "custom": {},
-      "buyToBreak": true
+      "custom": {}
     },
     {
-      "id": "189b3a2a-a0cc-4f3a-a2f8-7d4b0c5b4dac",
-      "reference": "R43",
+      "id": "0e515581-16af-4fb8-ab0b-b737c04018cf",
+      "reference": "R44",
       "value": "36K5",
       "qty": 1,
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
@@ -5352,8 +5303,8 @@
       "custom": {}
     },
     {
-      "id": "8333d232-9820-460c-8eb6-02aa0478189d",
-      "reference": "R44",
+      "id": "d63eea1c-8885-4dce-b656-fdde1144caee",
+      "reference": "R45",
       "value": "11K8",
       "qty": 1,
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
@@ -5368,8 +5319,8 @@
       "custom": {}
     },
     {
-      "id": "1b83eccc-34f8-4e07-b050-15591631e9d9",
-      "reference": "R47",
+      "id": "8a3bf24c-abf8-4772-be7f-936b75a1f7f5",
+      "reference": "R48",
       "value": "39K",
       "qty": 1,
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
@@ -5384,8 +5335,8 @@
       "custom": {}
     },
     {
-      "id": "4dd6c66c-4458-49ea-9f53-1fed40558d61",
-      "reference": "R50",
+      "id": "3971e54f-b164-41cb-b7e1-90ba7de05c61",
+      "reference": "R51",
       "value": "1K",
       "qty": 1,
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
@@ -5400,8 +5351,8 @@
       "custom": {}
     },
     {
-      "id": "13decf19-077d-4c8c-afb4-7c01f28f7c8a",
-      "reference": "R62,R66,R72",
+      "id": "d8455118-9855-4107-8327-ba3a23f4ad0b",
+      "reference": "R63,R67,R73",
       "value": "200K",
       "qty": 3,
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
@@ -5417,8 +5368,8 @@
       "buyToBreak": true
     },
     {
-      "id": "08cd6211-c318-4efd-b7e3-edbf5b19645a",
-      "reference": "R76",
+      "id": "ded600cd-96b8-4b25-9542-a17741a80d85",
+      "reference": "R77",
       "value": "20K",
       "qty": 1,
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
@@ -5433,8 +5384,8 @@
       "custom": {}
     },
     {
-      "id": "eb57e49f-080b-43f6-ae55-34c5a15171e9",
-      "reference": "R89",
+      "id": "a16027b6-432c-4eac-81ff-1a2291218c51",
+      "reference": "R88",
       "value": "7K5",
       "qty": 1,
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
@@ -5450,7 +5401,21 @@
       "buyToBreak": true
     },
     {
-      "id": "75741940-c0a4-4e76-9143-922338596583",
+      "id": "a5fdbdb3-1133-4068-8489-435db6094a87",
+      "reference": "R93,R94",
+      "value": "470K",
+      "qty": 2,
+      "footprint": "PCM_EEZ_passives:R_1206_3216Metric",
+      "partNumbers": {
+        "digikey": "118-CR1206-JW-474ELFCT-ND",
+        "mouser": "652-CR1206JW-474ELF",
+        "tme": "RC1206JR-07470K",
+        "lcsc": "C137139"
+      },
+      "custom": {}
+    },
+    {
+      "id": "6f90227a-b1b8-40ba-8d58-a89ff1c76858",
       "reference": "SAR1",
       "value": "2051-47-SM-RPLF",
       "qty": 1,
@@ -5466,7 +5431,7 @@
       "custom": {}
     },
     {
-      "id": "e0485cee-9f09-416e-ab0e-c7185f849b6b",
+      "id": "8e1452c3-62fe-4e1b-97ef-f96c9cdbe137",
       "reference": "SP1",
       "value": "CMI-9605-1280T",
       "qty": 1,
@@ -5482,7 +5447,7 @@
       "custom": {}
     },
     {
-      "id": "466c4696-9fd1-47b5-bd2b-968ee02898ac",
+      "id": "714007bb-5d79-4594-97aa-a4a226d3d56d",
       "reference": "SW1",
       "value": "WBL2UOAGQR05CLR",
       "qty": 1,
@@ -5497,7 +5462,7 @@
       "custom": {}
     },
     {
-      "id": "e21954de-bd3f-43e4-b00a-1829a8d2a776",
+      "id": "6881ad51-0e6e-4709-b58a-0c0495121eed",
       "reference": "SW2",
       "value": "PEC16-2215F-S0024",
       "qty": 1,
@@ -5513,7 +5478,7 @@
       "custom": {}
     },
     {
-      "id": "902394c9-002f-4aff-bfe2-079b9a218597",
+      "id": "45315946-649a-4d08-b65a-e21969d9363b",
       "reference": "TR1",
       "value": "IRM-45-12",
       "qty": 1,
@@ -5529,7 +5494,7 @@
       "custom": {}
     },
     {
-      "id": "53d34e40-1000-457b-ae9d-3efd38319b93",
+      "id": "cb4c4eee-e740-43cf-a351-fb93b45fe2c0",
       "reference": "TR2",
       "value": "TEA1-0505",
       "qty": 1,
@@ -5546,7 +5511,7 @@
       }
     },
     {
-      "id": "0fd61f0f-8feb-4e2d-9809-fedb15cc336f",
+      "id": "f29a4f46-9d37-421e-aedf-8671a1c9ab49",
       "reference": "VAR1,VAR2,VAR3",
       "value": "B72214S0271K101",
       "qty": 3,
@@ -5556,13 +5521,13 @@
         "mouser": "871-B72214S271K101",
         "tme": "B72214S0271K101",
         "lcsc": "C7502584",
-        "arrow-europe": "B72214S0271K101",
-        "arrow-acna": "B72214S300K101"
+        "arrow-acna": "B72214S300K101",
+        "arrow-europe": "B72214S0271K101"
       },
       "custom": {}
     },
     {
-      "id": "a3d2e502-8569-4010-9328-803a9b2a4a91",
+      "id": "4df6cccb-a926-484c-9d13-a6fa928678b9",
       "reference": "X1",
       "value": "DF40HC(3.0)-100DS-0.4V(51)",
       "qty": 1,
@@ -5577,7 +5542,7 @@
       "custom": {}
     },
     {
-      "id": "d8149fb4-28b5-4ff7-85c9-f7a560d31512",
+      "id": "e6f01a32-930d-4bbb-a9cd-4c1380d03594",
       "reference": "X2",
       "value": "DF40HC(3.0)-100DS-0.4V(51)",
       "qty": 1,
@@ -5592,7 +5557,7 @@
       "custom": {}
     },
     {
-      "id": "a8078025-98da-4efe-b399-34dd36c55972",
+      "id": "27623d93-668c-4633-b6ae-30fa32f07215",
       "reference": "X3",
       "value": "SM3ZS067U410AMR1000",
       "qty": 1,
@@ -5607,7 +5572,7 @@
       "custom": {}
     },
     {
-      "id": "2f52cc95-069a-4708-9d7a-dc8f71d926ea",
+      "id": "5146163b-4dc2-48d7-8334-d0607ea8764d",
       "reference": "X5",
       "value": "571-0400",
       "qty": 1,
@@ -5622,7 +5587,7 @@
       "custom": {}
     },
     {
-      "id": "2cc5e47a-9348-489a-aeaa-8ac6da0bba42",
+      "id": "ab3e40ec-6df1-4174-b28c-0103c572ff26",
       "reference": "X6",
       "value": "GSP1.9101.1",
       "qty": 1,
@@ -5637,7 +5602,7 @@
       "custom": {}
     },
     {
-      "id": "c782d116-6b31-49f4-83a7-b5dc9cb32e7b",
+      "id": "bf19eac6-71e4-441d-ab82-08889fef44ee",
       "reference": "X10,X11,X12",
       "value": "B3P-VH-FB-B(LF)(SN)",
       "qty": 3,
@@ -5653,7 +5618,7 @@
       "custom": {}
     },
     {
-      "id": "b2609019-9e0e-4b35-9bcb-f8dbdf42a80b",
+      "id": "a5799d3d-8d86-4651-b9fc-17408f364511",
       "reference": "X13",
       "value": "22-27-2031",
       "qty": 1,
@@ -5669,7 +5634,7 @@
       "custom": {}
     },
     {
-      "id": "6e9a24f7-8601-492e-b41f-e9c4dd58b874",
+      "id": "a78ccd4b-0ac2-419c-915b-52ec3a96ea02",
       "reference": "X14,X27",
       "value": "TBP03R1-350-10BE",
       "qty": 2,
@@ -5685,7 +5650,7 @@
       "custom": {}
     },
     {
-      "id": "8c1f047f-4bca-4138-be61-ae9663049343",
+      "id": "9b6f60b2-3a0b-4fb1-b41f-f7c4bc69d637",
       "reference": "X15",
       "value": "USB4080-03-A",
       "qty": 1,
@@ -5700,7 +5665,7 @@
       "custom": {}
     },
     {
-      "id": "ac3f828f-8e3e-4e7d-b153-06889d2dbe48",
+      "id": "4a21d20c-5ef6-421d-85c7-fb09babcac6c",
       "reference": "X16",
       "value": "MGB0A1-1CDDB005H",
       "qty": 1,
@@ -5715,7 +5680,7 @@
       "custom": {}
     },
     {
-      "id": "3d1c33d7-03d8-4309-84ca-f32bcfa8b2b4",
+      "id": "47b76a39-791f-4a54-9f31-199356fdea55",
       "reference": "X17",
       "value": "SS-53000-002",
       "qty": 1,
@@ -5731,7 +5696,7 @@
       "custom": {}
     },
     {
-      "id": "b69dd15e-c89c-44d1-a19a-8558ee76c57b",
+      "id": "4aa4e722-463a-4fd9-933b-e14874a2cfec",
       "reference": "X18",
       "value": "505110-2291",
       "qty": 1,
@@ -5741,13 +5706,13 @@
         "mouser": "538-505110-2291",
         "tme": "FFC2B35-22-G",
         "lcsc": "C3168367",
-        "arrow-europe": "5051102291",
-        "arrow-acna": "5051102291"
+        "arrow-acna": "5051102291",
+        "arrow-europe": "5051102291"
       },
       "custom": {}
     },
     {
-      "id": "e03a6312-63ce-4dfc-892c-a801c26e5e9f",
+      "id": "3f0a4499-4fc7-4744-bb53-91ee77d22b5f",
       "reference": "X20,X21,X22,X23,X24",
       "value": "10018783-10101TLF",
       "qty": 5,
@@ -5763,7 +5728,7 @@
       "custom": {}
     },
     {
-      "id": "f63c6e64-573c-4fd4-ab7f-ec6f499b344a",
+      "id": "29e3ba5d-f6bf-463e-843b-97e9d5fd8a2b",
       "reference": "X25,X26,X28",
       "value": "PH2-20-UA",
       "qty": 3,
@@ -5779,7 +5744,7 @@
       "custom": {}
     },
     {
-      "id": "feaccf08-7d07-45ff-907a-f2af25f182eb",
+      "id": "aab06073-193b-4aab-89a4-f41eea618804",
       "reference": "Y1",
       "value": "FC-135 32.7680KA-K0",
       "qty": 1,
@@ -5794,7 +5759,7 @@
       "custom": {}
     },
     {
-      "id": "312aaa48-1fe6-4d3e-9607-950c4a3b8e8c",
+      "id": "6f18f23e-7a7d-4be1-b8d0-242a37d47a23",
       "reference": "Y2",
       "value": "VXM7-9032-25M0000000",
       "qty": 1,
@@ -5810,7 +5775,7 @@
       "custom": {}
     },
     {
-      "id": "b7386c4d-b607-4c7d-9f3d-8b77ed04b0cb",
+      "id": "a1f4d388-30b0-49dd-b62e-0f35d8a430c4",
       "reference": "Y3",
       "value": "ECS-TXO-3225MV-100-TR",
       "qty": 1,
@@ -5825,7 +5790,7 @@
       "custom": {}
     },
     {
-      "id": "2abbca00-28c8-43ac-96b6-a29468c45a6c",
+      "id": "7604cbf7-0c09-464b-975c-ccf824fc087f",
       "reference": "ZD1,ZD4",
       "value": "MMSZ4V3T1G",
       "qty": 2,
@@ -5835,8 +5800,8 @@
         "mouser": "863-MMSZ4V3T1G",
         "tme": "MMSZ4V3T1G",
         "lcsc": "C46472984",
-        "arrow-europe": "MMSZ4V3T1G",
-        "arrow-acna": "MMSZ4V3T1G"
+        "arrow-acna": "MMSZ4V3T1G",
+        "arrow-europe": "MMSZ4V3T1G"
       },
       "custom": {}
     }

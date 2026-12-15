@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-12-07")
+		(date "2026-12-15")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -9826,7 +9826,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "086f8a5d-afc5-40fd-b0d6-f1d35150d52f")
-		(property "Reference" "#SUPPLY0113"
+		(property "Reference" "#SUPPLY0112"
 			(at 25.4 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -9887,7 +9887,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "#SUPPLY0113")
+					(reference "#SUPPLY0112")
 					(unit 1)
 				)
 			)
@@ -9905,7 +9905,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0adcd800-8f68-4102-a79d-173222a767ff")
-		(property "Reference" "C139"
+		(property "Reference" "C138"
 			(at 18.415 90.805 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10090,7 +10090,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "C139")
+					(reference "C138")
 					(unit 1)
 				)
 			)
@@ -10296,7 +10296,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1346f3d4-0d66-4408-8318-bb1b5d98513e")
-		(property "Reference" "C140"
+		(property "Reference" "C139"
 			(at 45.72 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10470,7 +10470,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "C140")
+					(reference "C139")
 					(unit 1)
 				)
 			)
@@ -10487,7 +10487,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e460d45-4f83-498b-b854-999e59c8b11f")
-		(property "Reference" "#+3V052"
+		(property "Reference" "#+3V051"
 			(at 53.34 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -10548,7 +10548,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "#+3V052")
+					(reference "#+3V051")
 					(unit 1)
 				)
 			)
@@ -10565,7 +10565,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "21601476-8260-4ebc-9314-343a0d1c16b3")
-		(property "Reference" "JP23"
+		(property "Reference" "JP22"
 			(at 99.3284 157.1235 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10673,7 +10673,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "JP23")
+					(reference "JP22")
 					(unit 1)
 				)
 			)
@@ -11791,7 +11791,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "432c82aa-8306-4c8b-ba7a-fe7663a65464")
-		(property "Reference" "JP22"
+		(property "Reference" "JP21"
 			(at 94.1996 157.1235 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11899,7 +11899,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "JP22")
+					(reference "JP21")
 					(unit 1)
 				)
 			)
@@ -12162,7 +12162,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "46c3075f-5336-4ff9-98f1-12f404fc6690")
-		(property "Reference" "#SUPPLY0116"
+		(property "Reference" "#SUPPLY0115"
 			(at 58.42 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -12223,7 +12223,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "#SUPPLY0116")
+					(reference "#SUPPLY0115")
 					(unit 1)
 				)
 			)
@@ -12241,7 +12241,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4fb85cd9-a834-4422-9b91-f05d9635e3ca")
-		(property "Reference" "C145"
+		(property "Reference" "C144"
 			(at 200.025 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12415,7 +12415,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "C145")
+					(reference "C144")
 					(unit 1)
 				)
 			)
@@ -13093,7 +13093,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "57bf5719-fdae-4e15-bbc7-6c3918062ae7")
-		(property "Reference" "JP24"
+		(property "Reference" "JP23"
 			(at 104.4084 157.1235 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13201,7 +13201,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "JP24")
+					(reference "JP23")
 					(unit 1)
 				)
 			)
@@ -13367,7 +13367,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "70f6ff7f-d99a-43f3-a603-a5a071724553")
-		(property "Reference" "#SUPPLY0114"
+		(property "Reference" "#SUPPLY0113"
 			(at 50.8 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -13428,7 +13428,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "#SUPPLY0114")
+					(reference "#SUPPLY0113")
 					(unit 1)
 				)
 			)
@@ -13446,7 +13446,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81d38f00-e346-4154-8312-67b367c1121e")
-		(property "Reference" "#SUPPLY0117"
+		(property "Reference" "#SUPPLY0116"
 			(at 58.42 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -13507,7 +13507,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "#SUPPLY0117")
+					(reference "#SUPPLY0116")
 					(unit 1)
 				)
 			)
@@ -14258,7 +14258,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "935dfdfe-bd11-4fbe-b25f-992d9e73ab52")
-		(property "Reference" "C143"
+		(property "Reference" "C142"
 			(at 50.8 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14443,7 +14443,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "C143")
+					(reference "C142")
 					(unit 1)
 				)
 			)
@@ -14460,7 +14460,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "96226549-1509-4201-b61a-dab5bb94679c")
-		(property "Reference" "JP25"
+		(property "Reference" "JP24"
 			(at 109.4884 157.1235 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14568,7 +14568,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "JP25")
+					(reference "JP24")
 					(unit 1)
 				)
 			)
@@ -14585,7 +14585,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "97de7345-8791-45a2-afb7-8befd952d4ce")
-		(property "Reference" "#+3V050"
+		(property "Reference" "#+3V049"
 			(at 15.24 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -14646,7 +14646,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "#+3V050")
+					(reference "#+3V049")
 					(unit 1)
 				)
 			)
@@ -14663,7 +14663,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "98b75190-41bd-479d-b847-79778ab5ed69")
-		(property "Reference" "#SUPPLY0119"
+		(property "Reference" "#SUPPLY0118"
 			(at 139.7 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -14724,7 +14724,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "#SUPPLY0119")
+					(reference "#SUPPLY0118")
 					(unit 1)
 				)
 			)
@@ -15167,7 +15167,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6c78f04-9db3-4557-a923-4c967dfed90e")
-		(property "Reference" "#+3V051"
+		(property "Reference" "#+3V050"
 			(at 35.56 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -15228,7 +15228,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "#+3V051")
+					(reference "#+3V050")
 					(unit 1)
 				)
 			)
@@ -15710,7 +15710,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "c0a02ff9-6f4a-46c4-b211-41aae714d30a")
-		(property "Reference" "JP21"
+		(property "Reference" "JP20"
 			(at 87.8111 157.1235 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15818,7 +15818,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "JP21")
+					(reference "JP20")
 					(unit 1)
 				)
 			)
@@ -15835,7 +15835,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c43b3ce0-1490-481c-a487-bb1efc278a65")
-		(property "Reference" "C141"
+		(property "Reference" "C140"
 			(at 45.72 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16009,7 +16009,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "C141")
+					(reference "C140")
 					(unit 1)
 				)
 			)
@@ -16478,7 +16478,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e04113d5-9962-4259-b51c-94895664f342")
-		(property "Reference" "C142"
+		(property "Reference" "C141"
 			(at 50.8 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16663,7 +16663,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "C142")
+					(reference "C141")
 					(unit 1)
 				)
 			)
@@ -16681,7 +16681,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e1631660-c2f1-4a42-ab6f-2c34a6baed09")
-		(property "Reference" "#SUPPLY0115"
+		(property "Reference" "#SUPPLY0114"
 			(at 50.8 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -16742,7 +16742,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "#SUPPLY0115")
+					(reference "#SUPPLY0114")
 					(unit 1)
 				)
 			)
@@ -17202,7 +17202,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e82a9c26-20a4-45f9-8a6a-d851229f0d0f")
-		(property "Reference" "C144"
+		(property "Reference" "C143"
 			(at 200.025 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17376,7 +17376,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "C144")
+					(reference "C143")
 					(unit 1)
 				)
 			)
@@ -17394,7 +17394,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9165228-8734-4784-9752-81fa768b59bf")
-		(property "Reference" "#SUPPLY0118"
+		(property "Reference" "#SUPPLY0117"
 			(at 91.44 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -17455,7 +17455,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/bb7e7620-5970-4f17-83aa-0b2c666475d0"
-					(reference "#SUPPLY0118")
+					(reference "#SUPPLY0117")
 					(unit 1)
 				)
 			)
