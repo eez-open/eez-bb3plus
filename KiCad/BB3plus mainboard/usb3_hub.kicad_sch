@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-12-15")
+		(date "2026-12-16")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -16784,7 +16784,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 38.1 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -17550,7 +17550,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 50.8 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -20207,6 +20207,17 @@
 				)
 			)
 		)
+		(property "Farnell" "3471092"
+			(at 271.78 32.258 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4d8e2b26-c21d-46fb-821b-86dc0cc5b432")
 		)
@@ -20310,7 +20321,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 170.18 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -21286,7 +21297,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 238.76 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -22065,7 +22076,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 50.8 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -22664,7 +22675,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 50.8 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -24609,6 +24620,17 @@
 				)
 			)
 		)
+		(property "Farnell" "3678431"
+			(at 264.16 149.098 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "28680c22-cdde-4319-9676-50c5711556a7")
 		)
@@ -25671,7 +25693,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 50.8 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -27777,7 +27799,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 50.8 58.42 0)
 			(hide yes)
 			(show_name no)

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 9,
+  "schemaVersion": 10,
   "id": "7b56a62d-f3ea-4479-869e-1d929a4fe705",
   "source": {
     "kind": "manual"
@@ -7,7 +7,8 @@
   "suppliers": [
     "digikey",
     "mouser",
-    "tme"
+    "tme",
+    "farnell"
   ],
   "customColumns": [
     {
@@ -40,7 +41,8 @@
       "partNumbers": {
         "mouser": "358-SC1556",
         "digikey": "2648-SC1556-ND",
-        "tme": "SC1556"
+        "tme": "SC1556",
+        "farnell": "4575861"
       },
       "custom": {}
     },
@@ -53,7 +55,8 @@
       "partNumbers": {
         "mouser": "41-ED-CM4COOLER-B",
         "digikey": "2648-SC1752-ND",
-        "tme": "SC1752"
+        "tme": "SC1752",
+        "farnell": "4575942"
       },
       "custom": {
         "e30102cb-ed6a-438b-a5de-7afc9c3fb9da": "Check if EDATEC model comes with thermal pads"

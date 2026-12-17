@@ -3,9 +3,9 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "10.0.8-10.0.8~ubuntu24.04.1"
+      "Version": "10.0.9-10.0.9~ubuntu24.04.1"
     },
-    "CreationDate": "2026-11-02T13:54:41+01:00"
+    "CreationDate": "2026-12-16T10:11:07+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -61,7 +61,7 @@
   "MaterialStackup": [
     {
       "Type": "Legend",
-      "Color": "White",
+      "Color": "Black",
       "Name": "Top Silk Screen"
     },
     {
@@ -70,7 +70,7 @@
     },
     {
       "Type": "SolderMask",
-      "Color": "Green",
+      "Color": "White",
       "Thickness": 0.01,
       "Name": "Top Solder Mask"
     },
@@ -81,7 +81,7 @@
     },
     {
       "Type": "Dielectric",
-      "Color": "R109G116B75",
+      "Color": "R213G213B213",
       "Thickness": 1.51,
       "Material": "FR4",
       "Name": "F.Cu/B.Cu",
@@ -94,7 +94,7 @@
     },
     {
       "Type": "SolderMask",
-      "Color": "Green",
+      "Color": "Yellow",
       "Thickness": 0.01,
       "Name": "Bottom Solder Mask"
     },
@@ -104,7 +104,7 @@
     },
     {
       "Type": "Legend",
-      "Color": "White",
+      "Color": "Black",
       "Name": "Bottom Silk Screen"
     }
   ]

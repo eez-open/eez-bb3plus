@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-12-15")
+		(date "2026-12-16")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -13855,7 +13855,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10B105KB8NQNC"
+		(property "TME" "CL10A105KB8NNNC"
 			(at 68.58 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -14564,6 +14564,17 @@
 			)
 		)
 		(property "Arrow (ACNA)" "MLZ2012N6R8LT000"
+			(at 45.72 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "2493078"
 			(at 45.72 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -15601,6 +15612,17 @@
 				)
 			)
 		)
+		(property "Farnell" "9731156"
+			(at 165.1 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "32499044-d57d-4d6e-8475-33ffe8dc5c87")
 		)
@@ -15877,6 +15899,17 @@
 				)
 			)
 		)
+		(property "Farnell" "2920754"
+			(at 40.64 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "a3803714-378a-4096-87ee-9aec9ead6951")
 		)
@@ -15999,7 +16032,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 236.22 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -17172,7 +17205,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10B105KB8NQNC"
+		(property "TME" "CL10A105KB8NNNC"
 			(at 121.92 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -17364,7 +17397,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 246.38 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -17634,6 +17667,17 @@
 			)
 		)
 		(property "Arrow (ACNA)" "SKL16"
+			(at 134.62 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "4854624"
 			(at 134.62 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -18146,6 +18190,17 @@
 			)
 		)
 		(property "Arrow (ACNA)" "EEE-FK1V470P"
+			(at 116.84 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "9695850"
 			(at 116.84 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -19262,7 +19317,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10B105KB8NQNC"
+		(property "TME" "CL10A105KB8NNNC"
 			(at 142.24 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -19964,7 +20019,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 241.3 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -20529,6 +20584,17 @@
 				)
 			)
 		)
+		(property "Farnell" "3004243"
+			(at 215.9 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "85eb6f68-5f9c-4400-8e8c-8bc80cb717e0")
 		)
@@ -20842,7 +20908,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 248.92 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -21314,7 +21380,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10B105KB8NQNC"
+		(property "TME" "CL10A105KB8NNNC"
 			(at 137.16 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -21943,6 +22009,17 @@
 				)
 			)
 		)
+		(property "Farnell" "3004243"
+			(at 215.9 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0ea6c4c7-9bc8-47de-a47c-075c76473783")
 		)
@@ -22292,6 +22369,17 @@
 			)
 		)
 		(property "Arrow (ACNA)" "BD00FC0WFP-E2"
+			(at 83.82 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "3010961"
 			(at 83.82 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -22762,6 +22850,17 @@
 			)
 		)
 		(property "Arrow (ACNA)" "-"
+			(at 76.2 120.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "3465028"
 			(at 76.2 120.015 0)
 			(hide yes)
 			(show_name no)
@@ -24690,6 +24789,17 @@
 				)
 			)
 		)
+		(property "Farnell" "4896906"
+			(at 243.84 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3615b378-7a54-43ed-ad6d-aec41c493158")
 		)
@@ -25354,6 +25464,17 @@
 			)
 		)
 		(property "Arrow (ACNA)" "DLW21SN900SQ2L"
+			(at 154.94 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "1515594"
 			(at 154.94 43.18 0)
 			(hide yes)
 			(show_name no)

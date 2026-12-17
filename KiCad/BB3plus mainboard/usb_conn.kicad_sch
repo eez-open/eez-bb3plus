@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-12-15")
+		(date "2026-12-16")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -14299,6 +14299,17 @@
 				)
 			)
 		)
+		(property "Farnell" "3116496"
+			(at 210.82 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "c1854d45-2f51-44ae-8544-d8b15252c3bc")
 		)
@@ -15971,6 +15982,18 @@
 				(justify bottom)
 			)
 		)
+		(property "Farnell" "2770624"
+			(at 241.3 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
 		(pin "19"
 			(uuid "5efcf4f9-e845-46dd-89de-a4967ebf74fc")
 		)
@@ -16822,6 +16845,18 @@
 				(justify bottom)
 			)
 		)
+		(property "Farnell" "4867256"
+			(at 165.1 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
 		(pin "B5"
 			(uuid "a355aa1b-31a1-4511-b4d5-b0aea66b382e")
 		)
@@ -17344,6 +17379,17 @@
 			)
 		)
 		(property "Arrow (ACNA)" "EMI8142MUTAG"
+			(at 139.7 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "2543031RL"
 			(at 139.7 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -18210,6 +18256,17 @@
 				)
 			)
 		)
+		(property "Farnell" "2543031RL"
+			(at 177.8 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "ea773b23-efac-45a2-b0d0-9e2004e9dea3")
 		)
@@ -18418,6 +18475,18 @@
 			)
 		)
 		(property "Arrow (ACNA)" "-"
+			(at 147.32 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Farnell" "3801072"
 			(at 147.32 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -19050,6 +19119,18 @@
 				(justify bottom)
 			)
 		)
+		(property "Farnell" "4867256"
+			(at 157.48 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
 		(pin "B5"
 			(uuid "2d006a7e-9167-4a1a-9ef5-6625308cb232")
 		)
@@ -19402,6 +19483,17 @@
 			)
 		)
 		(property "Arrow (ACNA)" "TPD2E001DRLR"
+			(at 210.82 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "3116496"
 			(at 210.82 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -19795,7 +19887,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 38.1 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -20356,6 +20448,17 @@
 				)
 			)
 		)
+		(property "Farnell" "2543031RL"
+			(at 177.8 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "2315e0f8-3aaa-4bed-a0a0-04340810b020")
 		)
@@ -20584,6 +20687,17 @@
 				)
 			)
 		)
+		(property "Farnell" "2543031RL"
+			(at 132.08 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "9027b71b-957c-4322-bba0-f9541bca5c12")
 		)
@@ -20790,7 +20904,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 45.72 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -20993,7 +21107,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 58.42 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -21430,7 +21544,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 48.26 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -21994,6 +22108,18 @@
 			)
 		)
 		(property "Arrow (ACNA)" "PTN5150AHXMP"
+			(at 78.74 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Farnell" "2890569"
 			(at 78.74 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -22844,6 +22970,17 @@
 			)
 		)
 		(property "Arrow (ACNA)" "2N7002"
+			(at 269.24 159.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "4295174"
 			(at 269.24 159.385 0)
 			(hide yes)
 			(show_name no)
@@ -24913,7 +25050,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 254 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -25193,6 +25330,17 @@
 			)
 		)
 		(property "Arrow (ACNA)" "2N7002"
+			(at 251.46 159.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "4295174"
 			(at 251.46 159.385 0)
 			(hide yes)
 			(show_name no)
@@ -25669,7 +25817,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 35.56 68.58 0)
 			(hide yes)
 			(show_name no)

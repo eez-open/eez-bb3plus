@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-12-15")
+		(date "2026-12-16")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -16702,7 +16702,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 213.36 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -19581,7 +19581,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 228.6 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -19850,6 +19850,17 @@
 			)
 		)
 		(property "Arrow (ACNA)" "2N7002"
+			(at 124.46 197.485 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "4295174"
 			(at 124.46 197.485 0)
 			(hide yes)
 			(show_name no)
@@ -21444,6 +21455,17 @@
 				)
 			)
 		)
+		(property "Farnell" "4295174"
+			(at 99.06 184.785 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "75615bff-7ce1-4748-a60a-8982237ac790")
 		)
@@ -22335,6 +22357,18 @@
 			)
 		)
 		(property "Arrow (ACNA)" "PI3USB102ZLEX"
+			(at 246.38 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Farnell" "3374072"
 			(at 246.38 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -23985,7 +24019,7 @@
 				)
 			)
 		)
-		(property "TME" "RC0603FR-0710K"
+		(property "TME" "RC0603FR-1310KL"
 			(at 269.24 144.78 0)
 			(hide yes)
 			(show_name no)

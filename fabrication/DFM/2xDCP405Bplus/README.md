@@ -61,7 +61,7 @@ BOM | [ODS](https://github.com/eez-open/eez-bb3plus/blob/main/fabrication/bom/Ma
 Description | Link | Note
 --|--|--
 Metal sheet
-Bottom plate: [DXF](https://github.com/eez-open/eez-bb3plus/blob/main/fabrication/dxf/Enclosure/BB3plus%20enclosure%20bottom%20plate%20(with%20dimensions).dxf), [PDF](https://github.com/eez-open/eez-bb3plus/blob/main/fabrication/dxf/Enclosure/BB3plus%20enclosure%20bottom%20plate.pdf) | 1.5mm Aluminum, Powder coating RAL5025 semi-matt
+| Bottom plate: [DXF](https://github.com/eez-open/eez-bb3plus/blob/main/fabrication/dxf/Enclosure/BB3plus%20enclosure%20bottom%20plate%20(with%20dimensions).dxf), [PDF](https://github.com/eez-open/eez-bb3plus/blob/main/fabrication/dxf/Enclosure/BB3plus%20enclosure%20bottom%20plate.pdf) | 1.5mm Aluminum, Powder coating RAL5025 semi-matt
 | Top plate: [DXF](https://github.com/eez-open/eez-bb3plus/blob/main/fabrication/dxf/Enclosure/BB3plus%20enclosure%20top%20plate.dxf), [PDF](https://github.com/eez-open/eez-bb3plus/blob/main/fabrication/dxf/Enclosure/BB3plus%20enclosure%20top%20plate.pdf) | 1.5mm Aluminum, Powder coating RAL5025 semi-matt
 | Front panel: [DXF](https://github.com/eez-open/eez-bb3plus/blob/main/fabrication/dxf/Enclosure/BB3plus%20enclosure%20front%20panel%20(with%20dimensions).dxf), [PDF](https://github.com/eez-open/eez-bb3plus/blob/main/fabrication/dxf/Enclosure/BB3plus%20enclosure%20front%20panel.pdf) | 1.5mm SGCC, Powder coating RAL5025 semi-matt
 | Rear panel: [DXF](https://github.com/eez-open/eez-bb3plus/blob/main/fabrication/dxf/Enclosure/BB3plus%20enclosure%20rear%20panel%20(with%20dimensions).dxf), [PDF](https://github.com/eez-open/eez-bb3plus/blob/main/fabrication/dxf/Enclosure/BB3plus%20enclosure%20rear%20panel.pdf) | 1.5mm Aluminum, Powder coating RAL5025 semi-matt
