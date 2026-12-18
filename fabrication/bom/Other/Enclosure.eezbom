@@ -10,13 +10,8 @@
     "tme",
     "lcsc"
   ],
-  "customColumns": [
-    {
-      "id": "7059aa0d-74f2-435f-a1cb-898e7930e051",
-      "name": "Alternative",
-      "type": "text"
-    }
-  ],
+  "customColumns": [],
+  "alternativesColumn": true,
   "manualSuppliers": [
     {
       "id": "908e377a-a05d-46cc-adbf-581466367e5b",
@@ -106,14 +101,15 @@
         "tme": "MF92251V1-G99-A",
         "lcsc": "-"
       },
-      "custom": {
-        "7059aa0d-74f2-435f-a1cb-898e7930e051": "PF92251V1-1000U-G99"
-      },
+      "custom": {},
       "manual": {
         "908e377a-a05d-46cc-adbf-581466367e5b": {
           "partNumber": "-"
         }
-      }
+      },
+      "alternatives": [
+        "PF92251V1-1000U-G99"
+      ]
     },
     {
       "id": "a0b48b8a-2aeb-49e5-bc4b-829e54195b93",
@@ -157,13 +153,13 @@
     {
       "id": "bc3c8803-3863-4577-bbb0-371d2ddf7261",
       "reference": "KN2",
-      "value": "A3131068",
+      "value": "A3123068",
       "qty": 1,
-      "footprint": "Knob head Ø31x16mm; grey",
+      "footprint": "Knob head Ø23x16mm; grey",
       "partNumbers": {
         "digikey": "-",
         "mouser": "-",
-        "tme": "A3131068",
+        "tme": "A3123068",
         "lcsc": "-"
       },
       "custom": {}
@@ -262,6 +258,17 @@
       "footprint": "USBC cable 1m",
       "partNumbers": {
         "tme": "GOOBAY-74726"
+      },
+      "custom": {}
+    },
+    {
+      "id": "0841a7e2-5b6d-41e3-b3ea-c22a7dfcc63f",
+      "reference": "KK31, KK32, KK33, KK34",
+      "value": "B4X5/BN384",
+      "qty": 4,
+      "footprint": "Screw; M4x5; cheese head; PH2; steel; zinc",
+      "partNumbers": {
+        "tme": "B4X5/BN384"
       },
       "custom": {}
     }
