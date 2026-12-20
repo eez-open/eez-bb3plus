@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 1.4,
-          "height": 2.1,
-          "width": 2.1
+          "drill": 1.2,
+          "height": 2.54,
+          "width": 2.54
         },
         "silk_line_width": 0.1524,
         "silk_text_italic": false,
@@ -60,13 +60,13 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.2032,
+          "min_clearance": 0.1524,
           "min_island_area": 9.99999999996,
-          "min_thickness": 0.2032,
-          "pad_connection": 2,
+          "min_thickness": 0.1524,
+          "pad_connection": 1,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_gap": 0.1524,
+          "thermal_relief_spoke_width": 0.381
         }
       },
       "diff_pair_dimensions": [
@@ -77,6 +77,342 @@
         }
       ],
       "drc_exclusions": [
+        [
+          "clearance|343169000|94140000|1cabdc62-28d9-4490-8020-d31c8a9f6f7c|2af31d86-1d7b-45a3-bab0-6c66a3747652",
+          ""
+        ],
+        [
+          "clearance|380180000|141535200|09e58d21-ac7c-493e-a818-b70ae96d26b3|42e6be7d-7a1a-423b-b10b-62c09f5b1f4a",
+          ""
+        ],
+        [
+          "clearance|380450000|140874800|03c7df42-417e-40ed-b07a-2c392beb2566|42e6be7d-7a1a-423b-b10b-62c09f5b1f4a",
+          ""
+        ],
+        [
+          "clearance|398219600|138590000|6237a437-d2eb-4285-a4cd-145bf26331ba|a3cf3c72-f3a9-4ea5-a7a9-09e95b49a334",
+          ""
+        ],
+        [
+          "clearance|398880000|138590000|66269676-f3e6-4d4f-a142-bedfa568b0b2|a3cf3c72-f3a9-4ea5-a7a9-09e95b49a334",
+          ""
+        ],
+        [
+          "clearance|410170000|102009000|4a46cde8-c18c-41f4-8ad1-fdc9a62cee79|c2f822ad-f607-4e3a-a72e-ea398052aedb",
+          ""
+        ],
+        [
+          "clearance|410170000|102669400|550c7076-e66f-4744-bfb1-113afc96fb10|c2f822ad-f607-4e3a-a72e-ea398052aedb",
+          ""
+        ],
+        [
+          "clearance|410790000|169904800|61d93d7d-89cd-4a14-9334-4fdf9b7d4fab|e4ffe309-83a7-480f-a9db-25596194f2d5",
+          ""
+        ],
+        [
+          "clearance|410790000|170565200|48b66a21-30c5-4624-b90d-4fa465b3a630|e4ffe309-83a7-480f-a9db-25596194f2d5",
+          ""
+        ],
+        [
+          "clearance|415420000|107859000|01430551-a0b2-4515-9022-535af94e1dcb|b871f6bc-47e5-4c77-b9bd-1b12cddf4c3e",
+          ""
+        ],
+        [
+          "clearance|415420000|108519400|b5e4b003-dd29-4e27-a6cf-645028f949a1|b871f6bc-47e5-4c77-b9bd-1b12cddf4c3e",
+          ""
+        ],
+        [
+          "copper_edge_clearance|396380000|172200000|4aee9830-1bb5-449a-82de-b369d3af6626|7e38cf86-8785-41bc-858b-0ac109968dc0",
+          ""
+        ],
+        [
+          "copper_edge_clearance|396680000|172790000|4aee9830-1bb5-449a-82de-b369d3af6626|c1bb5698-b371-43ac-b3c2-7dfe7ba578b7",
+          ""
+        ],
+        [
+          "copper_edge_clearance|405014616|172397550|9edbdc46-fb62-4826-ae55-f5c813887fc9|e4ad0603-9b5c-4c2a-97af-a1277c8e0bd0",
+          ""
+        ],
+        [
+          "copper_edge_clearance|405020000|172390000|9edbdc46-fb62-4826-ae55-f5c813887fc9|0c76e8cf-8eb8-42f0-91fe-4d017f4dc721",
+          ""
+        ],
+        [
+          "courtyards_overlap|339345000|65345000|297417ba-d38e-42a0-b0ea-8c6abb35080c|ae9ba646-3cf9-4521-93a6-c9bf26acc38e",
+          ""
+        ],
+        [
+          "courtyards_overlap|420395000|-20069500|3b46a7b9-03bd-4eca-ad97-2130a2e15887|baec3643-f367-4a06-a26d-b7c1a34c34fa",
+          ""
+        ],
+        [
+          "hole_clearance|397423000|173157000|7e38cf86-8785-41bc-858b-0ac109968dc0|0e053e76-3777-487d-a28a-85f551472fdd",
+          ""
+        ],
+        [
+          "hole_clearance|398040000|173290000|a2f45635-2bbd-4a13-b52d-1f4e7cef3114|0e053e76-3777-487d-a28a-85f551472fdd",
+          ""
+        ],
+        [
+          "hole_clearance|404577000|173157000|0c76e8cf-8eb8-42f0-91fe-4d017f4dc721|8eec0bca-e0d6-4e37-a631-3cffeaf88577",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|297000000|166700000|b2955eb4-9abe-424b-8912-f590e0389fef|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "shorting_items|313054800|92690000|1c2827ad-c225-455d-ab15-b29480e8ad57|734bcc78-e68c-4f02-8881-5bdf7969d693",
+          ""
+        ],
+        [
+          "shorting_items|313715200|92690000|1c2827ad-c225-455d-ab15-b29480e8ad57|942aeac5-376b-4429-a718-b3d4205d8a8f",
+          ""
+        ],
+        [
+          "shorting_items|343829400|94140000|2af31d86-1d7b-45a3-bab0-6c66a3747652|8a1b5841-ab03-4625-81a4-01d0a2f80ca0",
+          ""
+        ],
+        [
+          "shorting_items|347749600|123700000|7ce727e1-fb13-444b-949f-f42a3a6ab307|c3a7b361-f25f-41a8-89cd-c494c45cdba4",
+          ""
+        ],
+        [
+          "shorting_items|348410000|123700000|7ce727e1-fb13-444b-949f-f42a3a6ab307|89af1421-ca2c-4061-8d2c-0a9f87b48ac6",
+          ""
+        ],
+        [
+          "shorting_items|380450000|141535200|42e6be7d-7a1a-423b-b10b-62c09f5b1f4a|92f09ce6-5b5a-44cb-af87-c192bb35f6e3",
+          ""
+        ],
+        [
+          "shorting_items|398219600|137210000|0bc8696a-4c2b-4e56-8e7e-6561f2b59019|f386e2fd-528f-47f9-a075-28df0a98222d",
+          ""
+        ],
+        [
+          "shorting_items|398880000|137210000|0bc8696a-4c2b-4e56-8e7e-6561f2b59019|7560af63-71df-49ae-970a-793d3557b6b6",
+          ""
+        ],
+        [
+          "shorting_items|412427604|75338136|49be017b-1924-464b-9eca-3e40471a73ae|82d9a8a7-578b-40ab-8297-dea2a11ea269",
+          ""
+        ],
+        [
+          "shorting_items|413088004|75338136|49be017b-1924-464b-9eca-3e40471a73ae|bdb41078-cdc7-4e0f-ae05-8c0652b2e637",
+          ""
+        ],
+        [
+          "silk_edge_clearance|300650000|-52000000|67f0a085-5128-4496-9a2b-fb23edb9c0da|293fc571-91d7-4c01-9752-baa7ac8a5281",
+          ""
+        ],
+        [
+          "silk_edge_clearance|305000000|178500000|9038b3f9-0d23-4679-9aa2-d3573ba6254a|c11288b4-cef8-49b9-82b9-5932f8406290",
+          ""
+        ],
+        [
+          "silk_edge_clearance|307000000|178500000|9038b3f9-0d23-4679-9aa2-d3573ba6254a|45ac66a7-8746-4e9d-a296-9bea6eabe91d",
+          ""
+        ],
+        [
+          "silk_edge_clearance|325450000|-52000000|67f0a085-5128-4496-9a2b-fb23edb9c0da|62e17f93-7ab6-473d-916f-25172c81f711",
+          ""
+        ],
+        [
+          "silk_edge_clearance|335100000|75040000|84ab5414-0b09-4e07-955f-0d640a51854f|59ac5e7e-5ef7-46b9-a99e-44aa3668a9e1",
+          ""
+        ],
+        [
+          "silk_edge_clearance|350250000|-52000000|67f0a085-5128-4496-9a2b-fb23edb9c0da|b15f4576-5372-4bc8-bf84-db9b624ae049",
+          ""
+        ],
+        [
+          "silk_edge_clearance|373900000|-10363177|87ba165f-b8a2-43bf-ac48-0924e4a1cf4a|a25cab50-fc93-4cce-91ce-306481421dbf",
+          ""
+        ],
+        [
+          "silk_edge_clearance|373900000|-13013177|87ba165f-b8a2-43bf-ac48-0924e4a1cf4a|7679f01c-d5a5-4d6f-a14f-4a5e3b5dfa0b",
+          ""
+        ],
+        [
+          "silk_edge_clearance|373900000|-7290000|87ba165f-b8a2-43bf-ac48-0924e4a1cf4a|f535fbec-f4aa-4f11-b407-c93fee8dfd9d",
+          ""
+        ],
+        [
+          "silk_edge_clearance|385099725|-7280275|4ae5864c-2855-437c-9596-37bc3aad929d|14514059-b8cb-4b31-8af4-4a620c8073e2",
+          ""
+        ],
+        [
+          "silk_edge_clearance|396530000|178400000|9038b3f9-0d23-4679-9aa2-d3573ba6254a|15924e39-5672-43a6-ba98-45563217832d",
+          ""
+        ],
+        [
+          "silk_edge_clearance|396530000|178400000|9038b3f9-0d23-4679-9aa2-d3573ba6254a|b6238591-97c9-4dfd-b3e2-7a9c80e8c6e3",
+          ""
+        ],
+        [
+          "silk_edge_clearance|405470000|178400000|9038b3f9-0d23-4679-9aa2-d3573ba6254a|1d3e7263-ada5-481d-8bf5-cd8733841225",
+          ""
+        ],
+        [
+          "silk_edge_clearance|412623200|178500000|9038b3f9-0d23-4679-9aa2-d3573ba6254a|ef822d24-05ec-4279-bec8-cce54a3b517e",
+          ""
+        ],
+        [
+          "silk_edge_clearance|422376800|178500000|9038b3f9-0d23-4679-9aa2-d3573ba6254a|b3e0a7a2-bbdb-47b6-aa96-3a844705c4eb",
+          ""
+        ],
+        [
+          "silk_edge_clearance|432150000|-52000000|67f0a085-5128-4496-9a2b-fb23edb9c0da|23a3a64a-a9a9-4e5b-a092-ec1749e749ea",
+          ""
+        ],
+        [
+          "silk_edge_clearance|468350000|-52000000|67f0a085-5128-4496-9a2b-fb23edb9c0da|269fa0c6-bfde-49c3-8b42-7ac4c6426c8c",
+          ""
+        ],
+        [
+          "silk_edge_clearance|478650000|-52000000|67f0a085-5128-4496-9a2b-fb23edb9c0da|e21cbc5a-dac0-4114-ab10-4049b051c5a1",
+          ""
+        ],
+        [
+          "silk_edge_clearance|514850000|-52000000|67f0a085-5128-4496-9a2b-fb23edb9c0da|2c66905a-b6dd-459e-911f-fd307c2d7706",
+          ""
+        ],
+        [
+          "silk_overlap|313114588|113091842|271c921c-fc2e-4243-9831-f64cbb2dae2e|e8955031-1776-4c5b-a65b-1ef0670bc0eb",
+          ""
+        ],
+        [
+          "silk_overlap|339444588|150425272|be38bc6e-cce5-446f-ba49-3c2b1a873b72|feb9554d-1481-415d-907f-e00b54c6115f",
+          ""
+        ],
+        [
+          "silk_overlap|404153240|150754588|94c50ace-1a1e-413f-8fe9-0ad2c3941868|eedd1e92-71b0-46ac-9408-bb7a547e5972",
+          ""
+        ],
+        [
+          "silk_overlap|476864588|-44091428|2b62bb41-3eb4-420c-9e7c-923b5acd7f73|6bf22a23-9678-4dcb-bc25-971236610195",
+          ""
+        ],
+        [
+          "solder_mask_bridge|313054800|92690000|1c2827ad-c225-455d-ab15-b29480e8ad57|734bcc78-e68c-4f02-8881-5bdf7969d693",
+          ""
+        ],
+        [
+          "solder_mask_bridge|313715200|92690000|1c2827ad-c225-455d-ab15-b29480e8ad57|942aeac5-376b-4429-a718-b3d4205d8a8f",
+          ""
+        ],
+        [
+          "solder_mask_bridge|313715200|92690000|b71317a0-14f9-4b5b-8d55-5a9a3cf1971f|734bcc78-e68c-4f02-8881-5bdf7969d693",
+          ""
+        ],
+        [
+          "solder_mask_bridge|343169000|94140000|2af31d86-1d7b-45a3-bab0-6c66a3747652|1cabdc62-28d9-4490-8020-d31c8a9f6f7c",
+          ""
+        ],
+        [
+          "solder_mask_bridge|343829400|94140000|2524b9f9-f17f-40b9-9bde-71af182cb14e|1cabdc62-28d9-4490-8020-d31c8a9f6f7c",
+          ""
+        ],
+        [
+          "solder_mask_bridge|343829400|94140000|2af31d86-1d7b-45a3-bab0-6c66a3747652|8a1b5841-ab03-4625-81a4-01d0a2f80ca0",
+          ""
+        ],
+        [
+          "solder_mask_bridge|347749600|123700000|7037a09c-d8d0-4687-87c4-3d2df30cd136|89af1421-ca2c-4061-8d2c-0a9f87b48ac6",
+          ""
+        ],
+        [
+          "solder_mask_bridge|347749600|123700000|7ce727e1-fb13-444b-949f-f42a3a6ab307|c3a7b361-f25f-41a8-89cd-c494c45cdba4",
+          ""
+        ],
+        [
+          "solder_mask_bridge|348410000|123700000|7ce727e1-fb13-444b-949f-f42a3a6ab307|89af1421-ca2c-4061-8d2c-0a9f87b48ac6",
+          ""
+        ],
+        [
+          "solder_mask_bridge|380450000|140874800|42e6be7d-7a1a-423b-b10b-62c09f5b1f4a|03c7df42-417e-40ed-b07a-2c392beb2566",
+          ""
+        ],
+        [
+          "solder_mask_bridge|380450000|140874800|e6374265-106f-4631-bc8c-e92664e5428e|92f09ce6-5b5a-44cb-af87-c192bb35f6e3",
+          ""
+        ],
+        [
+          "solder_mask_bridge|380450000|141535200|42e6be7d-7a1a-423b-b10b-62c09f5b1f4a|92f09ce6-5b5a-44cb-af87-c192bb35f6e3",
+          ""
+        ],
+        [
+          "solder_mask_bridge|398219600|137210000|0bc8696a-4c2b-4e56-8e7e-6561f2b59019|f386e2fd-528f-47f9-a075-28df0a98222d",
+          ""
+        ],
+        [
+          "solder_mask_bridge|398219600|137210000|d19499e4-b329-4116-ac6b-75e470287223|7560af63-71df-49ae-970a-793d3557b6b6",
+          ""
+        ],
+        [
+          "solder_mask_bridge|398219600|138590000|1c58d4c4-13e6-44c9-be10-7a31e6be1603|66269676-f3e6-4d4f-a142-bedfa568b0b2",
+          ""
+        ],
+        [
+          "solder_mask_bridge|398219600|138590000|a3cf3c72-f3a9-4ea5-a7a9-09e95b49a334|6237a437-d2eb-4285-a4cd-145bf26331ba",
+          ""
+        ],
+        [
+          "solder_mask_bridge|398880000|137210000|0bc8696a-4c2b-4e56-8e7e-6561f2b59019|7560af63-71df-49ae-970a-793d3557b6b6",
+          ""
+        ],
+        [
+          "solder_mask_bridge|398880000|138590000|a3cf3c72-f3a9-4ea5-a7a9-09e95b49a334|66269676-f3e6-4d4f-a142-bedfa568b0b2",
+          ""
+        ],
+        [
+          "solder_mask_bridge|410170000|102009000|c2f822ad-f607-4e3a-a72e-ea398052aedb|4a46cde8-c18c-41f4-8ad1-fdc9a62cee79",
+          ""
+        ],
+        [
+          "solder_mask_bridge|410170000|102669400|5b65a447-7a0b-4e43-af70-c8d17bb7241d|4a46cde8-c18c-41f4-8ad1-fdc9a62cee79",
+          ""
+        ],
+        [
+          "solder_mask_bridge|410170000|102669400|c2f822ad-f607-4e3a-a72e-ea398052aedb|550c7076-e66f-4744-bfb1-113afc96fb10",
+          ""
+        ],
+        [
+          "solder_mask_bridge|410790000|169904800|e4ffe309-83a7-480f-a9db-25596194f2d5|61d93d7d-89cd-4a14-9334-4fdf9b7d4fab",
+          ""
+        ],
+        [
+          "solder_mask_bridge|410790000|170565200|98be2db2-a3e8-4d82-a5a3-dab1449ab6ab|61d93d7d-89cd-4a14-9334-4fdf9b7d4fab",
+          ""
+        ],
+        [
+          "solder_mask_bridge|410790000|170565200|e4ffe309-83a7-480f-a9db-25596194f2d5|48b66a21-30c5-4624-b90d-4fa465b3a630",
+          ""
+        ],
+        [
+          "solder_mask_bridge|412427604|75338136|49be017b-1924-464b-9eca-3e40471a73ae|82d9a8a7-578b-40ab-8297-dea2a11ea269",
+          ""
+        ],
+        [
+          "solder_mask_bridge|413088004|75338136|33cd31b1-2bc7-4cdf-b40a-4385d57afdda|82d9a8a7-578b-40ab-8297-dea2a11ea269",
+          ""
+        ],
+        [
+          "solder_mask_bridge|413088004|75338136|49be017b-1924-464b-9eca-3e40471a73ae|bdb41078-cdc7-4e0f-ae05-8c0652b2e637",
+          ""
+        ],
+        [
+          "solder_mask_bridge|415420000|107859000|b871f6bc-47e5-4c77-b9bd-1b12cddf4c3e|01430551-a0b2-4515-9022-535af94e1dcb",
+          ""
+        ],
+        [
+          "solder_mask_bridge|415420000|108519400|b871f6bc-47e5-4c77-b9bd-1b12cddf4c3e|b5e4b003-dd29-4e27-a6cf-645028f949a1",
+          ""
+        ],
+        [
+          "solder_mask_bridge|415420000|108519400|eb091c42-f1e6-4a7c-afd2-ab2bffbd363b|01430551-a0b2-4515-9022-535af94e1dcb",
+          ""
+        ],
         [
           "unconnected_items|377180000|-44130000|F.Cu|4|be498e05-0561-4eb7-a6d2-9d63cb4087c3|49bff854-bc6f-4f68-b92f-fda31f500640",
           ""
@@ -102,11 +438,11 @@
           ""
         ],
         [
-          "unconnected_items|396680000|176747056|F.Cu|4|119b7d0a-8f89-4ea5-ab1c-273085e139fa|c1bb5698-b371-43ac-b3c2-7dfe7ba578b7",
+          "unconnected_items|396680000|176750000|F.Cu|4|119b7d0a-8f89-4ea5-ab1c-273085e139fa|c1bb5698-b371-43ac-b3c2-7dfe7ba578b7",
           ""
         ],
         [
-          "unconnected_items|405320000|176747056|F.Cu|4|4f5cc175-ed3c-4f28-a57b-d1c663a1d1cc|e4ad0603-9b5c-4c2a-97af-a1277c8e0bd0",
+          "unconnected_items|405320000|176750000|F.Cu|4|4f5cc175-ed3c-4f28-a57b-d1c663a1d1cc|e4ad0603-9b5c-4c2a-97af-a1277c8e0bd0",
           ""
         ]
       ],
@@ -259,6 +595,7 @@
         0.8128,
         1.016,
         1.524,
+        2.032,
         3.048
       ],
       "tuning_pattern_settings": {
@@ -2176,6 +2513,14 @@
       {
         "netclass": "Power",
         "pattern": "/Trigger switch matrix, Power modules coupling/CH1_IN_POS"
+      },
+      {
+        "netclass": "DVID",
+        "pattern": "/Ethernet, Video outputs, Ref clk/REAR_D2-"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/Trigger switch matrix, Power modules coupling/SRA_SER"
       }
     ]
   },
@@ -2312,12 +2657,6 @@
         },
         {
           "group_by": false,
-          "label": "Comment",
-          "name": "Comment",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "Name",
           "name": "Name",
           "show": false
@@ -2356,19 +2695,25 @@
           "group_by": false,
           "label": "Arrow (ACNA)",
           "name": "Arrow (ACNA)",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
           "label": "Arrow (EUROPE)",
           "name": "Arrow (EUROPE)",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
           "label": "Farnell",
           "name": "Farnell",
-          "show": false
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Comment",
+          "name": "Comment",
+          "show": true
         }
       ],
       "filter_string": "",
@@ -2428,7 +2773,7 @@
         "uuid": "1df84e4f-233a-4f72-9418-c0020706bb76"
       }
     ],
-    "used_designators": "#+3V1-58,#+3V63,#+3V3_ISO1-2,#+5V1-11,#+5V_ISO1-9,#FLG1-18,#GND1-49,#P+1-10,#PE1-16,#PWR1-38,#SUPPLY1-125,C1-148,CF1-2,D1-20,F1-4,FB1-7,FH1-4,FM1-4,H1-8,IC1-29,JP1-25,K1-12,KN1-2,L1-17,LED1-8,LOGO1-7,Module1-2,NTC1,OK1-2,Q1-9,R1-104,SAR1,SP1,SW1-2,TP1-19,TR1-2,U1,U8,VAR1-3,X1-28,Y1-3,ZD1-5",
+    "used_designators": "#+3V1-58,#+3V63,#+3V3_ISO1-2,#+5V1-11,#+5V_ISO1-9,#FLG1-18,#GND1-51,#P+1-10,#PE1-16,#PWR1-38,#SUPPLY1-126,C1-152,CF1-2,D1-20,F1-4,FB1-7,FH1-4,FM1-4,H1-8,IC1-33,JP1-25,K1-12,KN1-2,L1-17,LED1-8,LOGO1-7,Module1-2,NTC1,OK1-2,Q1-9,R1-116,SAR1,SP1,SW1-2,TP1-19,TR1-2,TVS1,U1,U8,VAR1-3,X1-28,Y1-3,ZD1-5",
     "variants": []
   },
   "sheets": [
