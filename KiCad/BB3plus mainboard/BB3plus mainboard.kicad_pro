@@ -52,7 +52,7 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.254,
+          "corner_radius": 0.127,
           "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
@@ -62,10 +62,10 @@
           "hatch_thickness": 1.0,
           "min_clearance": 0.1524,
           "min_island_area": 9.99999999996,
-          "min_thickness": 0.1524,
-          "pad_connection": 1,
+          "min_thickness": 0.2032,
+          "pad_connection": 3,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.1524,
+          "thermal_relief_gap": 0.254,
           "thermal_relief_spoke_width": 0.381
         }
       },
@@ -278,11 +278,11 @@
           ""
         ],
         [
-          "silk_overlap|313114588|113091842|271c921c-fc2e-4243-9831-f64cbb2dae2e|e8955031-1776-4c5b-a65b-1ef0670bc0eb",
+          "silk_overlap|314492638|117951260|271c921c-fc2e-4243-9831-f64cbb2dae2e|e8955031-1776-4c5b-a65b-1ef0670bc0eb",
           ""
         ],
         [
-          "silk_overlap|339444588|150425272|be38bc6e-cce5-446f-ba49-3c2b1a873b72|feb9554d-1481-415d-907f-e00b54c6115f",
+          "silk_overlap|339444588|144791759|be38bc6e-cce5-446f-ba49-3c2b1a873b72|feb9554d-1481-415d-907f-e00b54c6115f",
           ""
         ],
         [
@@ -414,7 +414,7 @@
           ""
         ],
         [
-          "unconnected_items|377180000|-44130000|F.Cu|4|be498e05-0561-4eb7-a6d2-9d63cb4087c3|49bff854-bc6f-4f68-b92f-fda31f500640",
+          "unconnected_items|374550000|-46760000|F.Cu|4|49bff854-bc6f-4f68-b92f-fda31f500640|be498e05-0561-4eb7-a6d2-9d63cb4087c3",
           ""
         ],
         [
@@ -426,15 +426,15 @@
           ""
         ],
         [
-          "unconnected_items|390570000|-38450000|F.Cu|4|67dbadbf-1a5a-4aeb-87a6-46c50e0f9194|8b5b9bbe-68f0-4b08-9e27-aae45afa0af5",
+          "unconnected_items|390570000|-38450000|F.Cu|4|67dbadbf-1a5a-4aeb-87a6-46c50e0f9194|cfec4709-ce1c-4678-b7e2-4752f0f7a5ac",
           ""
         ],
         [
-          "unconnected_items|390570000|-38450000|F.Cu|4|67dbadbf-1a5a-4aeb-87a6-46c50e0f9194|c86620a4-8fdb-4042-a17d-38da9e985af8",
+          "unconnected_items|393450000|-35570000|F.Cu|4|c86620a4-8fdb-4042-a17d-38da9e985af8|67dbadbf-1a5a-4aeb-87a6-46c50e0f9194",
           ""
         ],
         [
-          "unconnected_items|390820000|-44130000|F.Cu|4|8b5b9bbe-68f0-4b08-9e27-aae45afa0af5|769dd671-ab9c-437f-8102-d40994ae6edb",
+          "unconnected_items|393450000|-46760000|F.Cu|4|769dd671-ab9c-437f-8102-d40994ae6edb|8b5b9bbe-68f0-4b08-9e27-aae45afa0af5",
           ""
         ],
         [
@@ -2773,7 +2773,7 @@
         "uuid": "1df84e4f-233a-4f72-9418-c0020706bb76"
       }
     ],
-    "used_designators": "#+3V1-58,#+3V63,#+3V3_ISO1-2,#+5V1-11,#+5V_ISO1-9,#FLG1-18,#GND1-51,#P+1-10,#PE1-16,#PWR1-38,#SUPPLY1-126,C1-152,CF1-2,D1-20,F1-4,FB1-7,FH1-4,FM1-4,H1-8,IC1-33,JP1-25,K1-12,KN1-2,L1-17,LED1-8,LOGO1-7,Module1-2,NTC1,OK1-2,Q1-9,R1-116,SAR1,SP1,SW1-2,TP1-19,TR1-2,TVS1,U1,U8,VAR1-3,X1-28,Y1-3,ZD1-5",
+    "used_designators": "#+3V1-58,#+3V63,#+3V3_ISO1-2,#+5V1-11,#+5V_ISO1-9,#FLG1-18,#GND1-53,#P+1-10,#PE1-16,#PWR1-38,#SUPPLY1-126,C1-152,CF1-2,D1-20,F1-4,FB1-7,FH1-4,FM1-4,H1-8,IC1-33,JP1-25,K1-12,KN1-2,L1-17,LED1-8,LOGO1-7,Module1-2,NTC1,OK1-2,PE1,Q1-9,R1-118,SAR1,SP1,SW1-2,TP1-19,TR1-2,TVS1,U1,U8,VAR1-3,X1-28,Y1-3,ZD1-5",
     "variants": []
   },
   "sheets": [

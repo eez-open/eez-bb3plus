@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-12-20")
+		(date "2026-12-21")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -25996,7 +25996,7 @@
 				)
 			)
 		)
-		(property "Comment" "Alternative: EVISUN B0505S-1WR3"
+		(property "Comment" ""
 			(at 76.2 120.015 0)
 			(hide yes)
 			(show_name no)
@@ -26019,6 +26019,17 @@
 			)
 		)
 		(property "Farnell" "3465028"
+			(at 76.2 120.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alternative1" "B0505S-1WR3"
 			(at 76.2 120.015 0)
 			(hide yes)
 			(show_name no)
@@ -26203,7 +26214,7 @@
 				)
 			)
 		)
-		(property "Arrow (EUROPE)" ""
+		(property "Arrow (EUROPE)" "C0805C102J5GAC"
 			(at 187.96 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -29631,7 +29642,7 @@
 				)
 			)
 		)
-		(property "Arrow (EUROPE)" ""
+		(property "Arrow (EUROPE)" "RC0603FR-0712KL"
 			(at 114.3 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -29642,7 +29653,7 @@
 				)
 			)
 		)
-		(property "Arrow (ACNA)" ""
+		(property "Arrow (ACNA)" "RC0603FR-0712KL"
 			(at 114.3 154.94 0)
 			(hide yes)
 			(show_name no)

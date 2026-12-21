@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-12-20")
+		(date "2026-12-21")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -11651,7 +11651,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6fc112ee-fa15-4efe-96dd-7b9663ff5dfa")
-		(property "Reference" "R111"
+		(property "Reference" "R115"
 			(at 123.19 128.905 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11825,7 +11825,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/57aee854-8c94-4105-bcce-97e3d73b363b"
-					(reference "R111")
+					(reference "R115")
 					(unit 1)
 				)
 			)
@@ -12706,7 +12706,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a1bc2690-133b-408c-947c-a616deed79ad")
-		(property "Reference" "R112"
+		(property "Reference" "R116"
 			(at 173.99 42.545 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12880,7 +12880,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/57aee854-8c94-4105-bcce-97e3d73b363b"
-					(reference "R112")
+					(reference "R116")
 					(unit 1)
 				)
 			)
@@ -14406,7 +14406,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3b65312-0ec9-4167-bdc9-c35956a27ea2")
-		(property "Reference" "R113"
+		(property "Reference" "R117"
 			(at 222.25 106.045 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14580,7 +14580,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/57aee854-8c94-4105-bcce-97e3d73b363b"
-					(reference "R113")
+					(reference "R117")
 					(unit 1)
 				)
 			)
@@ -14677,7 +14677,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ea7fdd90-f3ec-434a-b806-4400d34f2a17")
-		(property "Reference" "R110"
+		(property "Reference" "R114"
 			(at 74.93 42.545 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14851,7 +14851,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/57aee854-8c94-4105-bcce-97e3d73b363b"
-					(reference "R110")
+					(reference "R114")
 					(unit 1)
 				)
 			)
@@ -15740,7 +15740,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd4d5ede-f6f7-4782-b405-b0204148f6d0")
-		(property "Reference" "R114"
+		(property "Reference" "R118"
 			(at 280.67 42.545 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15914,7 +15914,7 @@
 		(instances
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/57aee854-8c94-4105-bcce-97e3d73b363b"
-					(reference "R114")
+					(reference "R118")
 					(unit 1)
 				)
 			)
