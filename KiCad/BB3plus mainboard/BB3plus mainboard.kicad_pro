@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 1.2,
-          "height": 2.54,
-          "width": 2.54
+          "drill": 0.7,
+          "height": 1.208,
+          "width": 1.208
         },
         "silk_line_width": 0.1524,
         "silk_text_italic": false,
@@ -52,7 +52,7 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.127,
+          "corner_radius": 0.508,
           "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
@@ -60,13 +60,13 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.1524,
+          "min_clearance": 0.381,
           "min_island_area": 9.99999999996,
-          "min_thickness": 0.2032,
-          "pad_connection": 3,
+          "min_thickness": 0.254,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.254,
-          "thermal_relief_spoke_width": 0.381
+          "thermal_relief_spoke_width": 1.016
         }
       },
       "diff_pair_dimensions": [
@@ -130,19 +130,11 @@
           ""
         ],
         [
-          "copper_edge_clearance|405014616|172397550|9edbdc46-fb62-4826-ae55-f5c813887fc9|e4ad0603-9b5c-4c2a-97af-a1277c8e0bd0",
-          ""
-        ],
-        [
           "copper_edge_clearance|405020000|172390000|9edbdc46-fb62-4826-ae55-f5c813887fc9|0c76e8cf-8eb8-42f0-91fe-4d017f4dc721",
           ""
         ],
         [
           "courtyards_overlap|339345000|65345000|297417ba-d38e-42a0-b0ea-8c6abb35080c|ae9ba646-3cf9-4521-93a6-c9bf26acc38e",
-          ""
-        ],
-        [
-          "courtyards_overlap|420395000|-20069500|3b46a7b9-03bd-4eca-ad97-2130a2e15887|baec3643-f367-4a06-a26d-b7c1a34c34fa",
           ""
         ],
         [
@@ -159,6 +151,34 @@
         ],
         [
           "lib_footprint_mismatch|297000000|166700000|b2955eb4-9abe-424b-8912-f590e0389fef|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|384029000|-40085000|cf2af148-aaeb-4ff7-b9f0-3725ef156ed8|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|401000000|175275000|0439b4b4-bff6-4c9c-a4e1-62d6d19c2221|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|431932500|102400000|2d92758d-c886-431a-8900-0f4c361a7eb7|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|467432500|102400000|f75924e0-6749-4d2e-b4e8-18ae7adbbe6a|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|485182500|102400000|85666b81-5be2-458a-9fb3-a82868a70f27|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|502932500|102400000|38a1046d-573c-4a4f-b041-27e4dee7930b|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|520682500|102400000|6f4c32f1-a8f7-43ba-aee8-bb9c42c7ceb3|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
@@ -278,11 +298,11 @@
           ""
         ],
         [
-          "silk_overlap|314492638|117951260|271c921c-fc2e-4243-9831-f64cbb2dae2e|e8955031-1776-4c5b-a65b-1ef0670bc0eb",
+          "silk_overlap|313114588|113091842|271c921c-fc2e-4243-9831-f64cbb2dae2e|e8955031-1776-4c5b-a65b-1ef0670bc0eb",
           ""
         ],
         [
-          "silk_overlap|339444588|144791759|be38bc6e-cce5-446f-ba49-3c2b1a873b72|feb9554d-1481-415d-907f-e00b54c6115f",
+          "silk_overlap|339444588|150425272|be38bc6e-cce5-446f-ba49-3c2b1a873b72|feb9554d-1481-415d-907f-e00b54c6115f",
           ""
         ],
         [
@@ -414,15 +434,19 @@
           ""
         ],
         [
-          "unconnected_items|374550000|-46760000|F.Cu|4|49bff854-bc6f-4f68-b92f-fda31f500640|be498e05-0561-4eb7-a6d2-9d63cb4087c3",
-          ""
-        ],
-        [
           "unconnected_items|377430000|-38450000|F.Cu|4|b96fe76a-c962-4b5c-83e0-e94242f5053c|90f9beff-a189-4bb0-82be-6cc844876e6b",
           ""
         ],
         [
-          "unconnected_items|377430000|-44130000|F.Cu|4|be498e05-0561-4eb7-a6d2-9d63cb4087c3|b96fe76a-c962-4b5c-83e0-e94242f5053c",
+          "unconnected_items|377430000|-44130000|F.Cu|4|143f8474-ddc6-404a-89a9-9b727a608b31|324ae7f0-07f8-47ec-a8e0-d58692701e00",
+          ""
+        ],
+        [
+          "unconnected_items|377430000|-44130000|F.Cu|4|143f8474-ddc6-404a-89a9-9b727a608b31|b96fe76a-c962-4b5c-83e0-e94242f5053c",
+          ""
+        ],
+        [
+          "unconnected_items|390570000|-38450000|F.Cu|4|67dbadbf-1a5a-4aeb-87a6-46c50e0f9194|c86620a4-8fdb-4042-a17d-38da9e985af8",
           ""
         ],
         [
@@ -430,11 +454,7 @@
           ""
         ],
         [
-          "unconnected_items|393450000|-35570000|F.Cu|4|c86620a4-8fdb-4042-a17d-38da9e985af8|67dbadbf-1a5a-4aeb-87a6-46c50e0f9194",
-          ""
-        ],
-        [
-          "unconnected_items|393450000|-46760000|F.Cu|4|769dd671-ab9c-437f-8102-d40994ae6edb|8b5b9bbe-68f0-4b08-9e27-aae45afa0af5",
+          "unconnected_items|390820000|-44130000|F.Cu|4|8b5b9bbe-68f0-4b08-9e27-aae45afa0af5|769dd671-ab9c-437f-8102-d40994ae6edb",
           ""
         ],
         [
@@ -442,7 +462,7 @@
           ""
         ],
         [
-          "unconnected_items|405320000|176750000|F.Cu|4|4f5cc175-ed3c-4f28-a57b-d1c663a1d1cc|e4ad0603-9b5c-4c2a-97af-a1277c8e0bd0",
+          "unconnected_items|405320000|176750000|F.Cu|4|4f5cc175-ed3c-4f28-a57b-d1c663a1d1cc|0c76e8cf-8eb8-42f0-91fe-4d017f4dc721",
           ""
         ]
       ],
@@ -2714,6 +2734,18 @@
           "label": "Comment",
           "name": "Comment",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Alternative1",
+          "name": "Alternative1",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Alternative2",
+          "name": "Alternative2",
+          "show": false
         }
       ],
       "filter_string": "",

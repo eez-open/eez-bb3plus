@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-12-21")
+		(date "2026-12-22")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -7212,6 +7212,295 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "PCM_EEZ_unsorted:AZ943-1AH"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "K"
+				(at 2.54 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "AZ943-1AH"
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "PCM_EEZ_THT:AZ943-1AH"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "DigiKey" "3385-AZ943-1AH-12DEF-ND"
+				(at 0 -7.62 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser" "-"
+				(at 0 -10.16 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "TME" "AZ943-1AH-12DE"
+				(at 0 -12.7 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C17388891"
+				(at 0 -15.24 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AZ943-1AH_1_0"
+				(polyline
+					(pts
+						(xy -1.905 -1.905) (xy 1.905 1.905)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 1.905)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -1.905)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "C1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "C1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "C2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "C2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(symbol "AZ943-1AH_1_1"
+				(rectangle
+					(start -3.81 1.905)
+					(end 3.81 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AZ943-1AH_2_0"
+				(polyline
+					(pts
+						(xy -2.54 5.08) (xy -1.905 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 1.27)
+					(radius 0.127)
+					(stroke
+						(width 0.4064)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 1.905 5.08)
+					)
+					(stroke
+						(width 0.4064)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -2.54 7.62 270)
+					(length 2.54)
+					(name "NO"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "NO"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 0 90)
+					(length 0)
+					(name "P"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "PCM_EEZ_unsorted:Fuse_3651_OUTLINE"
 			(exclude_from_sim no)
 			(in_bom no)
@@ -8591,315 +8880,6 @@
 						(effects
 							(font
 								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "PCM_EEZ_unsorted:Relay SPDT-NO"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "K"
-				(at 2.54 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at 1.27 2.921 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "DigiKey" ""
-				(at 0 -7.62 0)
-				(show_name yes)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mouser" ""
-				(at 0 -10.16 0)
-				(show_name yes)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "TME" ""
-				(at 0 -12.7 0)
-				(show_name yes)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Relay SPDT-NO_1_0"
-				(polyline
-					(pts
-						(xy -1.905 -1.905) (xy 1.905 1.905)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 1.905)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 0 -1.905)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 5.08 270)
-					(length 2.54)
-					(name "C1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "C1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 2.54)
-					(name "C2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "C2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(symbol "Relay SPDT-NO_1_1"
-				(rectangle
-					(start -3.81 1.905)
-					(end 3.81 -1.905)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Relay SPDT-NO_2_0"
-				(polyline
-					(pts
-						(xy -2.54 5.08) (xy -1.905 5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 1.27)
-					(radius 0.127)
-					(stroke
-						(width 0.4064)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 1.905 5.08)
-					)
-					(stroke
-						(width 0.4064)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 5.08) (xy 1.905 5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 2.54 7.62 270)
-					(length 2.54)
-					(name "NC"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "NC"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 7.62 270)
-					(length 2.54)
-					(name "NO"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "NO"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 0 90)
-					(length 0)
-					(name "P"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "P"
-						(effects
-							(font
-								(size 1.016 1.016)
 							)
 						)
 					)
@@ -11408,14 +11388,6 @@
 	(no_connect
 		(at 55.88 83.82)
 		(uuid "74af3e43-f6e6-4dd5-8435-b1543d17a9f5")
-	)
-	(no_connect
-		(at 203.2 45.72)
-		(uuid "7abb24c5-5ca8-433f-86da-9993621c110f")
-	)
-	(no_connect
-		(at 203.2 35.56)
-		(uuid "989cfde4-c9ab-49b8-9dc5-87fae7b959b3")
 	)
 	(no_connect
 		(at 83.82 129.54)
@@ -17607,7 +17579,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_EEZ_unsorted:Relay SPDT-NO")
+		(lib_id "PCM_EEZ_unsorted:AZ943-1AH")
 		(at 231.14 53.34 0)
 		(unit 1)
 		(body_style 1)
@@ -17628,8 +17600,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "AZ943-1CH-12DE"
-			(at 235.585 54.61 0)
+		(property "Value" "AZ943-1AH-12DE"
+			(at 235.585 55.245 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17639,7 +17611,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PCM_EEZ_THT:AZ943-1CH-12DE"
+		(property "Footprint" "PCM_EEZ_THT:AZ943-1AH"
 			(at 231.14 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -17672,10 +17644,10 @@
 				)
 			)
 		)
-		(property "DigiKey" "-"
+		(property "DigiKey" "3385-AZ943-1AH-12DEF-ND"
 			(at 231.14 60.96 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -17686,7 +17658,7 @@
 		(property "Mouser" "-"
 			(at 231.14 63.5 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -17694,10 +17666,10 @@
 				)
 			)
 		)
-		(property "TME" "AZ943-1CH-12DE"
+		(property "TME" "AZ943-1AH-12DE"
 			(at 231.14 66.04 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -17705,10 +17677,10 @@
 				)
 			)
 		)
-		(property "LCSC" "C2976105"
-			(at 231.14 53.34 0)
+		(property "LCSC" "C17388891"
+			(at 231.14 68.58 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -17781,9 +17753,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "NC"
-			(uuid "bb40a8e7-43e3-49e7-a8d1-5d7e704248c5")
 		)
 		(pin "C2"
 			(uuid "03caa23a-d5c7-4ae9-a393-3f9b2adf548e")
@@ -20052,7 +20021,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_EEZ_unsorted:Relay SPDT-NO")
+		(lib_id "PCM_EEZ_unsorted:AZ943-1AH")
 		(at 195.58 48.26 270)
 		(mirror x)
 		(unit 2)
@@ -20064,7 +20033,7 @@
 		(dnp no)
 		(uuid "4569770d-208f-4f38-8aa8-edc9f8429548")
 		(property "Reference" "K2"
-			(at 198.1835 43.18 90)
+			(at 198.12 45.085 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20073,19 +20042,19 @@
 				)
 			)
 		)
-		(property "Value" "AZ943-1CH-12DE"
-			(at 196.8499 53.34 0)
+		(property "Value" "AZ943-1AH-12DE"
+			(at 196.215 51.435 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.889 0.889)
+					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PCM_EEZ_THT:AZ943-1CH-12DE"
+		(property "Footprint" "PCM_EEZ_THT:AZ943-1AH"
 			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -20118,10 +20087,10 @@
 				)
 			)
 		)
-		(property "DigiKey" "-"
+		(property "DigiKey" "3385-AZ943-1AH-12DEF-ND"
 			(at 187.96 48.26 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -20132,7 +20101,7 @@
 		(property "Mouser" "-"
 			(at 185.42 48.26 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -20140,10 +20109,10 @@
 				)
 			)
 		)
-		(property "TME" "AZ943-1CH-12DE"
+		(property "TME" "AZ943-1AH-12DE"
 			(at 182.88 48.26 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -20151,10 +20120,10 @@
 				)
 			)
 		)
-		(property "LCSC" "C2976105"
-			(at 195.58 48.26 0)
+		(property "LCSC" "C17388891"
+			(at 180.34 48.26 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -20226,9 +20195,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "NC"
-			(uuid "a52f467d-602e-4b0b-a605-739db7583acf")
 		)
 		(pin "C2"
 			(uuid "03caa23a-d5c7-4ae9-a393-3f9b2adf548d")
@@ -31092,7 +31058,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_EEZ_unsorted:Relay SPDT-NO")
+		(lib_id "PCM_EEZ_unsorted:AZ943-1AH")
 		(at 256.54 53.34 0)
 		(unit 1)
 		(body_style 1)
@@ -31113,8 +31079,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "AZ943-1CH-12DE"
-			(at 260.985 54.61 0)
+		(property "Value" "AZ943-1AH-12DE"
+			(at 260.985 55.245 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31124,7 +31090,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PCM_EEZ_THT:AZ943-1CH-12DE"
+		(property "Footprint" "PCM_EEZ_THT:AZ943-1AH"
 			(at 256.54 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -31157,10 +31123,10 @@
 				)
 			)
 		)
-		(property "DigiKey" "-"
+		(property "DigiKey" "3385-AZ943-1AH-12DEF-ND"
 			(at 256.54 60.96 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -31171,7 +31137,7 @@
 		(property "Mouser" "-"
 			(at 256.54 63.5 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -31179,10 +31145,10 @@
 				)
 			)
 		)
-		(property "TME" "AZ943-1CH-12DE"
+		(property "TME" "AZ943-1AH-12DE"
 			(at 256.54 66.04 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -31190,10 +31156,10 @@
 				)
 			)
 		)
-		(property "LCSC" "C2976105"
-			(at 256.54 53.34 0)
+		(property "LCSC" "C17388891"
+			(at 256.54 68.58 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -31266,9 +31232,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "NC"
-			(uuid "801d2fb6-1cbd-4421-a7be-6ccc3eddd0f7")
 		)
 		(pin "C2"
 			(uuid "03caa23a-d5c7-4ae9-a393-3f9b2adf548f")
@@ -32286,7 +32249,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_EEZ_unsorted:Relay SPDT-NO")
+		(lib_id "PCM_EEZ_unsorted:AZ943-1AH")
 		(at 195.58 38.1 270)
 		(mirror x)
 		(unit 2)
@@ -32298,7 +32261,7 @@
 		(dnp no)
 		(uuid "b3fbd4d7-06ec-427c-8def-83fc9f69937d")
 		(property "Reference" "K1"
-			(at 198.1835 33.02 90)
+			(at 198.12 34.925 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32307,19 +32270,19 @@
 				)
 			)
 		)
-		(property "Value" "AZ943-1CH-12DE"
-			(at 196.8499 43.18 0)
+		(property "Value" "AZ943-1AH-12DE"
+			(at 194.945 41.275 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.889 0.889)
+					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PCM_EEZ_THT:AZ943-1CH-12DE"
+		(property "Footprint" "PCM_EEZ_THT:AZ943-1AH"
 			(at 190.5 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -32352,10 +32315,10 @@
 				)
 			)
 		)
-		(property "DigiKey" "-"
+		(property "DigiKey" "3385-AZ943-1AH-12DEF-ND"
 			(at 187.96 38.1 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -32366,7 +32329,7 @@
 		(property "Mouser" "-"
 			(at 185.42 38.1 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -32374,10 +32337,10 @@
 				)
 			)
 		)
-		(property "TME" "AZ943-1CH-12DE"
+		(property "TME" "AZ943-1AH-12DE"
 			(at 182.88 38.1 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -32385,10 +32348,10 @@
 				)
 			)
 		)
-		(property "LCSC" "C2976105"
-			(at 195.58 38.1 0)
+		(property "LCSC" "C17388891"
+			(at 180.34 38.1 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -32460,9 +32423,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "NC"
-			(uuid "25921179-907a-4194-a41e-9bba2b4f633f")
 		)
 		(pin "C2"
 			(uuid "03caa23a-d5c7-4ae9-a393-3f9b2adf5490")

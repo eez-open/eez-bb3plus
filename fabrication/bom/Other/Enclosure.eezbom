@@ -271,6 +271,57 @@
         "tme": "B4X5/BN384"
       },
       "custom": {}
+    },
+    {
+      "id": "7f7660b6-580c-4a1b-b142-c84e7e910c73",
+      "reference": "KK35",
+      "value": "B3/BN2842",
+      "qty": 1,
+      "footprint": "Washer; externally serrated; h=0.4mm; M3; D=6mm",
+      "partNumbers": {
+        "tme": "B3/BN2842"
+      },
+      "custom": {}
+    },
+    {
+      "id": "719f8844-9000-44e0-8096-dbb55b32b181",
+      "reference": "BOX5",
+      "value": "",
+      "qty": 1,
+      "footprint": "Silicone rubber front frame",
+      "partNumbers": {},
+      "custom": {},
+      "manual": {
+        "908e377a-a05d-46cc-adbf-581466367e5b": {
+          "partNumber": "???"
+        }
+      }
+    },
+    {
+      "id": "ce457c8e-eb06-43e8-afab-0d8478b8aac9",
+      "reference": "BOX6",
+      "value": "",
+      "qty": 1,
+      "footprint": "Silicone rubber rear frame",
+      "partNumbers": {},
+      "custom": {},
+      "manual": {
+        "908e377a-a05d-46cc-adbf-581466367e5b": {
+          "partNumber": "???"
+        }
+      }
+    },
+    {
+      "id": "0c87049c-543c-4beb-bf02-410f819c5102",
+      "reference": "CF3",
+      "value": "FSP-1",
+      "qty": 1,
+      "footprint": "Fastener for fan; black; 4.5mm",
+      "partNumbers": {
+        "tme": "FSP-1",
+        "digikey": "FSP-1"
+      },
+      "custom": {}
     }
   ],
   "buildQuantity": 1

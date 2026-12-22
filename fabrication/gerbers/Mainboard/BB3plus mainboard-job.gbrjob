@@ -5,7 +5,7 @@
       "Application": "Pcbnew",
       "Version": "10.0.9-10.0.9~ubuntu24.04.1"
     },
-    "CreationDate": "2026-12-21T09:35:29+01:00"
+    "CreationDate": "2026-12-22T15:12:10+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -18,7 +18,7 @@
       "Y": 230.6
     },
     "LayerNumber": 4,
-    "BoardThickness": 1.605,
+    "BoardThickness": 1.586,
     "Finish": "None"
   },
   "DesignRules": [
@@ -122,34 +122,34 @@
     {
       "Type": "Dielectric",
       "Color": "R109G116B75",
-      "Thickness": 0.21,
-      "Material": "FR4",
+      "Thickness": 0.203,
+      "Material": "7628*1",
       "Name": "F.Cu/In1.Cu",
       "Notes": "Type: dielectric layer 1 (from F.Cu to In1.Cu)"
     },
     {
       "Type": "Copper",
-      "Thickness": 0.015,
+      "Thickness": 0.03,
       "Name": "In1.Cu"
     },
     {
       "Type": "Dielectric",
       "Color": "R109G116B75",
-      "Thickness": 1.065,
+      "Thickness": 1.03,
       "Material": "FR4",
       "Name": "In1.Cu/In2.Cu",
       "Notes": "Type: dielectric layer 2 (from In1.Cu to In2.Cu)"
     },
     {
       "Type": "Copper",
-      "Thickness": 0.015,
+      "Thickness": 0.03,
       "Name": "In2.Cu"
     },
     {
       "Type": "Dielectric",
       "Color": "R109G116B75",
-      "Thickness": 0.21,
-      "Material": "FR4",
+      "Thickness": 0.203,
+      "Material": "7628*1",
       "Name": "In2.Cu/B.Cu",
       "Notes": "Type: dielectric layer 3 (from In2.Cu to B.Cu)"
     },

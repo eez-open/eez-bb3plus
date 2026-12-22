@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-12-21")
+		(date "2026-12-22")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -24483,7 +24483,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "PCM_EEZ_passives:C_0603_1608Metric"
+		(property "Footprint" "PCM_EEZ_passives:C_0402_1005Metric"
 			(at 236.22 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -24516,7 +24516,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-6717-1-ND"
+		(property "DigiKey" "490-6287-1-ND"
 			(at 236.22 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -24527,7 +24527,7 @@
 				)
 			)
 		)
-		(property "Mouser" "80-C0603C104M4R"
+		(property "Mouser" "81-GRM155R60J104KA1D"
 			(at 236.22 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -24538,7 +24538,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10B104KA8NNNC"
+		(property "TME" "GRM155R60J104KA01D"
 			(at 236.22 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -24549,7 +24549,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C1525"
 			(at 236.22 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -24560,51 +24560,7 @@
 				)
 			)
 		)
-		(property "MF" ""
-			(at 236.22 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 236.22 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Name" ""
-			(at 236.22 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "PN" ""
-			(at 236.22 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Comment" ""
+		(property "Arrow (EUROPE)" ""
 			(at 236.22 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -24615,18 +24571,7 @@
 				)
 			)
 		)
-		(property "Arrow (EUROPE)" "CL10B104KA8NNNC"
-			(at 236.22 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Arrow (ACNA)" "CL10B104KA8NNNC"
+		(property "Arrow (ACNA)" ""
 			(at 236.22 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -27874,7 +27819,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "PCM_EEZ_passives:C_0603_1608Metric"
+		(property "Footprint" "PCM_EEZ_passives:C_0402_1005Metric"
 			(at 231.14 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -27907,7 +27852,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-6717-1-ND"
+		(property "DigiKey" "490-6287-1-ND"
 			(at 231.14 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -27918,7 +27863,7 @@
 				)
 			)
 		)
-		(property "Mouser" "80-C0603C104M4R"
+		(property "Mouser" "81-GRM155R60J104KA1D"
 			(at 231.14 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -27929,7 +27874,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10B104KA8NNNC"
+		(property "TME" "GRM155R60J104KA01D"
 			(at 231.14 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -27940,7 +27885,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C1525"
 			(at 231.14 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -27962,40 +27907,7 @@
 				)
 			)
 		)
-		(property "MP" ""
-			(at 231.14 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Name" ""
-			(at 231.14 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "PN" ""
-			(at 231.14 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Comment" ""
+		(property "Arrow (EUROPE)" ""
 			(at 231.14 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -28006,18 +27918,7 @@
 				)
 			)
 		)
-		(property "Arrow (EUROPE)" "CL10B104KA8NNNC"
-			(at 231.14 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Arrow (ACNA)" "CL10B104KA8NNNC"
+		(property "Arrow (ACNA)" ""
 			(at 231.14 55.88 0)
 			(hide yes)
 			(show_name no)

@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-12-21")
+		(date "2026-12-22")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -5890,7 +5890,7 @@
 		)
 		(uuid "c6d3e057-64e9-4ee5-9e1a-6b64ea11ec7e")
 	)
-	(text "Ilim(typ) = 930 mA"
+	(text "Ilim(min) = 0.95 A"
 		(exclude_from_sim no)
 		(at 63.5 180.34 0)
 		(effects
@@ -5914,7 +5914,7 @@
 		)
 		(uuid "e80109ab-e8ca-4a35-9404-39b07b638653")
 	)
-	(text "Ilim(typ) = 930 mA"
+	(text "Ilim(min) = 0.95 A"
 		(exclude_from_sim no)
 		(at 63.5 144.78 0)
 		(effects
@@ -5954,7 +5954,7 @@
 		)
 		(uuid "f6fc948c-9cf0-404b-9729-45b306da6a2f")
 	)
-	(text "Ilim(typ) = 1.5 A"
+	(text "Ilim(min) = 1.6 A"
 		(exclude_from_sim no)
 		(at 83.82 43.18 0)
 		(effects
@@ -15430,7 +15430,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "27K"
+		(property "Value" "24K"
 			(at 97.79 52.705 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15474,7 +15474,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-27.0KHRCT-ND"
+		(property "DigiKey" "311-24.0KHRCT-ND"
 			(at 96.52 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -15485,7 +15485,7 @@
 				)
 			)
 		)
-		(property "Mouser" "71-CRCW0603-27K-E3"
+		(property "Mouser" "603-RT0603FRE0724KL"
 			(at 96.52 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -15496,7 +15496,7 @@
 				)
 			)
 		)
-		(property "TME" "SMD0603-27K-1%"
+		(property "TME" "CRCW060324K0FKTABC"
 			(at 96.52 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -15507,7 +15507,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C49653099"
+		(property "LCSC" "C49653415"
 			(at 96.52 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -19511,7 +19511,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "27K"
+		(property "Value" "24K"
 			(at 72.39 189.865 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19555,7 +19555,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-27.0KHRCT-ND"
+		(property "DigiKey" "311-24.0KHRCT-ND"
 			(at 71.12 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -19566,7 +19566,7 @@
 				)
 			)
 		)
-		(property "Mouser" "71-CRCW0603-27K-E3"
+		(property "Mouser" "603-RT0603FRE0724KL"
 			(at 71.12 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -19577,7 +19577,7 @@
 				)
 			)
 		)
-		(property "TME" "SMD0603-27K-1%"
+		(property "TME" "CRCW060324K0FKTABC"
 			(at 71.12 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -19588,7 +19588,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C49653099"
+		(property "LCSC" "C49653415"
 			(at 71.12 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -20517,7 +20517,7 @@
 		(dnp no)
 		(uuid "8eb3e8af-6cf9-42aa-9ac0-1089ccd5639d")
 		(property "Reference" "R96"
-			(at 92.71 52.705 0)
+			(at 92.71 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20527,8 +20527,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "47K"
-			(at 92.71 50.8 0)
+		(property "Value" "39K"
+			(at 92.71 52.705 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20571,7 +20571,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "13-RC0603FR-1347KLCT-ND"
+		(property "DigiKey" "13-RC0603FR-1339KLCT-ND"
 			(at 93.98 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -20582,7 +20582,7 @@
 				)
 			)
 		)
-		(property "Mouser" "603-RC0603FR-0747KL"
+		(property "Mouser" "603-RC0603FR-1339KL"
 			(at 93.98 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -20593,7 +20593,7 @@
 				)
 			)
 		)
-		(property "TME" "SMD0603-47K-1%"
+		(property "TME" "SMD0603-39K-1%"
 			(at 93.98 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -20604,7 +20604,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25819"
+		(property "LCSC" "C23153"
 			(at 93.98 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -20615,7 +20615,7 @@
 				)
 			)
 		)
-		(property "Comment" ""
+		(property "Arrow (EUROPE)" ""
 			(at 93.98 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -20626,62 +20626,7 @@
 				)
 			)
 		)
-		(property "MF" ""
-			(at 93.98 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 93.98 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Name" ""
-			(at 93.98 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "PN" ""
-			(at 93.98 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Arrow (EUROPE)" "RC0603FR-0747KL"
-			(at 93.98 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Arrow (ACNA)" "RC0603FR-0747KL"
+		(property "Arrow (ACNA)" ""
 			(at 93.98 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -24003,7 +23948,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "27K"
+		(property "Value" "24K"
 			(at 72.39 154.305 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24047,7 +23992,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-27.0KHRCT-ND"
+		(property "DigiKey" "311-24.0KHRCT-ND"
 			(at 71.12 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -24058,7 +24003,7 @@
 				)
 			)
 		)
-		(property "Mouser" "71-CRCW0603-27K-E3"
+		(property "Mouser" "603-RT0603FRE0724KL"
 			(at 71.12 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -24069,7 +24014,7 @@
 				)
 			)
 		)
-		(property "TME" "SMD0603-27K-1%"
+		(property "TME" "CRCW060324K0FKTABC"
 			(at 71.12 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -24080,7 +24025,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C49653099"
+		(property "LCSC" "C49653415"
 			(at 71.12 152.4 0)
 			(hide yes)
 			(show_name no)
