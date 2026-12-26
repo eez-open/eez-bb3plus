@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 10,
+  "id": "6409c9fe-95e7-480d-8454-08bf3fdd71ee",
+  "source": {
+    "kind": "kicad",
+    "path": "../../../KiCad/DIB2 test board/DIB2 test board.kicad_pro",
+    "variant": "Default",
+    "importedAt": "2026-12-26T13:41:07.049Z",
+    "kicadValues": {
+      "C1": {
+        "value": "100n",
+        "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
+        "pn:digikey": "1276-6717-1-ND",
+        "pn:mouser": "80-C0603C104M4R",
+        "pn:tme": "CL10B104KA8NNNC",
+        "pn:lcsc": "C14663",
+        "pn:arrow-europe": "CL10B104KA8NNNC",
+        "pn:arrow-acna": "CL10B104KA8NNNC"
+      },
+      "C2": {
+        "value": "100n",
+        "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
+        "pn:digikey": "1276-6717-1-ND",
+        "pn:mouser": "80-C0603C104M4R",
+        "pn:tme": "CL10B104KA8NNNC",
+        "pn:lcsc": "C14663",
+        "pn:arrow-europe": "CL10B104KA8NNNC",
+        "pn:arrow-acna": "CL10B104KA8NNNC"
+      },
+      "C3": {
+        "value": "100n",
+        "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
+        "pn:digikey": "1276-6717-1-ND",
+        "pn:mouser": "80-C0603C104M4R",
+        "pn:tme": "CL10B104KA8NNNC",
+        "pn:lcsc": "C14663",
+        "pn:arrow-europe": "CL10B104KA8NNNC",
+        "pn:arrow-acna": "CL10B104KA8NNNC"
+      },
+      "IC1": {
+        "value": "TLE75004EPDXUMA1",
+        "footprint": "PCM_EEZ_SMD:SOP65P600X115-15N",
+        "pn:digikey": "448-TLE75004EPDXUMA1CT-ND",
+        "pn:mouser": "726-TLE75004EPDXUMA1",
+        "pn:tme": "-",
+        "pn:lcsc": "C3232440",
+        "pn:arrow-europe": "",
+        "pn:arrow-acna": "TLE75004EPDXUMA1"
+      },
+      "IC2": {
+        "value": "P3T1750DPZ",
+        "footprint": "PCM_EEZ_SMD:SOT505-1_TSSOP8_NXP",
+        "pn:digikey": "568-P3T1750DPZCT-ND",
+        "pn:mouser": "771-P3T1750DPZ",
+        "pn:tme": "-",
+        "pn:lcsc": "C20234289",
+        "pn:arrow-europe": "",
+        "pn:arrow-acna": "P3T1750DPZ"
+      },
+      "LED1": {
+        "value": "LTST-C170KRKT",
+        "footprint": "PCM_EEZ_SMD:LED_LTST-C170KGKT_LTO-L",
+        "pn:digikey": "160-1415-1-ND",
+        "pn:mouser": "859-LTST-C170KRKT",
+        "pn:tme": "LTST-C170KRKT",
+        "pn:lcsc": "C94868",
+        "pn:arrow-europe": "LTST-C170KRKT",
+        "pn:arrow-acna": "LTST-C170KRKT"
+      },
+      "LED2": {
+        "value": "LTST-C170KRKT",
+        "footprint": "PCM_EEZ_SMD:LED_LTST-C170KGKT_LTO-L",
+        "pn:digikey": "160-1415-1-ND",
+        "pn:mouser": "859-LTST-C170KRKT",
+        "pn:tme": "LTST-C170KRKT",
+        "pn:lcsc": "C94868",
+        "pn:arrow-europe": "LTST-C170KRKT",
+        "pn:arrow-acna": "LTST-C170KRKT"
+      },
+      "LED3": {
+        "value": "LTST-C170KRKT",
+        "footprint": "PCM_EEZ_SMD:LED_LTST-C170KGKT_LTO-L",
+        "pn:digikey": "160-1415-1-ND",
+        "pn:mouser": "859-LTST-C170KRKT",
+        "pn:tme": "LTST-C170KRKT",
+        "pn:lcsc": "C94868",
+        "pn:arrow-europe": "LTST-C170KRKT",
+        "pn:arrow-acna": "LTST-C170KRKT"
+      },
+      "LED4": {
+        "value": "LTST-C170KRKT",
+        "footprint": "PCM_EEZ_SMD:LED_LTST-C170KGKT_LTO-L",
+        "pn:digikey": "160-1415-1-ND",
+        "pn:mouser": "859-LTST-C170KRKT",
+        "pn:tme": "LTST-C170KRKT",
+        "pn:lcsc": "C94868",
+        "pn:arrow-europe": "LTST-C170KRKT",
+        "pn:arrow-acna": "LTST-C170KRKT"
+      },
+      "LED5": {
+        "value": "LTST-C170KRKT",
+        "footprint": "PCM_EEZ_SMD:LED_LTST-C170KGKT_LTO-L",
+        "pn:digikey": "160-1415-1-ND",
+        "pn:mouser": "859-LTST-C170KRKT",
+        "pn:tme": "LTST-C170KRKT",
+        "pn:lcsc": "C94868",
+        "pn:arrow-europe": "LTST-C170KRKT",
+        "pn:arrow-acna": "LTST-C170KRKT"
+      },
+      "R1": {
+        "value": "1K",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "",
+        "pn:mouser": "",
+        "pn:tme": "CQ0603-1K-1%",
+        "pn:lcsc": "",
+        "pn:arrow-europe": "",
+        "pn:arrow-acna": ""
+      },
+      "R2": {
+        "value": "1K",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "",
+        "pn:mouser": "",
+        "pn:tme": "CQ0603-1K-1%",
+        "pn:lcsc": "",
+        "pn:arrow-europe": "",
+        "pn:arrow-acna": ""
+      },
+      "R3": {
+        "value": "1K",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "",
+        "pn:mouser": "",
+        "pn:tme": "CQ0603-1K-1%",
+        "pn:lcsc": "",
+        "pn:arrow-europe": "",
+        "pn:arrow-acna": ""
+      },
+      "R4": {
+        "value": "1K",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "",
+        "pn:mouser": "",
+        "pn:tme": "CQ0603-1K-1%",
+        "pn:lcsc": "",
+        "pn:arrow-europe": "",
+        "pn:arrow-acna": ""
+      },
+      "R5": {
+        "value": "1K",
+        "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+        "pn:digikey": "",
+        "pn:mouser": "",
+        "pn:tme": "CQ0603-1K-1%",
+        "pn:lcsc": "",
+        "pn:arrow-europe": "",
+        "pn:arrow-acna": ""
+      },
+      "X1": {
+        "value": "ZL263-20DG",
+        "footprint": "PCM_EEZ_connectors:SSW-110-02-T-D-RA",
+        "pn:digikey": "PPPC102LJBN-RC",
+        "pn:mouser": "710-613020243121",
+        "pn:tme": "ZL263-20DG",
+        "pn:lcsc": "C239361",
+        "pn:arrow-europe": "",
+        "pn:arrow-acna": ""
+      }
+    }
+  },
+  "suppliers": [
+    "digikey",
+    "mouser",
+    "tme",
+    "lcsc",
+    "arrow-europe",
+    "arrow-acna"
+  ],
+  "customColumns": [],
+  "manualSuppliers": [],
+  "rows": [
+    {
+      "id": "0788ca93-9704-444e-b120-28541d4d59cf",
+      "reference": "C1,C2,C3",
+      "value": "100n",
+      "qty": 3,
+      "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
+      "partNumbers": {
+        "digikey": "1276-6717-1-ND",
+        "mouser": "80-C0603C104M4R",
+        "tme": "CL10B104KA8NNNC",
+        "lcsc": "C14663",
+        "arrow-acna": "CL10B104KA8NNNC",
+        "arrow-europe": "CL10B104KA8NNNC"
+      },
+      "custom": {}
+    },
+    {
+      "id": "0999846c-f7a5-46de-94ba-7621b2d4c001",
+      "reference": "IC1",
+      "value": "TLE75004EPDXUMA1",
+      "qty": 1,
+      "footprint": "PCM_EEZ_SMD:SOP65P600X115-15N",
+      "partNumbers": {
+        "digikey": "448-TLE75004EPDXUMA1CT-ND",
+        "mouser": "726-TLE75004EPDXUMA1",
+        "tme": "-",
+        "lcsc": "C3232440",
+        "arrow-acna": "TLE75004EPDXUMA1"
+      },
+      "custom": {}
+    },
+    {
+      "id": "4ab8bdb5-0fed-4fef-bee4-594905dbaf30",
+      "reference": "IC2",
+      "value": "P3T1750DPZ",
+      "qty": 1,
+      "footprint": "PCM_EEZ_SMD:SOT505-1_TSSOP8_NXP",
+      "partNumbers": {
+        "digikey": "568-P3T1750DPZCT-ND",
+        "mouser": "771-P3T1750DPZ",
+        "tme": "-",
+        "lcsc": "C20234289",
+        "arrow-acna": "P3T1750DPZ"
+      },
+      "custom": {}
+    },
+    {
+      "id": "f543869e-24fd-401e-b628-9346b37e79b4",
+      "reference": "LED1,LED2,LED3,LED4,LED5",
+      "value": "LTST-C170KRKT",
+      "qty": 5,
+      "footprint": "PCM_EEZ_SMD:LED_LTST-C170KGKT_LTO-L",
+      "partNumbers": {
+        "digikey": "160-1415-1-ND",
+        "mouser": "859-LTST-C170KRKT",
+        "tme": "LTST-C170KRKT",
+        "lcsc": "C94868",
+        "arrow-europe": "LTST-C170KRKT",
+        "arrow-acna": "LTST-C170KRKT"
+      },
+      "custom": {}
+    },
+    {
+      "id": "fcb43ed7-7162-4f9e-bd89-ba1abd3f3558",
+      "reference": "R1,R2,R3,R4,R5",
+      "value": "1K",
+      "qty": 5,
+      "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
+      "partNumbers": {
+        "tme": "CQ0603-1K-1%"
+      },
+      "custom": {}
+    },
+    {
+      "id": "866142c9-451c-4e97-a8a5-00247ca3f097",
+      "reference": "X1",
+      "value": "ZL263-20DG",
+      "qty": 1,
+      "footprint": "PCM_EEZ_connectors:SSW-110-02-T-D-RA",
+      "partNumbers": {
+        "digikey": "PPPC102LJBN-RC",
+        "mouser": "710-613020243121",
+        "tme": "ZL263-20DG",
+        "lcsc": "C239361"
+      },
+      "custom": {}
+    }
+  ],
+  "buildQuantity": 1
+}

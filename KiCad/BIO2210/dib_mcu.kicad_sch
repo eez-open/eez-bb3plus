@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-12-01")
+		(date "2026-12-26")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -15788,7 +15788,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "1n"
 			(at 117.475 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15832,7 +15832,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1009-1-ND"
+		(property "DigiKey" ""
 			(at 116.84 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -15843,7 +15843,7 @@
 				)
 			)
 		)
-		(property "Mouser" "187-CL10B103KB8NNNC"
+		(property "Mouser" ""
 			(at 116.84 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -15854,7 +15854,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10B103KB8NNNC"
+		(property "TME" ""
 			(at 116.84 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -15865,29 +15865,7 @@
 				)
 			)
 		)
-		(property "Name" ""
-			(at 116.84 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "PN" ""
-			(at 116.84 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "LCSC" "C1588"
+		(property "LCSC" ""
 			(at 116.84 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -15898,7 +15876,7 @@
 				)
 			)
 		)
-		(property "Arrow (EUROPE)" "CL10B103KB8NNNC"
+		(property "Arrow (EUROPE)" ""
 			(at 116.84 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -15909,7 +15887,7 @@
 				)
 			)
 		)
-		(property "Arrow (ACNA)" "GRM033R61E103KA12D"
+		(property "Arrow (ACNA)" ""
 			(at 116.84 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -15917,17 +15895,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Label" ""
-			(at 116.84 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
 				)
 			)
 		)

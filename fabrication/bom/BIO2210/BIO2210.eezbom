@@ -56,27 +56,15 @@
         "pn:farnell": ""
       },
       "C2": {
-        "value": "10n",
+        "value": "1n",
         "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
         "custom:160022fb-d7e0-4ee8-9a2a-d909f8e9a871": "SMD",
-        "pn:digikey": "1276-1009-1-ND",
-        "pn:mouser": "187-CL10B103KB8NNNC",
-        "pn:tme": "CL10B103KB8NNNC",
-        "pn:lcsc": "C1588",
-        "pn:arrow-acna": "GRM033R61E103KA12D",
-        "pn:arrow-europe": "CL10B103KB8NNNC",
-        "pn:farnell": ""
-      },
-      "C10": {
-        "value": "10n",
-        "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
-        "custom:160022fb-d7e0-4ee8-9a2a-d909f8e9a871": "SMD",
-        "pn:digikey": "1276-1009-1-ND",
-        "pn:mouser": "187-CL10B103KB8NNNC",
-        "pn:tme": "CL10B103KB8NNNC",
-        "pn:lcsc": "C1588",
-        "pn:arrow-acna": "GRM033R61E103KA12D",
-        "pn:arrow-europe": "CL10B103KB8NNNC",
+        "pn:digikey": "",
+        "pn:mouser": "",
+        "pn:tme": "",
+        "pn:lcsc": "",
+        "pn:arrow-acna": "",
+        "pn:arrow-europe": "",
         "pn:farnell": ""
       },
       "C3": {
@@ -257,6 +245,18 @@
         "pn:lcsc": "C15849",
         "pn:arrow-acna": "CL10A105KB8NNNC",
         "pn:arrow-europe": "CL10A105KB8NNNC",
+        "pn:farnell": ""
+      },
+      "C10": {
+        "value": "10n",
+        "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
+        "custom:160022fb-d7e0-4ee8-9a2a-d909f8e9a871": "SMD",
+        "pn:digikey": "1276-1009-1-ND",
+        "pn:mouser": "187-CL10B103KB8NNNC",
+        "pn:tme": "CL10B103KB8NNNC",
+        "pn:lcsc": "C1588",
+        "pn:arrow-acna": "GRM033R61E103KA12D",
+        "pn:arrow-europe": "CL10B103KB8NNNC",
         "pn:farnell": ""
       },
       "C13": {
@@ -1148,15 +1148,15 @@
         "pn:farnell": ""
       },
       "R26": {
-        "value": "180R",
+        "value": "330R",
         "footprint": "PCM_EEZ_passives:R_1206_3216Metric",
         "custom:160022fb-d7e0-4ee8-9a2a-d909f8e9a871": "SMD",
-        "pn:digikey": "13-RC1206FR-13180RLCT-ND",
-        "pn:mouser": "603-RC1206FR-13180RL",
-        "pn:tme": "SMD1206-180R-1%",
-        "pn:lcsc": "C137380",
-        "pn:arrow-acna": "RC1206FR-13180RL",
-        "pn:arrow-europe": "RC1206FR-13180RL",
+        "pn:digikey": "",
+        "pn:mouser": "",
+        "pn:tme": "",
+        "pn:lcsc": "",
+        "pn:arrow-acna": "",
+        "pn:arrow-europe": "",
         "pn:farnell": ""
       },
       "R29": {
@@ -1701,18 +1701,11 @@
     },
     {
       "id": "31785b05-4583-4e2b-ac69-3edcb0762d58",
-      "reference": "C2,C10",
-      "value": "10n",
-      "qty": 2,
+      "reference": "C2",
+      "value": "1n",
+      "qty": 1,
       "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
-      "partNumbers": {
-        "digikey": "1276-1009-1-ND",
-        "mouser": "187-CL10B103KB8NNNC",
-        "tme": "CL10B103KB8NNNC",
-        "lcsc": "C1588",
-        "arrow-acna": "GRM033R61E103KA12D",
-        "arrow-europe": "CL10B103KB8NNNC"
-      },
+      "partNumbers": {},
       "custom": {
         "160022fb-d7e0-4ee8-9a2a-d909f8e9a871": "SMD"
       },
@@ -1750,6 +1743,25 @@
         "lcsc": "C15849",
         "arrow-acna": "CL10A105KB8NNNC",
         "arrow-europe": "CL10A105KB8NNNC"
+      },
+      "custom": {
+        "160022fb-d7e0-4ee8-9a2a-d909f8e9a871": "SMD"
+      },
+      "buyToBreak": true
+    },
+    {
+      "id": "44509b47-c130-46a0-835d-f62d095af9ad",
+      "reference": "C10",
+      "value": "10n",
+      "qty": 1,
+      "footprint": "PCM_EEZ_passives:C_0603_1608Metric",
+      "partNumbers": {
+        "digikey": "1276-1009-1-ND",
+        "mouser": "187-CL10B103KB8NNNC",
+        "tme": "CL10B103KB8NNNC",
+        "lcsc": "C1588",
+        "arrow-acna": "GRM033R61E103KA12D",
+        "arrow-europe": "CL10B103KB8NNNC"
       },
       "custom": {
         "160022fb-d7e0-4ee8-9a2a-d909f8e9a871": "SMD"
@@ -2269,9 +2281,21 @@
     },
     {
       "id": "71adaa8b-9d76-4c9d-bea7-e900466ca4e7",
-      "reference": "R26,R29,R30,R31,R63,R64",
+      "reference": "R26",
+      "value": "330R",
+      "qty": 1,
+      "footprint": "PCM_EEZ_passives:R_1206_3216Metric",
+      "partNumbers": {},
+      "custom": {
+        "160022fb-d7e0-4ee8-9a2a-d909f8e9a871": "SMD"
+      },
+      "buyToBreak": true
+    },
+    {
+      "id": "8bf2cdc7-d8ed-4900-a7c5-6bd96b7e23b4",
+      "reference": "R29,R30,R31,R63,R64",
       "value": "180R",
-      "qty": 6,
+      "qty": 5,
       "footprint": "PCM_EEZ_passives:R_1206_3216Metric",
       "partNumbers": {
         "digikey": "13-RC1206FR-13180RLCT-ND",
