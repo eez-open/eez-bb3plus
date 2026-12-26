@@ -3986,6 +3986,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "2 analog inputs 0-100V, 6 analog inputs 0-10V"
 		(exclude_from_sim no)
@@ -4054,6 +4169,12 @@
 		(uuid "1a408d60-f9de-460e-b826-c7738cda291e")
 	)
 	(junction
+		(at 27.94 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1d967f1f-ee4f-422a-a940-f0cc72b36bd2")
+	)
+	(junction
 		(at 157.48 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4084,6 +4205,12 @@
 		(uuid "3f0baf35-4cc1-4f23-b672-140bfaa893a2")
 	)
 	(junction
+		(at 40.64 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "42eed2d6-6202-4f64-b73b-c1f46b50556d")
+	)
+	(junction
 		(at 45.72 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4108,16 +4235,46 @@
 		(uuid "4f432fee-6009-4a43-b4d7-fbcad02709ae")
 	)
 	(junction
+		(at 193.04 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "552fc710-0b0e-4066-8438-6876afafb9bf")
+	)
+	(junction
 		(at 68.58 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5becca65-23c8-4910-b725-041a7646ebef")
 	)
 	(junction
+		(at 27.94 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6f882a76-fd65-4934-bf1b-0a7c9d505cdd")
+	)
+	(junction
+		(at 27.94 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7039f162-88d1-4abc-bb19-654ba59f70d3")
+	)
+	(junction
 		(at 175.26 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "70677f86-caa4-44a1-b21e-608496bfe13d")
+	)
+	(junction
+		(at 121.92 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "72a29964-0be8-4d28-801e-b330b6f4159e")
+	)
+	(junction
+		(at 40.64 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7edb532f-8842-4abf-93d5-cda32fff1930")
 	)
 	(junction
 		(at 220.98 149.86)
@@ -4144,6 +4301,12 @@
 		(uuid "8c7cdabb-0c04-47fa-8efe-ff358a9d037c")
 	)
 	(junction
+		(at 27.94 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8cc33ce1-1907-4301-bc1b-e9eafaa8e4c0")
+	)
+	(junction
 		(at 248.92 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4168,10 +4331,22 @@
 		(uuid "a0ced427-188b-4470-b8e1-6466e3f6d584")
 	)
 	(junction
+		(at 40.64 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a22e2884-afe6-4f8a-8fbe-953aae57d7be")
+	)
+	(junction
 		(at 175.26 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a3104454-afb9-424a-b9f1-c717732871d5")
+	)
+	(junction
+		(at 266.7 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a981a5dc-1dca-4b00-9719-616f9266e1a8")
 	)
 	(junction
 		(at 73.66 114.3)
@@ -4204,10 +4379,22 @@
 		(uuid "b5ffc1a7-9b7f-44ab-9869-937d3a45d7a3")
 	)
 	(junction
+		(at 27.94 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b9a44700-cd47-49d0-bc6f-f5aa1fd488cc")
+	)
+	(junction
 		(at 226.06 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c0415497-3596-46a3-8e69-a88a2ca34a21")
+	)
+	(junction
+		(at 40.64 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c20db7eb-d679-4d7e-845f-9b9fbeac00ba")
 	)
 	(junction
 		(at 93.98 147.32)
@@ -4220,6 +4407,24 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "deb1e13e-6d85-41f7-92b3-c779c0246d53")
+	)
+	(junction
+		(at 40.64 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e4ee5ae1-ee0e-4f87-866b-729c1b8c87ea")
+	)
+	(junction
+		(at 40.64 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6bc09d6-76b9-4d06-b1ac-8d295103ab79")
+	)
+	(junction
+		(at 27.94 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eb3679bc-8a46-4166-833e-babe223593c7")
 	)
 	(junction
 		(at 220.98 132.08)
@@ -4265,13 +4470,33 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 60.96) (xy 33.02 60.96)
+			(xy 30.48 109.22) (xy 27.94 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "004c7604-0e86-457d-9c26-62adeb423622")
+	)
+	(wire
+		(pts
+			(xy 22.86 60.96) (xy 30.48 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "00dbcb79-77f6-428d-9722-80882d6fa987")
+	)
+	(wire
+		(pts
+			(xy 27.94 55.88) (xy 27.94 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0113d5f7-8b1e-4a8d-94d2-9e56ee48627e")
 	)
 	(wire
 		(pts
@@ -4295,7 +4520,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 114.3) (xy 45.72 114.3)
+			(xy 40.64 114.3) (xy 45.72 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4312,6 +4537,16 @@
 			(type default)
 		)
 		(uuid "05ac36be-bbde-4b0d-bd9f-4592f4bac27d")
+	)
+	(wire
+		(pts
+			(xy 27.94 132.08) (xy 30.48 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05e42205-bd4e-4db6-91aa-ec420a1b3892")
 	)
 	(wire
 		(pts
@@ -4375,7 +4610,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 132.08) (xy 33.02 132.08)
+			(xy 22.86 132.08) (xy 27.94 132.08)
 		)
 		(stroke
 			(width 0)
@@ -4412,6 +4647,26 @@
 			(type default)
 		)
 		(uuid "12c5ed97-8add-4117-8f4d-dc961e74a93a")
+	)
+	(wire
+		(pts
+			(xy 38.1 127) (xy 40.64 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1529cb36-1e52-48b1-a0e5-4012b3c521aa")
+	)
+	(wire
+		(pts
+			(xy 27.94 114.3) (xy 30.48 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15f4a561-1dfd-4c9e-b2c8-8a3231d1ed98")
 	)
 	(wire
 		(pts
@@ -4475,6 +4730,16 @@
 	)
 	(wire
 		(pts
+			(xy 27.94 96.52) (xy 30.48 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "247571c2-b293-4f3f-a383-bd247caf542c")
+	)
+	(wire
+		(pts
 			(xy 243.84 86.36) (xy 243.84 83.82)
 		)
 		(stroke
@@ -4512,6 +4777,16 @@
 			(type default)
 		)
 		(uuid "2963e4b5-2370-4328-bb13-736fc865f8be")
+	)
+	(wire
+		(pts
+			(xy 38.1 55.88) (xy 40.64 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c1b10c9-ae58-4ff3-9d77-04aecff29fe5")
 	)
 	(wire
 		(pts
@@ -4595,6 +4870,16 @@
 	)
 	(wire
 		(pts
+			(xy 27.94 73.66) (xy 27.94 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b5f9345-950e-4895-8188-f27a9419336a")
+	)
+	(wire
+		(pts
 			(xy 157.48 109.22) (xy 152.4 109.22)
 		)
 		(stroke
@@ -4602,6 +4887,16 @@
 			(type solid)
 		)
 		(uuid "3bb72254-8213-4960-a1ed-d8c09d3f0621")
+	)
+	(wire
+		(pts
+			(xy 27.94 109.22) (xy 27.94 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d799ee7-b69e-4804-8061-16f5590eb93e")
 	)
 	(wire
 		(pts
@@ -4692,6 +4987,16 @@
 			(type solid)
 		)
 		(uuid "50df3532-b0b4-4aba-a2bf-d7fbbd8c57a7")
+	)
+	(wire
+		(pts
+			(xy 38.1 144.78) (xy 40.64 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52a2a093-2b5a-4344-9c7a-7dd5a2989542")
 	)
 	(wire
 		(pts
@@ -4795,6 +5100,36 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 55.88) (xy 27.94 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5df1547a-4337-4c41-804e-ea3842b40c4f")
+	)
+	(wire
+		(pts
+			(xy 27.94 149.86) (xy 30.48 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5eb4b9df-20ce-4e0e-9350-e508b4ffe5a9")
+	)
+	(wire
+		(pts
+			(xy 40.64 127) (xy 40.64 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fcc93f8-c78a-4219-a391-ca211d3bc3d8")
+	)
+	(wire
+		(pts
 			(xy 86.36 152.4) (xy 86.36 154.94)
 		)
 		(stroke
@@ -4802,6 +5137,16 @@
 			(type default)
 		)
 		(uuid "60c51be2-b227-4296-bd9b-1cd60e2d9f43")
+	)
+	(wire
+		(pts
+			(xy 30.48 127) (xy 27.94 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "663520e7-ad88-48d1-9292-ef44c374ae3d")
 	)
 	(wire
 		(pts
@@ -4865,6 +5210,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 137.16) (xy 124.46 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7141f9a0-160a-4264-a4af-86fc48dd5c59")
+	)
+	(wire
+		(pts
 			(xy 142.24 55.88) (xy 144.78 55.88)
 		)
 		(stroke
@@ -4895,6 +5250,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 73.66) (xy 27.94 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78fb979d-9f26-41a9-910d-d8b2fa68c569")
+	)
+	(wire
+		(pts
 			(xy 109.22 137.16) (xy 104.14 137.16)
 		)
 		(stroke
@@ -4905,7 +5270,17 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 149.86) (xy 33.02 149.86)
+			(xy 40.64 91.44) (xy 40.64 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ab6b2df-25c6-47b3-9127-b090b95dd5a6")
+	)
+	(wire
+		(pts
+			(xy 22.86 149.86) (xy 27.94 149.86)
 		)
 		(stroke
 			(width 0)
@@ -4925,6 +5300,16 @@
 	)
 	(wire
 		(pts
+			(xy 27.94 144.78) (xy 27.94 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d232179-8e9b-4afe-a5ed-36e6fddbdd22")
+	)
+	(wire
+		(pts
 			(xy 226.06 142.24) (xy 228.6 142.24)
 		)
 		(stroke
@@ -4935,7 +5320,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 114.3) (xy 33.02 114.3)
+			(xy 22.86 114.3) (xy 27.94 114.3)
 		)
 		(stroke
 			(width 0)
@@ -5025,7 +5410,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 149.86) (xy 45.72 149.86)
+			(xy 40.64 149.86) (xy 45.72 149.86)
 		)
 		(stroke
 			(width 0)
@@ -5073,6 +5458,16 @@
 			(type default)
 		)
 		(uuid "8a0bfd1a-f1fa-451c-8b8a-042841e9c63d")
+	)
+	(wire
+		(pts
+			(xy 30.48 91.44) (xy 27.94 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a7bac7e-e4a8-4172-ac95-f020b959ba0c")
 	)
 	(wire
 		(pts
@@ -5176,6 +5571,16 @@
 	)
 	(wire
 		(pts
+			(xy 269.24 132.08) (xy 266.7 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97973b6e-4fe1-4e38-8186-f7a24aa22749")
+	)
+	(wire
+		(pts
 			(xy 152.4 142.24) (xy 154.94 142.24)
 		)
 		(stroke
@@ -5196,6 +5601,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 132.08) (xy 193.04 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98c74f86-1720-49a2-b24f-c3d85acb1ccc")
+	)
+	(wire
+		(pts
 			(xy 86.36 137.16) (xy 86.36 142.24)
 		)
 		(stroke
@@ -5206,7 +5621,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 132.08) (xy 45.72 132.08)
+			(xy 40.64 132.08) (xy 45.72 132.08)
 		)
 		(stroke
 			(width 0)
@@ -5223,6 +5638,16 @@
 			(type default)
 		)
 		(uuid "9b050dd9-d365-4f3c-85d7-907d83f5c049")
+	)
+	(wire
+		(pts
+			(xy 30.48 144.78) (xy 27.94 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b1b6a77-a6b6-4758-826e-c38fae864654")
 	)
 	(wire
 		(pts
@@ -5266,6 +5691,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 73.66) (xy 40.64 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6a5741e-6817-437b-9e8e-d19f76021998")
+	)
+	(wire
+		(pts
 			(xy 58.42 96.52) (xy 58.42 132.08)
 		)
 		(stroke
@@ -5283,6 +5718,16 @@
 			(type solid)
 		)
 		(uuid "ad333e61-31b9-4603-b00c-c9d7907e18e3")
+	)
+	(wire
+		(pts
+			(xy 27.94 91.44) (xy 27.94 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae38501d-4d9a-4669-971f-12a7b1056044")
 	)
 	(wire
 		(pts
@@ -5438,7 +5883,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 96.52) (xy 33.02 96.52)
+			(xy 22.86 96.52) (xy 27.94 96.52)
 		)
 		(stroke
 			(width 0)
@@ -5448,7 +5893,27 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 78.74) (xy 45.72 78.74)
+			(xy 38.1 73.66) (xy 40.64 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7558303-c09e-4918-ae27-a48a198dad1e")
+	)
+	(wire
+		(pts
+			(xy 38.1 91.44) (xy 40.64 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c95e7375-fac8-41f8-80a6-acb38e3b6610")
+	)
+	(wire
+		(pts
+			(xy 40.64 78.74) (xy 45.72 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5509,7 +5974,17 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 78.74) (xy 33.02 78.74)
+			(xy 40.64 55.88) (xy 40.64 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0508661-05f7-498a-bd20-cd9510f39f1b")
+	)
+	(wire
+		(pts
+			(xy 22.86 78.74) (xy 27.94 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5526,6 +6001,16 @@
 			(type solid)
 		)
 		(uuid "d170a2ec-5991-40a1-95cc-ee4493da8e3f")
+	)
+	(wire
+		(pts
+			(xy 40.64 144.78) (xy 40.64 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d457a665-5274-439f-a1b9-9b14821d3807")
 	)
 	(wire
 		(pts
@@ -5579,6 +6064,16 @@
 	)
 	(wire
 		(pts
+			(xy 27.94 127) (xy 27.94 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d71e5d9a-9705-44ab-ad13-916903ce6c46")
+	)
+	(wire
+		(pts
 			(xy 147.32 149.86) (xy 154.94 149.86)
 		)
 		(stroke
@@ -5609,7 +6104,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 60.96) (xy 45.72 60.96)
+			(xy 40.64 60.96) (xy 45.72 60.96)
 		)
 		(stroke
 			(width 0)
@@ -5619,7 +6114,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 96.52) (xy 45.72 96.52)
+			(xy 40.64 96.52) (xy 45.72 96.52)
 		)
 		(stroke
 			(width 0)
@@ -5679,6 +6174,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 109.22) (xy 40.64 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4208a54-8421-4f6d-b1cd-945bb095f4cf")
+	)
+	(wire
+		(pts
 			(xy 259.08 38.1) (xy 259.08 50.8)
 		)
 		(stroke
@@ -5719,6 +6224,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 109.22) (xy 40.64 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f91003a9-5060-45d1-a8c5-68f7c41a3ee1")
+	)
+	(wire
+		(pts
 			(xy 139.7 78.74) (xy 142.24 78.74)
 		)
 		(stroke
@@ -5736,6 +6251,16 @@
 			(type solid)
 		)
 		(uuid "fdb32cf2-30eb-42e2-bf35-de52331599ae")
+	)
+	(wire
+		(pts
+			(xy 27.94 78.74) (xy 30.48 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe5f511c-47e9-412f-979a-fce425011598")
 	)
 	(wire
 		(pts
@@ -6563,7 +7088,7 @@
 	(symbol
 		(lib_name "R-EU_1")
 		(lib_id "PCM_EEZ_passives:R-EU")
-		(at 38.1 60.96 90)
+		(at 35.56 60.96 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -6573,8 +7098,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "128179d8-ae57-4529-b0e9-0d68fe26a23f")
-		(property "Reference" "R40"
-			(at 38.1 59.69 90)
+		(property "Reference" "R38"
+			(at 35.56 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6585,7 +7110,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 38.1 62.23 90)
+			(at 35.56 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6595,8 +7120,8 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "PCM_EEZ_passives:R_1206_3216Metric"
-			(at 38.1 60.96 90)
+		(property "Footprint" "PCM_EEZ_passives:R_0805_2012Metric"
+			(at 35.56 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6607,7 +7132,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 60.96 90)
+			(at 35.56 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6618,7 +7143,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 38.1 60.96 90)
+			(at 35.56 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6628,8 +7153,8 @@
 				)
 			)
 		)
-		(property "DigiKey" "RMCF1206FT1M00CT-ND"
-			(at 38.1 60.96 0)
+		(property "DigiKey" "13-RC0805FR-101MLCT-ND"
+			(at 35.56 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6639,8 +7164,8 @@
 				)
 			)
 		)
-		(property "Mouser" "708-RMCF1206FG1M00"
-			(at 38.1 60.96 0)
+		(property "Mouser" "603-RC0805FR-101ML"
+			(at 35.56 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6650,8 +7175,8 @@
 				)
 			)
 		)
-		(property "TME" "CRCW12061M00FKTABC"
-			(at 38.1 60.96 0)
+		(property "TME" "HP05-1M1%"
+			(at 35.56 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6661,8 +7186,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C164028"
-			(at 38.1 60.96 90)
+		(property "LCSC" "C163968"
+			(at 35.56 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6672,8 +7197,8 @@
 				)
 			)
 		)
-		(property "Arrow (EUROPE)" "RMCF1206FG1M00"
-			(at 38.1 60.96 90)
+		(property "Arrow (EUROPE)" ""
+			(at 35.56 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6683,8 +7208,8 @@
 				)
 			)
 		)
-		(property "Arrow (ACNA)" "RMCF1206FG1M00"
-			(at 38.1 60.96 90)
+		(property "Arrow (ACNA)" ""
+			(at 35.56 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6695,7 +7220,7 @@
 			)
 		)
 		(property "Label" ""
-			(at 38.1 60.96 90)
+			(at 35.56 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6714,7 +7239,7 @@
 		(instances
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
-					(reference "R40")
+					(reference "R38")
 					(unit 1)
 				)
 			)
@@ -6967,7 +7492,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a8eba40-b55b-4aa7-a61f-206f2f5bf771")
-		(property "Reference" "C22"
+		(property "Reference" "C28"
 			(at 151.765 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7130,7 +7655,7 @@
 		(instances
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
-					(reference "C22")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -7614,7 +8139,7 @@
 	)
 	(symbol
 		(lib_id "PCM_EEZ_symbols:+12V")
-		(at 269.24 132.08 270)
+		(at 271.78 132.08 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7624,7 +8149,7 @@
 		(dnp no)
 		(uuid "25c8e0e2-677f-4490-9078-6448ebdcf64b")
 		(property "Reference" "#+12V_FUSED02"
-			(at 269.24 132.08 0)
+			(at 271.78 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7635,7 +8160,7 @@
 			)
 		)
 		(property "Value" "+12V_FUSED"
-			(at 269.875 132.08 90)
+			(at 272.415 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7646,7 +8171,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 269.24 132.08 0)
+			(at 271.78 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7657,7 +8182,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 269.24 132.08 0)
+			(at 271.78 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7668,7 +8193,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 269.24 132.08 0)
+			(at 271.78 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7679,7 +8204,7 @@
 			)
 		)
 		(property "DigiKey" ""
-			(at 269.24 132.08 0)
+			(at 271.78 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7690,7 +8215,7 @@
 			)
 		)
 		(property "Mouser" ""
-			(at 269.24 132.08 0)
+			(at 271.78 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7701,7 +8226,7 @@
 			)
 		)
 		(property "TME" ""
-			(at 269.24 132.08 0)
+			(at 271.78 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7712,7 +8237,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 269.24 132.08 0)
+			(at 271.78 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7816,7 +8341,7 @@
 	(symbol
 		(lib_name "R-EU_1")
 		(lib_id "PCM_EEZ_passives:R-EU")
-		(at 38.1 114.3 90)
+		(at 35.56 114.3 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7826,8 +8351,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a5716a7-1330-4b4d-badb-b670fce04353")
-		(property "Reference" "R43"
-			(at 38.1 113.03 90)
+		(property "Reference" "R41"
+			(at 35.56 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7838,7 +8363,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 38.1 115.57 90)
+			(at 35.56 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7848,8 +8373,8 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "PCM_EEZ_passives:R_1206_3216Metric"
-			(at 38.1 114.3 90)
+		(property "Footprint" "PCM_EEZ_passives:R_0805_2012Metric"
+			(at 35.56 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7860,7 +8385,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 114.3 90)
+			(at 35.56 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7871,7 +8396,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 38.1 114.3 90)
+			(at 35.56 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7881,8 +8406,8 @@
 				)
 			)
 		)
-		(property "DigiKey" "RMCF1206FT1M00CT-ND"
-			(at 38.1 114.3 0)
+		(property "DigiKey" "13-RC0805FR-101MLCT-ND"
+			(at 35.56 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7892,8 +8417,8 @@
 				)
 			)
 		)
-		(property "Mouser" "708-RMCF1206FG1M00"
-			(at 38.1 114.3 0)
+		(property "Mouser" "603-RC0805FR-101ML"
+			(at 35.56 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7903,8 +8428,8 @@
 				)
 			)
 		)
-		(property "TME" "CRCW12061M00FKTABC"
-			(at 38.1 114.3 0)
+		(property "TME" "HP05-1M1%"
+			(at 35.56 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7914,8 +8439,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C164028"
-			(at 38.1 114.3 90)
+		(property "LCSC" "C163968"
+			(at 35.56 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7925,8 +8450,8 @@
 				)
 			)
 		)
-		(property "Arrow (EUROPE)" "RMCF1206FG1M00"
-			(at 38.1 114.3 90)
+		(property "Arrow (EUROPE)" ""
+			(at 35.56 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7936,8 +8461,8 @@
 				)
 			)
 		)
-		(property "Arrow (ACNA)" "RMCF1206FG1M00"
-			(at 38.1 114.3 90)
+		(property "Arrow (ACNA)" ""
+			(at 35.56 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7948,7 +8473,7 @@
 			)
 		)
 		(property "Label" ""
-			(at 38.1 114.3 90)
+			(at 35.56 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7967,7 +8492,7 @@
 		(instances
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
-					(reference "R43")
+					(reference "R41")
 					(unit 1)
 				)
 			)
@@ -8046,6 +8571,154 @@
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
 					(reference "#GND010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_EEZ_passives:C-EU")
+		(at 35.56 55.88 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "38657721-7aea-4e3f-a12a-ff0c753b84c8")
+		(property "Reference" "C21"
+			(at 33.401 53.721 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "7p5 (C0G)"
+			(at 33.401 56.261 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "PCM_EEZ_passives:C_0603_1608Metric"
+			(at 38.1 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey" "13-CC0603BRNPO9BN7R5CT-ND"
+			(at 35.56 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Mouser" "81-GCM1885C2A7R5BA6D"
+			(at 35.56 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "TME" "GRM0335C1H7R5BA01D"
+			(at 35.56 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "LCSC" "C519116"
+			(at 35.56 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Arrow (EUROPE)" ""
+			(at 38.1 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow (ACNA)" ""
+			(at 38.1 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f62b499-24de-4a0f-bf45-59f38a0507a3")
+		)
+		(pin "2"
+			(uuid "c8dc2079-3278-4d4b-b548-1184ecfdac4a")
+		)
+		(instances
+			(project "BIO2210"
+				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -8583,7 +9256,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3c1a39a3-08b6-4ce5-be14-40065644a8a1")
-		(property "Reference" "C24"
+		(property "Reference" "C30"
 			(at 216.281 71.501 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8724,7 +9397,7 @@
 		(instances
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
-					(reference "C24")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -8892,7 +9565,7 @@
 	)
 	(symbol
 		(lib_id "PCM_EEZ_symbols:+3V3")
-		(at 124.46 137.16 270)
+		(at 127 137.16 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8902,7 +9575,7 @@
 		(dnp no)
 		(uuid "40ebacfd-09bb-426c-9af3-64771287e687")
 		(property "Reference" "#+3V3_FUSED02"
-			(at 124.46 137.16 0)
+			(at 127 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8913,7 +9586,7 @@
 			)
 		)
 		(property "Value" "+3V3_FUSED"
-			(at 125.095 137.16 90)
+			(at 127.635 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8924,7 +9597,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 137.16 0)
+			(at 127 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8935,7 +9608,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 137.16 0)
+			(at 127 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8946,7 +9619,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 124.46 137.16 0)
+			(at 127 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8957,7 +9630,7 @@
 			)
 		)
 		(property "DigiKey" ""
-			(at 124.46 137.16 0)
+			(at 127 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8968,7 +9641,7 @@
 			)
 		)
 		(property "Mouser" ""
-			(at 124.46 137.16 0)
+			(at 127 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8979,7 +9652,7 @@
 			)
 		)
 		(property "TME" ""
-			(at 124.46 137.16 0)
+			(at 127 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8990,7 +9663,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 124.46 137.16 0)
+			(at 127 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10115,7 +10788,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a4e7d9a-edad-46ff-81e0-c08444e6b277")
-		(property "Reference" "R38"
+		(property "Reference" "R44"
 			(at 38.1 24.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10256,7 +10929,155 @@
 		(instances
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
-					(reference "R38")
+					(reference "R44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_EEZ_passives:C-EU")
+		(at 35.56 73.66 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5b0bb92e-2af3-4f82-a82f-3dadfb814619")
+		(property "Reference" "C22"
+			(at 33.401 71.501 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "7p5 (C0G)"
+			(at 33.401 74.041 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "PCM_EEZ_passives:C_0603_1608Metric"
+			(at 38.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey" "13-CC0603BRNPO9BN7R5CT-ND"
+			(at 35.56 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Mouser" "81-GCM1885C2A7R5BA6D"
+			(at 35.56 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "TME" "GRM0335C1H7R5BA01D"
+			(at 35.56 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "LCSC" "C519116"
+			(at 35.56 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Arrow (EUROPE)" ""
+			(at 38.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow (ACNA)" ""
+			(at 38.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "864fe22d-248d-42cb-bcc8-1f9950983347")
+		)
+		(pin "2"
+			(uuid "5f082c58-4691-4648-9076-3db2dfd32896")
+		)
+		(instances
+			(project "BIO2210"
+				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -10273,7 +11094,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5db801d3-f0a5-4c84-94dd-f131fbf8beb3")
-		(property "Reference" "C21"
+		(property "Reference" "C27"
 			(at 67.945 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10436,7 +11257,7 @@
 		(instances
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
-					(reference "C21")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -10445,7 +11266,7 @@
 	(symbol
 		(lib_name "R-EU_1")
 		(lib_id "PCM_EEZ_passives:R-EU")
-		(at 38.1 78.74 90)
+		(at 35.56 78.74 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -10455,8 +11276,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e6241c6-5747-4a89-9dfe-69512fb76bfa")
-		(property "Reference" "R41"
-			(at 38.1 77.47 90)
+		(property "Reference" "R39"
+			(at 35.56 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10467,7 +11288,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 38.1 80.01 90)
+			(at 35.56 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10477,8 +11298,8 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "PCM_EEZ_passives:R_1206_3216Metric"
-			(at 38.1 78.74 90)
+		(property "Footprint" "PCM_EEZ_passives:R_0805_2012Metric"
+			(at 35.56 78.74 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10489,7 +11310,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 78.74 90)
+			(at 35.56 78.74 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10500,7 +11321,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 38.1 78.74 90)
+			(at 35.56 78.74 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10510,8 +11331,8 @@
 				)
 			)
 		)
-		(property "DigiKey" "RMCF1206FT1M00CT-ND"
-			(at 38.1 78.74 0)
+		(property "DigiKey" "13-RC0805FR-101MLCT-ND"
+			(at 35.56 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10521,8 +11342,8 @@
 				)
 			)
 		)
-		(property "Mouser" "708-RMCF1206FG1M00"
-			(at 38.1 78.74 0)
+		(property "Mouser" "603-RC0805FR-101ML"
+			(at 35.56 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10532,8 +11353,8 @@
 				)
 			)
 		)
-		(property "TME" "CRCW12061M00FKTABC"
-			(at 38.1 78.74 0)
+		(property "TME" "HP05-1M1%"
+			(at 35.56 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10543,8 +11364,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C164028"
-			(at 38.1 78.74 90)
+		(property "LCSC" "C163968"
+			(at 35.56 78.74 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10554,8 +11375,8 @@
 				)
 			)
 		)
-		(property "Arrow (EUROPE)" "RMCF1206FG1M00"
-			(at 38.1 78.74 90)
+		(property "Arrow (EUROPE)" ""
+			(at 35.56 78.74 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10565,8 +11386,8 @@
 				)
 			)
 		)
-		(property "Arrow (ACNA)" "RMCF1206FG1M00"
-			(at 38.1 78.74 90)
+		(property "Arrow (ACNA)" ""
+			(at 35.56 78.74 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10577,7 +11398,7 @@
 			)
 		)
 		(property "Label" ""
-			(at 38.1 78.74 90)
+			(at 35.56 78.74 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10596,7 +11417,7 @@
 		(instances
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
-					(reference "R41")
+					(reference "R39")
 					(unit 1)
 				)
 			)
@@ -11366,6 +12187,154 @@
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
 					(reference "#SUPPLY043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_EEZ_passives:C-EU")
+		(at 35.56 109.22 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7419dba6-b963-48ca-a064-2db489b31929")
+		(property "Reference" "C24"
+			(at 33.401 107.061 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "7p5 (C0G)"
+			(at 33.401 109.601 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "PCM_EEZ_passives:C_0603_1608Metric"
+			(at 38.1 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey" "13-CC0603BRNPO9BN7R5CT-ND"
+			(at 35.56 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Mouser" "81-GCM1885C2A7R5BA6D"
+			(at 35.56 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "TME" "GRM0335C1H7R5BA01D"
+			(at 35.56 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "LCSC" "C519116"
+			(at 35.56 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Arrow (EUROPE)" ""
+			(at 38.1 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow (ACNA)" ""
+			(at 38.1 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d4d4a71d-dc18-4a5b-88db-ec7538ea0c54")
+		)
+		(pin "2"
+			(uuid "6f596508-fa63-4aa7-9c75-d6d1c7f3d9bf")
+		)
+		(instances
+			(project "BIO2210"
+				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -12370,7 +13339,7 @@
 	(symbol
 		(lib_name "R-EU_1")
 		(lib_id "PCM_EEZ_passives:R-EU")
-		(at 38.1 96.52 90)
+		(at 35.56 96.52 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -12380,8 +13349,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "90f4f345-b1db-4deb-8505-d06770d0513a")
-		(property "Reference" "R42"
-			(at 38.1 95.25 90)
+		(property "Reference" "R40"
+			(at 35.56 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12392,7 +13361,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 38.1 97.79 90)
+			(at 35.56 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12402,8 +13371,8 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "PCM_EEZ_passives:R_1206_3216Metric"
-			(at 38.1 96.52 90)
+		(property "Footprint" "PCM_EEZ_passives:R_0805_2012Metric"
+			(at 35.56 96.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12414,7 +13383,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 96.52 90)
+			(at 35.56 96.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12425,7 +13394,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 38.1 96.52 90)
+			(at 35.56 96.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12435,8 +13404,8 @@
 				)
 			)
 		)
-		(property "DigiKey" "RMCF1206FT1M00CT-ND"
-			(at 38.1 96.52 0)
+		(property "DigiKey" "13-RC0805FR-101MLCT-ND"
+			(at 35.56 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12446,8 +13415,8 @@
 				)
 			)
 		)
-		(property "Mouser" "708-RMCF1206FG1M00"
-			(at 38.1 96.52 0)
+		(property "Mouser" "603-RC0805FR-101ML"
+			(at 35.56 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12457,8 +13426,8 @@
 				)
 			)
 		)
-		(property "TME" "CRCW12061M00FKTABC"
-			(at 38.1 96.52 0)
+		(property "TME" "HP05-1M1%"
+			(at 35.56 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12468,8 +13437,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C164028"
-			(at 38.1 96.52 90)
+		(property "LCSC" "C163968"
+			(at 35.56 96.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12479,8 +13448,8 @@
 				)
 			)
 		)
-		(property "Arrow (EUROPE)" "RMCF1206FG1M00"
-			(at 38.1 96.52 90)
+		(property "Arrow (EUROPE)" ""
+			(at 35.56 96.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12490,8 +13459,8 @@
 				)
 			)
 		)
-		(property "Arrow (ACNA)" "RMCF1206FG1M00"
-			(at 38.1 96.52 90)
+		(property "Arrow (ACNA)" ""
+			(at 35.56 96.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12502,7 +13471,7 @@
 			)
 		)
 		(property "Label" ""
-			(at 38.1 96.52 90)
+			(at 35.56 96.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12521,7 +13490,7 @@
 		(instances
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
-					(reference "R42")
+					(reference "R40")
 					(unit 1)
 				)
 			)
@@ -12838,6 +13807,85 @@
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
 					(reference "#+12V03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 121.92 137.16 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94fb9c9e-6067-478f-a546-7fbb8649537c")
+		(property "Reference" "#FLG09"
+			(at 121.92 135.255 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 121.92 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 121.92 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5dba039e-7afd-4e1b-a6d6-80f182ecc85b")
+		)
+		(instances
+			(project "BIO2210"
+				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
+					(reference "#FLG09")
 					(unit 1)
 				)
 			)
@@ -13560,7 +14608,7 @@
 	(symbol
 		(lib_name "R-EU_1")
 		(lib_id "PCM_EEZ_passives:R-EU")
-		(at 38.1 149.86 90)
+		(at 35.56 149.86 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -13570,8 +14618,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b34efb58-9e4c-4933-8d58-17dfe076ed8c")
-		(property "Reference" "R45"
-			(at 38.1 148.59 90)
+		(property "Reference" "R43"
+			(at 35.56 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13582,7 +14630,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 38.1 151.13 90)
+			(at 35.56 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13592,8 +14640,8 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "PCM_EEZ_passives:R_1206_3216Metric"
-			(at 38.1 149.86 90)
+		(property "Footprint" "PCM_EEZ_passives:R_0805_2012Metric"
+			(at 35.56 149.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13604,7 +14652,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 149.86 90)
+			(at 35.56 149.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13615,7 +14663,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 38.1 149.86 90)
+			(at 35.56 149.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13625,8 +14673,8 @@
 				)
 			)
 		)
-		(property "DigiKey" "RMCF1206FT1M00CT-ND"
-			(at 38.1 149.86 0)
+		(property "DigiKey" "13-RC0805FR-101MLCT-ND"
+			(at 35.56 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13636,8 +14684,8 @@
 				)
 			)
 		)
-		(property "Mouser" "708-RMCF1206FG1M00"
-			(at 38.1 149.86 0)
+		(property "Mouser" "603-RC0805FR-101ML"
+			(at 35.56 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13647,8 +14695,8 @@
 				)
 			)
 		)
-		(property "TME" "CRCW12061M00FKTABC"
-			(at 38.1 149.86 0)
+		(property "TME" "HP05-1M1%"
+			(at 35.56 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13658,8 +14706,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C164028"
-			(at 38.1 149.86 90)
+		(property "LCSC" "C163968"
+			(at 35.56 149.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13669,8 +14717,8 @@
 				)
 			)
 		)
-		(property "Arrow (EUROPE)" "RMCF1206FG1M00"
-			(at 38.1 149.86 90)
+		(property "Arrow (EUROPE)" ""
+			(at 35.56 149.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13680,8 +14728,8 @@
 				)
 			)
 		)
-		(property "Arrow (ACNA)" "RMCF1206FG1M00"
-			(at 38.1 149.86 90)
+		(property "Arrow (ACNA)" ""
+			(at 35.56 149.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13692,7 +14740,7 @@
 			)
 		)
 		(property "Label" ""
-			(at 38.1 149.86 90)
+			(at 35.56 149.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13711,7 +14759,7 @@
 		(instances
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
-					(reference "R45")
+					(reference "R43")
 					(unit 1)
 				)
 			)
@@ -14350,6 +15398,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 193.04 132.08 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bdb97f01-451d-4a40-9361-5d1d9f4b6517")
+		(property "Reference" "#FLG010"
+			(at 193.04 130.175 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 193.04 128.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 193.04 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0b2c5e10-7477-43b5-aa89-c8f1933d9ce4")
+		)
+		(instances
+			(project "BIO2210"
+				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
+					(reference "#FLG010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_EEZ_passives:C-EU")
 		(at 218.44 40.64 270)
 		(mirror x)
@@ -14361,7 +15488,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c39527d8-ceb2-4cdd-a8a0-03dbfbcc7df0")
-		(property "Reference" "C23"
+		(property "Reference" "C29"
 			(at 216.281 38.481 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14502,7 +15629,7 @@
 		(instances
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
-					(reference "C23")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -14861,7 +15988,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cb6b646f-869f-43e7-8bea-d2ad68b74b16")
-		(property "Reference" "R39"
+		(property "Reference" "R45"
 			(at 38.1 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15002,7 +16129,7 @@
 		(instances
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
-					(reference "R39")
+					(reference "R45")
 					(unit 1)
 				)
 			)
@@ -15407,8 +16534,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_EEZ_symbols:+5V")
-		(at 195.58 132.08 270)
+		(lib_id "PCM_EEZ_passives:C-EU")
+		(at 35.56 127 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -15417,31 +16544,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d4f95ecf-12ed-4f2f-840c-3ba973ab782b")
-		(property "Reference" "#+5VFUSED02"
-			(at 195.58 132.08 0)
-			(hide yes)
+		(uuid "d460402b-550d-46fe-8e13-d234573e7e67")
+		(property "Reference" "C25"
+			(at 33.401 124.841 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right bottom)
 			)
 		)
-		(property "Value" "+5V_FUSED"
-			(at 196.215 132.08 90)
+		(property "Value" "7p5 (C0G)"
+			(at 33.401 127.381 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right bottom)
 			)
 		)
-		(property "Footprint" ""
-			(at 195.58 132.08 0)
+		(property "Footprint" "PCM_EEZ_passives:C_0603_1608Metric"
+			(at 38.1 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15452,7 +16579,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 132.08 0)
+			(at 38.1 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15463,7 +16590,155 @@
 			)
 		)
 		(property "Description" ""
-			(at 195.58 132.08 0)
+			(at 35.56 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey" "13-CC0603BRNPO9BN7R5CT-ND"
+			(at 35.56 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Mouser" "81-GCM1885C2A7R5BA6D"
+			(at 35.56 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "TME" "GRM0335C1H7R5BA01D"
+			(at 35.56 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "LCSC" "C519116"
+			(at 35.56 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Arrow (EUROPE)" ""
+			(at 38.1 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow (ACNA)" ""
+			(at 38.1 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b4b17042-3fb5-4a1d-b16d-6f9ef75fbba3")
+		)
+		(pin "2"
+			(uuid "391fd4fe-0358-4599-9d36-056cd0071a7c")
+		)
+		(instances
+			(project "BIO2210"
+				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
+					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_EEZ_symbols:+5V")
+		(at 198.12 132.08 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d4f95ecf-12ed-4f2f-840c-3ba973ab782b")
+		(property "Reference" "#+5VFUSED02"
+			(at 198.12 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V_FUSED"
+			(at 198.755 132.08 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 198.12 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15474,7 +16749,7 @@
 			)
 		)
 		(property "DigiKey" ""
-			(at 195.58 132.08 0)
+			(at 198.12 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15485,7 +16760,7 @@
 			)
 		)
 		(property "Mouser" ""
-			(at 195.58 132.08 0)
+			(at 198.12 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15496,7 +16771,7 @@
 			)
 		)
 		(property "TME" ""
-			(at 195.58 132.08 0)
+			(at 198.12 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15507,7 +16782,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 195.58 132.08 0)
+			(at 198.12 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16017,6 +17292,154 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_EEZ_passives:C-EU")
+		(at 35.56 144.78 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dfa3852a-08d2-4de2-9808-cadd331b44b5")
+		(property "Reference" "C26"
+			(at 33.401 142.621 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "7p5 (C0G)"
+			(at 33.401 145.161 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "PCM_EEZ_passives:C_0603_1608Metric"
+			(at 38.1 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey" "13-CC0603BRNPO9BN7R5CT-ND"
+			(at 35.56 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Mouser" "81-GCM1885C2A7R5BA6D"
+			(at 35.56 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "TME" "GRM0335C1H7R5BA01D"
+			(at 35.56 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "LCSC" "C519116"
+			(at 35.56 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Arrow (EUROPE)" ""
+			(at 38.1 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow (ACNA)" ""
+			(at 38.1 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "88cf543d-ca8d-488f-9019-1e23cf5058e6")
+		)
+		(pin "2"
+			(uuid "38f4dc88-91bc-489b-aedf-5734abbf8e4b")
+		)
+		(instances
+			(project "BIO2210"
+				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
+					(reference "C26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_EEZ_symbols:GND")
 		(at 220.98 162.56 0)
 		(unit 1)
@@ -16089,6 +17512,154 @@
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
 					(reference "#GND015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_EEZ_passives:C-EU")
+		(at 35.56 91.44 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e0fdd395-051d-4c1c-a807-f6154c0a6595")
+		(property "Reference" "C23"
+			(at 33.401 89.281 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "7p5 (C0G)"
+			(at 33.401 91.821 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "PCM_EEZ_passives:C_0603_1608Metric"
+			(at 38.1 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey" "13-CC0603BRNPO9BN7R5CT-ND"
+			(at 35.56 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Mouser" "81-GCM1885C2A7R5BA6D"
+			(at 35.56 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "TME" "GRM0335C1H7R5BA01D"
+			(at 35.56 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "LCSC" "C519116"
+			(at 35.56 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Arrow (EUROPE)" ""
+			(at 38.1 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow (ACNA)" ""
+			(at 38.1 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a33115f6-d442-40f6-92c5-2c61604f82b8")
+		)
+		(pin "2"
+			(uuid "68358b10-2447-4f30-bbdf-14b78d4e2ef9")
+		)
+		(instances
+			(project "BIO2210"
+				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -16819,7 +18390,7 @@
 	(symbol
 		(lib_name "R-EU_1")
 		(lib_id "PCM_EEZ_passives:R-EU")
-		(at 38.1 132.08 90)
+		(at 35.56 132.08 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -16829,8 +18400,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f192d01f-2438-4eb0-bca3-0fa49767f390")
-		(property "Reference" "R44"
-			(at 38.1 130.81 90)
+		(property "Reference" "R42"
+			(at 35.56 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16841,7 +18412,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 38.1 133.35 90)
+			(at 35.56 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16851,8 +18422,8 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "PCM_EEZ_passives:R_1206_3216Metric"
-			(at 38.1 132.08 90)
+		(property "Footprint" "PCM_EEZ_passives:R_0805_2012Metric"
+			(at 35.56 132.08 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16863,7 +18434,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 132.08 90)
+			(at 35.56 132.08 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16874,7 +18445,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 38.1 132.08 90)
+			(at 35.56 132.08 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16884,8 +18455,8 @@
 				)
 			)
 		)
-		(property "DigiKey" "RMCF1206FT1M00CT-ND"
-			(at 38.1 132.08 0)
+		(property "DigiKey" "13-RC0805FR-101MLCT-ND"
+			(at 35.56 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16895,8 +18466,8 @@
 				)
 			)
 		)
-		(property "Mouser" "708-RMCF1206FG1M00"
-			(at 38.1 132.08 0)
+		(property "Mouser" "603-RC0805FR-101ML"
+			(at 35.56 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16906,8 +18477,8 @@
 				)
 			)
 		)
-		(property "TME" "CRCW12061M00FKTABC"
-			(at 38.1 132.08 0)
+		(property "TME" "HP05-1M1%"
+			(at 35.56 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16917,8 +18488,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C164028"
-			(at 38.1 132.08 90)
+		(property "LCSC" "C163968"
+			(at 35.56 132.08 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16928,8 +18499,8 @@
 				)
 			)
 		)
-		(property "Arrow (EUROPE)" "RMCF1206FG1M00"
-			(at 38.1 132.08 90)
+		(property "Arrow (EUROPE)" ""
+			(at 35.56 132.08 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16939,8 +18510,8 @@
 				)
 			)
 		)
-		(property "Arrow (ACNA)" "RMCF1206FG1M00"
-			(at 38.1 132.08 90)
+		(property "Arrow (ACNA)" ""
+			(at 35.56 132.08 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16951,7 +18522,7 @@
 			)
 		)
 		(property "Label" ""
-			(at 38.1 132.08 90)
+			(at 35.56 132.08 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16970,7 +18541,7 @@
 		(instances
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
-					(reference "R44")
+					(reference "R42")
 					(unit 1)
 				)
 			)
@@ -18746,6 +20317,85 @@
 			(project "BIO2210"
 				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
 					(reference "R60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 266.7 132.08 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fbb83aae-787b-42ec-8041-0df33f888b98")
+		(property "Reference" "#FLG011"
+			(at 266.7 130.175 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 266.7 128.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 266.7 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 266.7 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02161303-90bb-4830-9ebb-2a4b6e4a9fd2")
+		)
+		(instances
+			(project "BIO2210"
+				(path "/65943c0e-8943-4d2a-93dc-fb4938f73312/c0a96d9a-aa04-4d58-913c-f3cbee1cf723"
+					(reference "#FLG011")
 					(unit 1)
 				)
 			)

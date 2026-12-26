@@ -325,7 +325,15 @@
         ""
       ],
       [
+        "footprint_filter|1752600|1422400|4fa018f4-1034-4d2e-98b9-4f869cf67d42|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
         "footprint_filter|381000|1422400|fc03875e-14e5-47fe-946c-eb12142f69f8|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
+        "footprint_filter|431800|1422400|fc03875e-14e5-47fe-946c-eb12142f69f8|00000000-0000-0000-0000-000000000000|||",
         ""
       ]
     ],
@@ -667,7 +675,7 @@
       "plot": "../../fabrication/gerbers/BIO2210 module/",
       "pos_files": "../fabrication/pos/",
       "specctra_dsn": "",
-      "step": "../../fabrication/step/DIB2 adapter.step",
+      "step": "../../fabrication/step/BIO2210 front mask.step",
       "svg": "",
       "vrml": ""
     },
@@ -877,7 +885,7 @@
         "uuid": "65943c0e-8943-4d2a-93dc-fb4938f73312"
       }
     ],
-    "used_designators": "#+12V1-5,#+12V_FUSED1-2,#+3V1-16,#+3V50,#+3V52-58,#+3V3_FUSED1-2,#+3V3_ISO1-2,#+3V3_ISO7-8,#+5V1-4,#+5VFUSED1-2,#+VA1-3,#+VIO1-7,#FLG1-8,#GND1-21,#GND29,#GND_ISO1-2,#GND_ISO11-12,#GND_ISO43,#GND_ISO45,#PE1-3,#PWR5-8,#PWR10,#SUPPLY1-47,#SUPPLY113-125,C1-43,C139,D1-12,D16-23,F1-3,FB1,FM1-4,IC1-13,IC17,IC19-20,IC27-28,J1,JP1-4,KK1-2,LED1,LOGO1-6,Q1-11,R1-74,SH1,TP1,TP4,TVS1-6,X1-5,Y1-2,ZD1-4",
+    "used_designators": "#+12V1-5,#+12V_FUSED1-2,#+3V1-16,#+3V50,#+3V52-58,#+3V3_FUSED1-2,#+3V3_ISO1-2,#+3V3_ISO7-8,#+5V1-4,#+5VFUSED1-2,#+VA1-3,#+VIO1-7,#FLG1-11,#GND1-21,#GND29,#GND_ISO1-2,#GND_ISO11-12,#GND_ISO43,#GND_ISO45,#PE1-3,#PWR5-8,#PWR10,#SUPPLY1-47,#SUPPLY113-125,C1-43,C139,D1-12,D16-23,F1-3,FB1,FM1-4,IC1-13,IC17,IC19-20,IC27-28,J1,JP1-4,KK1-2,LED1,LOGO1-6,Q1-11,R1-74,SH1,TP1,TP4,TVS1-6,X1-5,Y1-2,ZD1-4",
     "variants": [
       {
         "name": "Basic"
@@ -908,7 +916,7 @@
     "project_license": "Licensed under the TAPR Open Hardware License (www.tapr.org/OHL)",
     "project_name": "EEZ BIO2210",
     "project_url": "https://www.envox.eu",
-    "project_version": "r1B1"
+    "project_version": "r1B2"
   },
   "tuning_profiles": {
     "meta": {

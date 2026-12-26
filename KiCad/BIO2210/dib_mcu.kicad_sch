@@ -8746,7 +8746,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 152.4) (xy 193.04 152.4)
+			(xy 182.88 152.4) (xy 195.58 152.4)
 		)
 		(stroke
 			(width 0)
@@ -15788,7 +15788,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "1n"
+		(property "Value" "1n (C0G)"
 			(at 117.475 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15832,7 +15832,7 @@
 				)
 			)
 		)
-		(property "DigiKey" ""
+		(property "DigiKey" "490-GCM1885C2A102GA16DCT-ND"
 			(at 116.84 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -15843,7 +15843,7 @@
 				)
 			)
 		)
-		(property "Mouser" ""
+		(property "Mouser" "81-GCM1885C2A102GA6D"
 			(at 116.84 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -15854,7 +15854,7 @@
 				)
 			)
 		)
-		(property "TME" ""
+		(property "TME" "GRM1885C2A102JA01D"
 			(at 116.84 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -15865,7 +15865,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C162257"
 			(at 116.84 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -15876,7 +15876,7 @@
 				)
 			)
 		)
-		(property "Arrow (EUROPE)" ""
+		(property "Arrow (EUROPE)" "GRM1885C2A102JA01D"
 			(at 116.84 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -15887,7 +15887,7 @@
 				)
 			)
 		)
-		(property "Arrow (ACNA)" ""
+		(property "Arrow (ACNA)" "GRM1885C2A102JA01D"
 			(at 116.84 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -16906,8 +16906,7 @@
 	)
 	(symbol
 		(lib_id "PCM_EEZ_passives:C-EU")
-		(at 190.5 157.48 0)
-		(mirror x)
+		(at 190.5 157.48 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16917,7 +16916,7 @@
 		(dnp no)
 		(uuid "48d4f135-d000-48f4-bcfd-640d0a034915")
 		(property "Reference" "C12"
-			(at 193.04 156.21 0)
+			(at 190.5 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16928,7 +16927,7 @@
 			)
 		)
 		(property "Value" "2u2"
-			(at 193.04 158.115 0)
+			(at 190.5 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20050,7 +20049,7 @@
 	)
 	(symbol
 		(lib_id "PCM_EEZ_symbols:+12V")
-		(at 195.58 152.4 270)
+		(at 198.12 152.4 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20060,7 +20059,7 @@
 		(dnp no)
 		(uuid "b0eeef82-d7d8-4d32-8b5a-c2aae01b583c")
 		(property "Reference" "#+12V_FUSED01"
-			(at 195.58 152.4 0)
+			(at 198.12 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20071,7 +20070,7 @@
 			)
 		)
 		(property "Value" "+12V_FUSED"
-			(at 196.215 152.4 90)
+			(at 198.755 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20082,7 +20081,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 152.4 0)
+			(at 198.12 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20093,7 +20092,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 152.4 0)
+			(at 198.12 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20104,7 +20103,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 195.58 152.4 0)
+			(at 198.12 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20115,7 +20114,7 @@
 			)
 		)
 		(property "DigiKey" ""
-			(at 195.58 152.4 0)
+			(at 198.12 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20126,7 +20125,7 @@
 			)
 		)
 		(property "Mouser" ""
-			(at 195.58 152.4 0)
+			(at 198.12 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20137,7 +20136,7 @@
 			)
 		)
 		(property "TME" ""
-			(at 195.58 152.4 0)
+			(at 198.12 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20148,7 +20147,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 195.58 152.4 0)
+			(at 198.12 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
